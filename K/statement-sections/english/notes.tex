@@ -1,0 +1,47 @@
+\textbf{For the first run}: The integers $s$ delivered to Neri are $s=21$ and $s=59$, respectively. Then, according to some strategy agreed upon by the players, Neri directed the trees.
+
+\textbf{For the second run}: Note that the test cases are re-ordered between runs. Here are the illustrations of $T'$ for both test cases in the order of the second run:
+
+\begin{center}
+\includegraphics[width=12cm]{treedir-wing.png}
+\textit{Illustration for the first test case}
+\includegraphics[width=12cm]{treedir-heart.png}
+\textit{Illustration for the second test case}
+\end{center}
+
+\textbf{Testing tool}
+
+You are provided with a command-line tool for local testing. You can download it from the materials.
+
+To use the tool, you need to have Python installed. Run the command below in the terminal:
+
+\begin{itemize}
+\item On Windows: \texttt{python treedir_testing_tool.py [--quiet] <data_file> <program> <arguments>}
+\item On Linux: \texttt{python3 treedir_testing_tool.py [--quiet] <data_file> <program> <arguments>}
+\end{itemize}
+
+Arguments explanation:
+
+\begin{itemize}
+\item \texttt{-q, --quiet} is an optional argument. The tool will print the interaction logs between itself and your program, and enabling this will make the tool stop printing them.
+\item \texttt{data_file} is the input file you provide to the tool. It should follow the format below:
+\begin{itemize}
+\item The first line contains two integers $t$ and $\text{seed}$, the number of test cases and the seed for shuffling the order of test cases/edges. Assigning $\text{seed}=0$ will make the tool keep the order without shuffling.
+\item For each test case, the first line contains two integers $n$ and $s$. For the next $n-1$ lines, each line contains two integers $u$ and $v$, representing an edge in $T$.
+\end{itemize}
+\item \texttt{program} is the name of your \textbf{compiled} program.
+\item \texttt{arguments} are the arguments your program needs.
+\end{itemize}
+
+The top line comments contain detailed information about the tool itself.
+
+Note that:
+
+\begin{itemize}
+
+\item This tool is not exactly the same as the interactor of the problem. Judge verdicts may differ.
+
+\item This tool will check whether your input file follows the format, but it will \textbf{not} check whether your input satisfies the constraints.
+
+\item This tool will \textbf{not} check if your program fits within the time/memory limit.
+\end{itemize}

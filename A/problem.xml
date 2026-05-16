@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<problem revision="26" short-name="repeat" url="https://polygon.codeforces.com/p9qq1P1/SpiritualKhorosho/repeat">
+    <names>
+        <name language="chinese" value="庆典门票"/>
+        <name language="english" value="RReeppeettiittiioonn"/>
+        <name language="russian" value="ППооввттооррееннииее"/>
+    </names>
+    <statements latex-pdf-mode="obsolete">
+        <statement charset="UTF-8" language="chinese" mathjax="true" path="statements/chinese/problem.tex" type="application/x-tex"/>
+        <statement charset="UTF-8" language="english" mathjax="true" path="statements/english/problem.tex" type="application/x-tex"/>
+        <statement charset="UTF-8" language="russian" mathjax="true" path="statements/russian/problem.tex" type="application/x-tex"/>
+        <statement charset="UTF-8" language="chinese" mathjax="true" path="statements/.html/chinese/problem.html" type="text/html"/>
+        <statement charset="UTF-8" language="english" mathjax="true" path="statements/.html/english/problem.html" type="text/html"/>
+        <statement charset="UTF-8" language="russian" mathjax="true" path="statements/.html/russian/problem.html" type="text/html"/>
+        <statement language="english" path="statements/.pdf/english/problem.pdf" type="application/pdf"/>
+        <statement language="russian" path="statements/.pdf/russian/problem.pdf" type="application/pdf"/>
+    </statements>
+    <judging cpu-name="Intel(R) Core(TM) i3-8100 CPU @ 3.60GHz" cpu-speed="3600" input-file="" output-file="" run-count="1">
+        <testset name="tests">
+            <time-limit>2500</time-limit>
+            <memory-limit>536870912</memory-limit>
+            <test-count>30</test-count>
+            <input-path-pattern>tests/%02d</input-path-pattern>
+            <answer-path-pattern>tests/%02d.a</answer-path-pattern>
+            <tests>
+                <test method="manual"/>
+                <test cmd="gen 1 1" method="generated"/>
+                <test cmd="gen 1 2" method="generated"/>
+                <test cmd="gen 1 3" method="generated"/>
+                <test cmd="gen 2 1" method="generated"/>
+                <test cmd="gen 3 1" method="generated"/>
+                <test cmd="gen 4 1" method="generated"/>
+                <test cmd="gen 5 1" method="generated"/>
+                <test cmd="gen 5 2" method="generated"/>
+                <test cmd="gen 6 1" method="generated"/>
+                <test cmd="gen 6 2" method="generated"/>
+                <test cmd="gen 7 1" method="generated"/>
+                <test cmd="gen 7 2" method="generated"/>
+                <test cmd="gen 7 3" method="generated"/>
+                <test cmd="gen 7 4" method="generated"/>
+                <test cmd="gen 8 2" method="generated"/>
+                <test cmd="gen 8 3" method="generated"/>
+                <test cmd="gen 8 4" method="generated"/>
+                <test cmd="gen 8 5" method="generated"/>
+                <test cmd="gen 8 10" method="generated"/>
+                <test cmd="gen 9 1" method="generated"/>
+                <test cmd="gen 9 2" method="generated"/>
+                <test cmd="gen 9 3" method="generated"/>
+                <test cmd="gen 9 4" method="generated"/>
+                <test cmd="gen 9 5" method="generated"/>
+                <test cmd="gen 10 1" method="generated"/>
+                <test cmd="gen 10 2" method="generated"/>
+                <test cmd="gen 10 3" method="generated"/>
+                <test cmd="gen 10 4" method="generated"/>
+                <test cmd="gen 10 5" method="generated"/>
+            </tests>
+        </testset>
+        <testset name="pretests">
+            <time-limit>2500</time-limit>
+            <memory-limit>536870912</memory-limit>
+            <test-count>30</test-count>
+            <input-path-pattern>pretests/%02d</input-path-pattern>
+            <answer-path-pattern>pretests/%02d.a</answer-path-pattern>
+            <tests>
+                <test method="manual" sample="true"/>
+                <test cmd="gen 1 1" method="generated"/>
+                <test cmd="gen 1 2" method="generated"/>
+                <test cmd="gen 1 3" method="generated"/>
+                <test cmd="gen 2 1" method="generated"/>
+                <test cmd="gen 3 1" method="generated"/>
+                <test cmd="gen 4 1" method="generated"/>
+                <test cmd="gen 5 1" method="generated"/>
+                <test cmd="gen 5 2" method="generated"/>
+                <test cmd="gen 6 1" method="generated"/>
+                <test cmd="gen 6 2" method="generated"/>
+                <test cmd="gen 7 1" method="generated"/>
+                <test cmd="gen 7 2" method="generated"/>
+                <test cmd="gen 7 3" method="generated"/>
+                <test cmd="gen 7 4" method="generated"/>
+                <test cmd="gen 8 2" method="generated"/>
+                <test cmd="gen 8 3" method="generated"/>
+                <test cmd="gen 8 4" method="generated"/>
+                <test cmd="gen 8 5" method="generated"/>
+                <test cmd="gen 8 10" method="generated"/>
+                <test cmd="gen 9 1" method="generated"/>
+                <test cmd="gen 9 2" method="generated"/>
+                <test cmd="gen 9 3" method="generated"/>
+                <test cmd="gen 9 4" method="generated"/>
+                <test cmd="gen 9 5" method="generated"/>
+                <test cmd="gen 10 1" method="generated"/>
+                <test cmd="gen 10 2" method="generated"/>
+                <test cmd="gen 10 3" method="generated"/>
+                <test cmd="gen 10 4" method="generated"/>
+                <test cmd="gen 10 5" method="generated"/>
+            </tests>
+        </testset>
+    </judging>
+    <files>
+        <resources>
+            <file path="files/choices.h" type="h.g++"/>
+            <file path="files/choices_all.h" type="h.g++"/>
+            <file path="files/choices_key.h" type="h.g++"/>
+            <file path="files/defs.toml"/>
+            <file path="files/olymp.sty"/>
+            <file path="files/problem.tex"/>
+            <file path="files/statements.ftl"/>
+            <file path="files/testlib.h" type="h.g++"/>
+        </resources>
+        <executables>
+            <executable>
+                <source path="files/gen.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/gen.exe" type="exe.win32"/>
+            </executable>
+            <executable>
+                <source path="files/val.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/val.exe" type="exe.win32"/>
+            </executable>
+        </executables>
+    </files>
+    <assets>
+        <checker name="std::ncmp.cpp" type="testlib">
+            <source path="files/check.cpp" type="cpp.g++17"/>
+            <binary path="check.exe" type="exe.win32"/>
+            <copy path="check.cpp"/>
+            <testset>
+                <test-count>0</test-count>
+                <input-path-pattern>files/tests/checker-tests/%02d</input-path-pattern>
+                <output-path-pattern>files/tests/checker-tests/%02d.o</output-path-pattern>
+                <answer-path-pattern>files/tests/checker-tests/%02d.a</answer-path-pattern>
+                <tests/>
+            </testset>
+        </checker>
+        <validators>
+            <validator>
+                <source path="files/val.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/val.exe" type="exe.win32"/>
+                <testset>
+                    <test-count>6</test-count>
+                    <input-path-pattern>files/tests/validator-tests/%02d</input-path-pattern>
+                    <tests>
+                        <test verdict="valid"/>
+                        <test verdict="invalid"/>
+                        <test verdict="invalid"/>
+                        <test verdict="invalid"/>
+                        <test verdict="invalid"/>
+                        <test verdict="valid"/>
+                    </tests>
+                </testset>
+            </validator>
+        </validators>
+        <solutions>
+            <solution tag="accepted">
+                <source path="solutions/ac.py" type="python.pypy3-64"/>
+                <binary path="solutions/ac.pypys3-64" type="pythonx.pypy3-64"/>
+            </solution>
+            <solution tag="wrong-answer">
+                <source path="solutions/fast_wa.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/fast_wa.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="accepted">
+                <source path="solutions/slow.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/slow.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="time-limit-exceeded-or-accepted">
+                <source path="solutions/slower.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/slower.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="main">
+                <source path="solutions/std.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/std.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="accepted">
+                <source path="solutions/std_esc.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/std_esc.exe" type="exe.win32"/>
+            </solution>
+        </solutions>
+    </assets>
+    <properties>
+        <property name="tests-wellformed" value="true"/>
+    </properties>
+    <stresses>
+        <stress-count>0</stress-count>
+        <stress-path-pattern>stresses/%03d</stress-path-pattern>
+        <list/>
+    </stresses>
+    <tags>
+        <tag value="brute force"/>
+        <tag value="implementation"/>
+        <tag value="number theory"/>
+    </tags>
+</problem>

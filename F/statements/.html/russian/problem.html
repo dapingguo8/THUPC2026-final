@@ -1,0 +1,59 @@
+<HTML><HEAD><META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <META content="no-cache" http-equiv="pragma">
+    <META content="-1" http-equiv="expires">
+    <META content="text/html;charset=UTF-8" http-equiv="content-type">
+    <LINK href="problem-statement.css" rel="stylesheet" type="text/css">
+    <TITLE>Алгоритм трёх EXP</TITLE>
+    <SCRIPT type="text/x-mathjax-config">
+        MathJax.Hub.Config({
+          tex2jax: {inlineMath: [['$$$','$$$']], displayMath: [['$$$$$$','$$$$$$']]}
+        });
+        </SCRIPT>
+        <SCRIPT async="" src="https://polygon.codeforces.com/lib/MathJax/MathJax.js?config=TeX-MML-AM_CHTML" type="text/javascript">
+    </SCRIPT>
+</HEAD><BODY>
+    <DIV class="problem-statement"><DIV class="header"><DIV class="title">Алгоритм трёх EXP</DIV><DIV class="time-limit"><DIV class="property-title">ограничение по времени на тест</DIV>5 секунд</DIV><DIV class="memory-limit"><DIV class="property-title">ограничение по памяти на тест</DIV>1024 мегабайта</DIV><DIV class="input-file input-standard"><DIV class="property-title">ввод</DIV>стандартный ввод</DIV><DIV class="output-file output-standard"><DIV class="property-title">вывод</DIV>стандартный вывод</DIV></DIV><DIV class="legend"><P> </P><P><SPAN class="tex-font-style-it">Спустя годы Широ и Уайт оба поступили в THU. После того как на занятии они узнали об алгоритме EXP3 для задачи о многоруком бандите, им внезапно пришла в голову идея, и они придумали игру, не связанную с этим.</SPAN></P><P>Есть $$$n$$$ позиций, расположенных в ряд и пронумерованных от $$$1$$$ до $$$n$$$ от начала к концу. Каждая позиция может находиться в одном из двух состояний: <SPAN class="tex-font-style-it">закрашена</SPAN> или <SPAN class="tex-font-style-it">не закрашена</SPAN>. Фишка Широ начинает на позиции $$$1$$$, а фишка Уайта&nbsp;&mdash; на позиции $$$2$$$. В начале игры закрашены только позиции $$$1$$$ и $$$2$$$.</P><P>Игроки ходят по очереди, и первым ходит Широ. На каждом ходу текущий игрок должен выбрать свою фишку и переместить её вперёд на количество шагов от $$$1$$$ до $$$4$$$ на <SPAN class="tex-font-style-bf">незакрашенную</SPAN> позицию, после чего <SPAN class="tex-font-style-it">закрасить</SPAN> позицию, на которую он попал. Если игрок не может сделать допустимый ход (то есть все позиции на расстоянии от $$$1$$$ до $$$4$$$ шагов вперёд от его текущей позиции либо находятся за пределами $$$n$$$, либо уже <SPAN class="tex-font-style-it">закрашены</SPAN>), то он пропускает этот ход (то есть не делает ничего).</P><P>Игра заканчивается, когда <SPAN class="tex-font-style-bf">ни Широ, ни Уайт</SPAN> не могут сделать ни одного допустимого хода. Легко доказать, что игра гарантированно завершится за конечное число шагов.</P><P>Для каждого $$$3\le k\le n$$$ позиция $$$k$$$ имеет <SPAN class="tex-font-style-bf">положительный</SPAN> целочисленный вес $$$a_k$$$. Каждый раз, когда игрок <SPAN class="tex-font-style-it">закрашивает</SPAN> такую позицию $$$k$$$, его счёт увеличивается на $$$a_k$$$. И Широ, и Уайт начинают с нулевым счётом, и оба стремятся максимизировать разность между своим счётом и счётом соперника к концу игры.</P><P>Пусть $$$d=s_1-s_2$$$, где $$$s_1$$$&nbsp;&mdash; счёт Широ, а $$$s_2$$$&nbsp;&mdash; счёт Уайта. Широ и Уайт хотят узнать: если оба игрока действуют оптимально, чему будет равно $$$d$$$ после окончания игры? Поскольку эта задача слишком сложна, они обратились к вам из THUSAA. Вам нужно помочь им решить её.</P></DIV><P></P><P></P><DIV class="input-specification"><DIV class="section-title">Входные данные</DIV><P></P><P>Каждый тест состоит из нескольких наборов входных данных. В первой строке находится одно целое число $$$t$$$ ($$$1 \le t \le 1000$$$)&nbsp;&mdash; количество наборов входных данных. Далее следует описание наборов входных данных. </P><P>Первая строка каждого набора входных данных содержит одно целое число $$$n$$$ ($$$6\le n\le 10^5$$$)&nbsp;&mdash; количество позиций.</P><P>Вторая строка содержит $$$n-2$$$ целых числа $$$a_3, a_4, \ldots, a_n$$$ ($$$1\le a_i\le 10^9$$$)&nbsp;&mdash; веса позиций с $$$3$$$ по $$$n$$$.</P><P>Гарантируется, что сумма значений $$$n$$$ по всем наборам входных данных не превосходит $$$10^5$$$. </P></DIV><P></P><P></P><DIV class="output-specification"><DIV class="section-title">Выходные данные</DIV><P></P><P>Для каждого набора входных данных выведите одно целое число &mdash; итоговое значение $$$d$$$.</P></DIV><P></P><P></P><DIV class="sample-tests"><DIV class="section-title">Примеры</DIV><P></P><P></P><DIV class="sample-test"><DIV class="input"><DIV class="title">Входные данные</DIV><PRE class="content" data-content="6
+6
+1 6 3 4
+10
+1 1 1 1 1 1 1 1
+10
+1 1 1 1 1 1 1 10
+9
+1 1 1 1 1 1 10
+8
+10 1 1 1 1 100
+10
+1000000000 1 1000000000 1 1000000000 1 1000000000 1
+">
+<DIV class="test-example-line test-example-line-even test-example-line-0">6</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">6</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">1 6 3 4</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">10</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">1 1 1 1 1 1 1 1</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">10</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">1 1 1 1 1 1 1 10</DIV><DIV class="test-example-line test-example-line-even test-example-line-4">9</DIV><DIV class="test-example-line test-example-line-even test-example-line-4">1 1 1 1 1 1 10</DIV><DIV class="test-example-line test-example-line-odd test-example-line-5">8</DIV><DIV class="test-example-line test-example-line-odd test-example-line-5">10 1 1 1 1 100</DIV><DIV class="test-example-line test-example-line-even test-example-line-6">10</DIV><DIV class="test-example-line test-example-line-even test-example-line-6">1000000000 1 1000000000 1 1000000000 1 1000000000 1</DIV></PRE></DIV><DIV class="output"><DIV class="title">Выходные данные</DIV><PRE class="content" data-content="5
+0
+-7
+8
+90
+1000000000
+">
+<DIV class="test-example-line test-example-line-odd test-example-line-1">5</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">0</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">-7</DIV><DIV class="test-example-line test-example-line-even test-example-line-4">8</DIV><DIV class="test-example-line test-example-line-odd test-example-line-5">90</DIV><DIV class="test-example-line test-example-line-even test-example-line-6">1000000000</DIV></PRE></DIV><DIV class="input"><DIV class="title">Входные данные</DIV><PRE class="content" data-content="6
+9
+7 6 2 2 5 8 7
+10
+8 26 18 1 11 9 15 9
+11
+8 3 9 2 3 4 8 8 7
+12
+5 6 5 3 1 2 1 1 5 4
+15
+6 6 7 2 2 2 5 2 2 4 7 7 7
+18
+7 4 5 1 2 6 7 5 7 3 7 3 6 5 6 6
+">
+<DIV class="test-example-line test-example-line-even test-example-line-0">6</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">9</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">7 6 2 2 5 8 7</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">10</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">8 26 18 1 11 9 15 9</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">11</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">8 3 9 2 3 4 8 8 7</DIV><DIV class="test-example-line test-example-line-even test-example-line-4">12</DIV><DIV class="test-example-line test-example-line-even test-example-line-4">5 6 5 3 1 2 1 1 5 4</DIV><DIV class="test-example-line test-example-line-odd test-example-line-5">15</DIV><DIV class="test-example-line test-example-line-odd test-example-line-5">6 6 7 2 2 2 5 2 2 4 7 7 7</DIV><DIV class="test-example-line test-example-line-even test-example-line-6">18</DIV><DIV class="test-example-line test-example-line-even test-example-line-6">7 4 5 1 2 6 7 5 7 3 7 3 6 5 6 6</DIV></PRE></DIV><DIV class="output"><DIV class="title">Выходные данные</DIV><PRE class="content" data-content="5
+13
+8
+3
+9
+9
+">
+<DIV class="test-example-line test-example-line-odd test-example-line-1">5</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">13</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">8</DIV><DIV class="test-example-line test-example-line-even test-example-line-4">3</DIV><DIV class="test-example-line test-example-line-odd test-example-line-5">9</DIV><DIV class="test-example-line test-example-line-even test-example-line-6">9</DIV></PRE></DIV></DIV></DIV><P></P><P></P><DIV class="note"><DIV class="section-title">Примечание</DIV><P></P><P>Ниже приведено объяснение для первого примера:</P><P>Используем символ <SPAN class="tex-font-style-tt">O</SPAN> для обозначения позиции, которую никто не посещал, <SPAN class="tex-font-style-tt">S</SPAN>&nbsp;&mdash; для позиции, посещённой Широ, и <SPAN class="tex-font-style-tt">W</SPAN>&nbsp;&mdash; для позиции, посещённой Уайтом. Тогда конечную конфигурацию можно представить строкой длины $$$n-2$$$, и эта строка однозначно соответствует последовательности ходов, сделанных обоими игроками.</P><P>Для первого набора входных данных рассмотрим первый ход Широ как игрока, начинающего игру: </P><UL> <LI> Она не может перейти на позицию $$$2$$$, потому что она уже занята Уайтом; </LI><LI> Если её первый ход&nbsp;&mdash; на позицию $$$3$$$, то конечное состояние будет <SPAN class="tex-font-style-tt">SWWS</SPAN> (разность счёта равна $$$-6$$$); </LI><LI> Если её первый ход&nbsp;&mdash; на позицию $$$4$$$, то конечное состояние будет <SPAN class="tex-font-style-tt">OSSW</SPAN> (разность счёта равна $$$5$$$); </LI><LI> Если её первый ход&nbsp;&mdash; на позицию $$$5$$$, то конечное состояние будет <SPAN class="tex-font-style-tt">OOSW</SPAN> (разность счёта равна $$$-1$$$); </LI></UL><P></P><P>Следовательно, оптимальное конечное состояние&nbsp;&mdash; <SPAN class="tex-font-style-tt">OSSW</SPAN>, а разность счёта равна $$$5$$$.</P><P>Для второго набора входных данных возможное конечное состояние&nbsp;&mdash; <SPAN class="tex-font-style-tt">SWSWSWSW</SPAN>, а разность счёта равна $$$0$$$.</P><P>Для третьего набора входных данных Уайт может за два хода занять самую дальнюю позицию $$$10$$$, до которой Широ не доберётся. Поэтому одна из возможных стратегий Широ&nbsp;&mdash; сделать большой ход вперёд, чтобы помешать Уайту откладывать ход дальше. Соответствующее конечное состояние&nbsp;&mdash; <SPAN class="tex-font-style-tt">OOSWSSSW</SPAN>, а разность счёта равна $$$-7$$$.</P><P>Для четвёртого набора входных данных возможное конечное состояние&nbsp;&mdash; <SPAN class="tex-font-style-tt">OOSWWWS</SPAN>, а разность счёта равна $$$8$$$.</P><P>Для пятого набора входных данных возможное конечное состояние&nbsp;&mdash; <SPAN class="tex-font-style-tt">WWSWSS</SPAN>, а разность счёта равна $$$90$$$.</P><P>Для шестого набора входных данных возможное конечное состояние&nbsp;&mdash; <SPAN class="tex-font-style-tt">OOSWSOWS</SPAN>, а разность счёта равна $$$1\,000\,000\,000$$$.</P></DIV></DIV><P></P><P>  </P>
+
+</BODY></HTML>

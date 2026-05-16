@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<problem revision="6" short-name="bubble-gum-sort" url="https://polygon.codeforces.com/p2nA6He/Ecrade/bubble-gum-sort">
+    <names>
+        <name language="chinese" value="年鉴整理"/>
+        <name language="english" value="Bubble Gum Sort"/>
+    </names>
+    <statements latex-pdf-mode="obsolete">
+        <statement charset="UTF-8" language="chinese" mathjax="true" path="statements/chinese/problem.tex" type="application/x-tex"/>
+        <statement charset="UTF-8" language="english" mathjax="true" path="statements/english/problem.tex" type="application/x-tex"/>
+        <statement charset="UTF-8" language="chinese" mathjax="true" path="statements/.html/chinese/problem.html" type="text/html"/>
+        <statement charset="UTF-8" language="english" mathjax="true" path="statements/.html/english/problem.html" type="text/html"/>
+    </statements>
+    <tutorials latex-pdf-mode="obsolete">
+        <tutorial charset="UTF-8" language="chinese" mathjax="true" path="statements/chinese/tutorial.tex" type="application/x-tex"/>
+        <tutorial charset="UTF-8" language="english" mathjax="true" path="statements/english/tutorial.tex" type="application/x-tex"/>
+        <tutorial charset="UTF-8" language="chinese" mathjax="true" path="statements/.html/chinese/tutorial.html" type="text/html"/>
+    </tutorials>
+    <judging cpu-name="Intel(R) Core(TM) i3-8100 CPU @ 3.60GHz" cpu-speed="3600" input-file="" output-file="" run-count="1">
+        <testset name="tests">
+            <time-limit>1000</time-limit>
+            <memory-limit>536870912</memory-limit>
+            <test-count>41</test-count>
+            <input-path-pattern>tests/%02d</input-path-pattern>
+            <answer-path-pattern>tests/%02d.a</answer-path-pattern>
+            <tests>
+                <test cmd="gen --o=0 --n=1" method="generated" sample="true"/>
+                <test cmd="gen --o=1 --n=1" method="generated"/>
+                <test cmd="gen --o=1 --n=2" method="generated"/>
+                <test cmd="gen --o=2 --n=1" method="generated"/>
+                <test cmd="gen --o=2 --n=2" method="generated"/>
+                <test cmd="gen --o=2 --n=3" method="generated"/>
+                <test cmd="gen --o=2 --n=4" method="generated"/>
+                <test cmd="gen --o=2 --n=5" method="generated"/>
+                <test cmd="gen --o=2 --n=6" method="generated"/>
+                <test cmd="gen --o=2 --n=7" method="generated"/>
+                <test cmd="gen --o=2 --n=8" method="generated"/>
+                <test cmd="gen --o=3 --n=5" method="generated"/>
+                <test cmd="gen --o=3 --n=10" method="generated"/>
+                <test cmd="gen --o=3 --n=50" method="generated"/>
+                <test cmd="gen --o=3 --n=100" method="generated"/>
+                <test cmd="gen --o=3 --n=500" method="generated"/>
+                <test cmd="gen --o=4 --n=5" method="generated"/>
+                <test cmd="gen --o=4 --n=10" method="generated"/>
+                <test cmd="gen --o=4 --n=50" method="generated"/>
+                <test cmd="gen --o=4 --n=100" method="generated"/>
+                <test cmd="gen --o=4 --n=500" method="generated"/>
+                <test cmd="gen --o=5 --n=5" method="generated"/>
+                <test cmd="gen --o=5 --n=10" method="generated"/>
+                <test cmd="gen --o=5 --n=50" method="generated"/>
+                <test cmd="gen --o=5 --n=100" method="generated"/>
+                <test cmd="gen --o=5 --n=500" method="generated"/>
+                <test cmd="gen --o=6 --n=5" method="generated"/>
+                <test cmd="gen --o=6 --n=10" method="generated"/>
+                <test cmd="gen --o=6 --n=50" method="generated"/>
+                <test cmd="gen --o=6 --n=100" method="generated"/>
+                <test cmd="gen --o=6 --n=500" method="generated"/>
+                <test cmd="gen --o=6 --n=4" method="generated"/>
+                <test cmd="gen --o=6 --n=9" method="generated"/>
+                <test cmd="gen --o=6 --n=49" method="generated"/>
+                <test cmd="gen --o=6 --n=99" method="generated"/>
+                <test cmd="gen --o=6 --n=499" method="generated"/>
+                <test cmd="gen --o=7 --n=5" method="generated"/>
+                <test cmd="gen --o=7 --n=10" method="generated"/>
+                <test cmd="gen --o=7 --n=50" method="generated"/>
+                <test cmd="gen --o=7 --n=100" method="generated"/>
+                <test cmd="gen --o=7 --n=500" method="generated"/>
+            </tests>
+        </testset>
+    </judging>
+    <files>
+        <resources>
+            <file path="files/olymp.sty"/>
+            <file path="files/problem.tex"/>
+            <file path="files/statements.ftl"/>
+            <file path="files/testlib.h" type="h.g++"/>
+            <file path="files/tutorial.tex"/>
+        </resources>
+        <executables>
+            <executable>
+                <source path="files/checker.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/checker.exe" type="exe.win32"/>
+            </executable>
+            <executable>
+                <source path="files/gen.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/gen.exe" type="exe.win32"/>
+            </executable>
+            <executable>
+                <source path="files/val.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/val.exe" type="exe.win32"/>
+            </executable>
+        </executables>
+    </files>
+    <assets>
+        <checker type="testlib">
+            <source path="files/checker.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+            <binary path="check.exe" type="exe.win32"/>
+            <copy path="check.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+            <testset>
+                <test-count>1</test-count>
+                <input-path-pattern>files/tests/checker-tests/%02d</input-path-pattern>
+                <output-path-pattern>files/tests/checker-tests/%02d.o</output-path-pattern>
+                <answer-path-pattern>files/tests/checker-tests/%02d.a</answer-path-pattern>
+                <tests>
+                    <test verdict="ok"/>
+                </tests>
+            </testset>
+        </checker>
+        <validators>
+            <validator>
+                <source path="files/val.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/val.exe" type="exe.win32"/>
+                <testset>
+                    <test-count>3</test-count>
+                    <input-path-pattern>files/tests/validator-tests/%02d</input-path-pattern>
+                    <tests>
+                        <test verdict="valid"/>
+                        <test verdict="invalid"/>
+                        <test verdict="invalid"/>
+                    </tests>
+                </testset>
+            </validator>
+        </validators>
+        <solutions>
+            <solution tag="main">
+                <source path="solutions/std.cpp" type="cpp.g++17"/>
+                <binary path="solutions/std.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="accepted">
+                <source path="solutions/std2.cpp" type="cpp.g++17"/>
+                <binary path="solutions/std2.exe" type="exe.win32"/>
+            </solution>
+        </solutions>
+    </assets>
+    <properties>
+        <property name="tests-wellformed" value="true"/>
+    </properties>
+    <stresses>
+        <stress-count>0</stress-count>
+        <stress-path-pattern>stresses/%03d</stress-path-pattern>
+        <list/>
+    </stresses>
+    <tags>
+        <tag value="constructive algorithms"/>
+    </tags>
+</problem>

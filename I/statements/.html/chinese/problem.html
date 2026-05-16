@@ -1,0 +1,31 @@
+<HTML><HEAD><META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <META content="no-cache" http-equiv="pragma">
+    <META content="-1" http-equiv="expires">
+    <META content="text/html;charset=UTF-8" http-equiv="content-type">
+    <LINK href="problem-statement.css" rel="stylesheet" type="text/css">
+    <TITLE>年鉴整理</TITLE>
+    <SCRIPT type="text/x-mathjax-config">
+        MathJax.Hub.Config({
+          tex2jax: {inlineMath: [['$$$','$$$']], displayMath: [['$$$$$$','$$$$$$']]}
+        });
+        </SCRIPT>
+        <SCRIPT async="" src="https://polygon.codeforces.com/lib/MathJax/MathJax.js?config=TeX-MML-AM_CHTML" type="text/javascript">
+    </SCRIPT>
+</HEAD><BODY>
+    <DIV class="problem-statement"><DIV class="header"><DIV class="title">年鉴整理</DIV><DIV class="time-limit"><DIV class="property-title">time limit per test</DIV>1 second</DIV><DIV class="memory-limit"><DIV class="property-title">memory limit per test</DIV>512 megabytes</DIV><DIV class="input-file input-standard"><DIV class="property-title">input</DIV>standard input</DIV><DIV class="output-file output-standard"><DIV class="property-title">output</DIV>standard output</DIV></DIV><DIV class="legend"><P>&gt; 茶话会临近尾声，作为庆典十周年专属的怀旧环节，小 T 特意找出了历届 THUPC 的珍贵档案&mdash;一排记录了十年点滴的赛事年鉴，供大家传阅。 &gt; &gt; 翻阅过后，两人准备将年鉴放回书架。由于岁月流逝，年鉴的破损程度参差不齐。心思细腻的小 S 提议，在放回时将它们按破损程度严格递增重新排序，以此直观地展现时间沉淀的痕迹。然而，年鉴的纸张已经十分脆弱，每次只能极其小心地将其中的一本向前平移一位，且这无可避免地会略微增加该年鉴的破损度。更棘手的是，留给他们的整理时间十分有限。小 S 想知道，能否在有限的操作次数内，将这些年鉴放回书架并整理得井然有序呢？</P><P>书架上摆放着 $$$n$$$ 本年鉴。初始时，第 $$$i \ (1 \le i \le n)$$$ 本年鉴的破损度为 $$$a_i$$$。</P><P>每次移动时，首先需要选择一个位置 $$$p \ (1 \le p \le n - 1)$$$，然后将第 $$$p + 1$$$ 本年鉴向前移动至第 $$$p$$$ 本年鉴前，移动后它的破损度将会增加 $$$1$$$。</P><P>由于时间有限，总共只能进行不超过 $$$n ^ 2 - n$$$ 次移动。作为众多翻阅年鉴的参与者之一，你需要帮助小 S 规划出一组具体的移动方案，使得最终书架上的年鉴破损度从左到右**严格递增**。</P></DIV><P></P><P></P><DIV class="input-specification"><DIV class="section-title">Input</DIV><P></P><P>每个测试点中包含多组测试数据。输入的第一行包含一个正整数 $$$T \ (1 \le T \le 10)$$$，表示数据组数。对于每组测试数据：</P><P></P><UL> <LI> 第一行包含一个正整数 $$$n \ (1 \le n \le 500)$$$，表示年鉴的数量。 </LI><LI> 第二行包含 $$$n$$$ 个正整数 $$$a_1, a_2, \dots, a_n \ (1 \le a_i \le 10^9)$$$，分别表示初始时每一本年鉴的破损度。 </LI></UL></DIV><P></P><P></P><DIV class="output-specification"><DIV class="section-title">Output</DIV><P></P><P>对于每组测试数据，若存在可行的移动方案：</P><P></P><UL> <LI> 第一行输出一个非负整数 $$$k \ (0 \le k \le n ^ 2 - n)$$$，表示移动次数。 </LI><LI> 第二行输出 $$$k$$$ 个正整数 $$$p_1, p_2, \dots, p_k \ (1 \le p_i \le n - 1)$$$，分别表示每次移动选定的位置。 </LI></UL><P></P><P>若无法使得最终书架上的年鉴破损度从左到右严格递增，则仅输出一行一个整数 $$$-1$$$。</P></DIV><P></P><P></P><DIV class="sample-tests"><DIV class="section-title">Example</DIV><P></P><P></P><DIV class="sample-test"><DIV class="input"><DIV class="title">Input</DIV><PRE class="content" data-content="3
+2
+1 2
+2
+2 1
+3
+4 5 1
+">
+<DIV class="test-example-line test-example-line-even test-example-line-0">3</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">2</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">1 2</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">2</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">2 1</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">3</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">4 5 1</DIV></PRE></DIV><DIV class="output"><DIV class="title">Output</DIV><PRE class="content" data-content="0
+
+-1
+2
+2 1 
+">
+<DIV class="test-example-line test-example-line-odd test-example-line-1">0</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1"><BR></DIV><DIV class="test-example-line test-example-line-even test-example-line-2">-1</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">2</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">2 1 </DIV></PRE></DIV></DIV></DIV><P></P><P></P><DIV class="note"><DIV class="section-title">Note</DIV><P></P><P></P><UL> <LI> 对于第一组测试数据，序列 $$$[1,2]$$$ 已为严格增序列。 </LI><LI> 对于第二组测试数据，无法在规定步数内将序列 $$$[2,1]$$$ 变为严格增序列。 </LI><LI> 对于第三组测试数据，首先选择下标 $$$2$$$，将序列变为 $$$[4,2,5]$$$；随后选择下标 $$$1$$$，将序列变为 $$$[3,4,5]$$$。 </LI></UL></DIV></DIV><P></P><P>  </P>
+
+</BODY></HTML>

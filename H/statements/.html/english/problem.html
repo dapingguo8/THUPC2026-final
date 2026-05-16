@@ -1,0 +1,30 @@
+<HTML><HEAD><META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <META content="no-cache" http-equiv="pragma">
+    <META content="-1" http-equiv="expires">
+    <META content="text/html;charset=UTF-8" http-equiv="content-type">
+    <LINK href="problem-statement.css" rel="stylesheet" type="text/css">
+    <TITLE>graph</TITLE>
+    <SCRIPT type="text/x-mathjax-config">
+        MathJax.Hub.Config({
+          tex2jax: {inlineMath: [['$$$','$$$']], displayMath: [['$$$$$$','$$$$$$']]}
+        });
+        </SCRIPT>
+        <SCRIPT async="" src="https://polygon.codeforces.com/lib/MathJax/MathJax.js?config=TeX-MML-AM_CHTML" type="text/javascript">
+    </SCRIPT>
+</HEAD><BODY>
+    <DIV class="problem-statement"><DIV class="header"><DIV class="title">graph</DIV><DIV class="time-limit"><DIV class="property-title">time limit per test</DIV>1 second</DIV><DIV class="memory-limit"><DIV class="property-title">memory limit per test</DIV>256 megabytes</DIV><DIV class="input-file input-standard"><DIV class="property-title">input</DIV>standard input</DIV><DIV class="output-file output-standard"><DIV class="property-title">output</DIV>standard output</DIV></DIV><DIV class="legend"><P>Given two positive integers $$$n, m$$$, qwqkawaii has a sequence of positive integers $$$c_1, c_2, \dots, c_m$$$ of length $$$m$$$, satisfying that each $$$c_i$$$ is less than $$$n$$$ and all $$$c_i$$$ are distinct.</P><P>qwqkawaii wants to construct a directed graph $$$G$$$ with $$$n$$$ vertices, where $$$G$$$ has no self-loops, multiple edges, or bidirectional edges. Moreover, for each $$$1 \le i \le m$$$, there exists a vertex in $$$G$$$ such that either its out-degree is $$$c_i$$$ or its in-degree is $$$c_i$$$.</P><P>qwqkawaii wants to know the minimum number of edges required for a graph $$$G$$$ to meet such requirements, and when $$$n$$$ is relatively small, provide a specific construction of $$$G$$$. More precisely, qwqkawaii will give a parameter $$$opt \in \{0, 1\}$$$. When $$$opt = 0$$$, qwqkawaii needs to know the minimum number of edges of graph $$$G$$$ and a corresponding $$$G$$$ that meets the minimum number of edges. When $$$opt = 1$$$, qwqkawaii only needs to know the minimum number of edges of graph $$$G$$$.</P></DIV><P></P><P></P><DIV class="input-specification"><DIV class="section-title">Input</DIV><P></P><P>The first line contains an integer $$$opt\ (opt \in \{0, 1\})$$$, representing the type of the query.</P><P>The second line contains two positive integers $$$n$$$ and $$$m$$$ ($$$1 \le m  \lt  n \le 10^6$$$), representing the number of vertices of graph $$$G$$$ and the sequence length, respectively. When $$$opt = 0$$$, it is guaranteed that $$$n \le 2 \times 10^3$$$.</P><P>The third line contains $$$m$$$ positive integers $$$c_1, \dots, c_m$$$ ($$$1 \le c_i \le n - 1$$$). It is guaranteed that all $$$c_i$$$ are distinct.</P></DIV><P></P><P></P><DIV class="output-specification"><DIV class="section-title">Output</DIV><P></P><P>If $$$opt = 0:$$$ </P><UL> <LI> First, output a line with a positive integer $$$x$$$, representing the minimum number of edges in $$$G$$$. </LI><LI> Next, for the next $$$x$$$ lines, output two positive integers $$$u$$$ and $$$v$$$ for each line, representing that vertex $$$u$$$ is connected to vertex $$$v$$$ with a directed edge. Please ensure that $$$1 \le u, v \le n$$$. </LI></UL><P></P><P>If $$$opt = 1:$$$ </P><UL> <LI> Output a positive integer $$$x$$$, representing the minimum number of edges in $$$G$$$. </LI></UL></DIV><P></P><P></P><DIV class="sample-tests"><DIV class="section-title">Example</DIV><P></P><P></P><DIV class="sample-test"><DIV class="input"><DIV class="title">Input</DIV><PRE class="content" data-content="0
+5 4
+3 1 4 2
+">
+<DIV class="test-example-line test-example-line-even test-example-line-0">0</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">5 4</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">3 1 4 2</DIV></PRE></DIV><DIV class="output"><DIV class="title">Output</DIV><PRE class="content">
+7
+3 2
+4 1
+3 4
+4 5
+3 5
+4 2
+3 1
+</PRE></DIV></DIV></DIV><P></P><P></P><DIV class="note"><DIV class="section-title">Note</DIV><P></P><P>For the example case, the graph $$$G$$$ has 7 edges. The out-degree of vertex 4 is 3, the in-degree of vertex 2 is 1, the out-degree of vertex 3 is 4, and the in-degree of vertex 1 is 2. One can prove that 7 is the minimum number of edges for graph $$$G$$$.</P></DIV></DIV><P></P><P>  </P>
+
+</BODY></HTML>

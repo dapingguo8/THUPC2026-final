@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<problem revision="21" short-name="research" url="https://polygon.codeforces.com/p26S5z6/E.Space/research">
+    <names>
+        <name language="chinese" value="论文审稿 "/>
+        <name language="english" value="Research"/>
+        <name language="russian" value="Исследование"/>
+    </names>
+    <statements latex-pdf-mode="obsolete">
+        <statement charset="UTF-8" language="chinese" mathjax="true" path="statements/chinese/problem.tex" type="application/x-tex"/>
+        <statement charset="UTF-8" language="english" mathjax="true" path="statements/english/problem.tex" type="application/x-tex"/>
+        <statement charset="UTF-8" language="russian" mathjax="true" path="statements/russian/problem.tex" type="application/x-tex"/>
+        <statement charset="UTF-8" language="chinese" mathjax="true" path="statements/.html/chinese/problem.html" type="text/html"/>
+        <statement charset="UTF-8" language="english" mathjax="true" path="statements/.html/english/problem.html" type="text/html"/>
+        <statement charset="UTF-8" language="russian" mathjax="true" path="statements/.html/russian/problem.html" type="text/html"/>
+        <statement language="english" path="statements/.pdf/english/problem.pdf" type="application/pdf"/>
+        <statement language="russian" path="statements/.pdf/russian/problem.pdf" type="application/pdf"/>
+    </statements>
+    <tutorials latex-pdf-mode="obsolete">
+        <tutorial charset="UTF-8" language="chinese" mathjax="true" path="statements/chinese/tutorial.tex" type="application/x-tex"/>
+        <tutorial charset="UTF-8" language="english" mathjax="true" path="statements/english/tutorial.tex" type="application/x-tex"/>
+        <tutorial charset="UTF-8" language="chinese" mathjax="true" path="statements/.html/chinese/tutorial.html" type="text/html"/>
+        <tutorial charset="UTF-8" language="english" mathjax="true" path="statements/.html/english/tutorial.html" type="text/html"/>
+        <tutorial language="english" path="statements/.pdf/english/tutorial.pdf" type="application/pdf"/>
+    </tutorials>
+    <judging cpu-name="Intel(R) Core(TM) i3-8100 CPU @ 3.60GHz" cpu-speed="3600" input-file="" output-file="" run-count="1">
+        <testset name="tests">
+            <time-limit>3000</time-limit>
+            <memory-limit>536870912</memory-limit>
+            <test-count>46</test-count>
+            <input-path-pattern>tests/%02d</input-path-pattern>
+            <answer-path-pattern>tests/%02d.a</answer-path-pattern>
+            <tests>
+                <test method="manual"/>
+                <test cmd="gen1 1" method="generated"/>
+                <test cmd="gen1 2" method="generated"/>
+                <test cmd="gen1 3" method="generated"/>
+                <test cmd="gen1 4" method="generated"/>
+                <test cmd="gen1 5" method="generated"/>
+                <test cmd="gen1 6" method="generated"/>
+                <test cmd="gen1 7" method="generated"/>
+                <test cmd="gen1 8" method="generated"/>
+                <test cmd="gen1 9" method="generated"/>
+                <test cmd="gen1 10" method="generated"/>
+                <test cmd="gen1 11" method="generated"/>
+                <test cmd="gen1 12" method="generated"/>
+                <test cmd="gen1 13" method="generated"/>
+                <test cmd="gen1 14" method="generated"/>
+                <test cmd="gen1 15" method="generated"/>
+                <test cmd="gen1 16" method="generated"/>
+                <test cmd="gen1 17" method="generated"/>
+                <test cmd="gen1 18" method="generated"/>
+                <test cmd="gen1 19" method="generated"/>
+                <test cmd="gen1 20" method="generated"/>
+                <test cmd="gen1 21" method="generated"/>
+                <test cmd="gen1 22" method="generated"/>
+                <test cmd="gen1 23" method="generated"/>
+                <test cmd="gen1 24" method="generated"/>
+                <test cmd="gen1 25" method="generated"/>
+                <test cmd="gen1 26" method="generated"/>
+                <test cmd="gen1 27" method="generated"/>
+                <test cmd="gen1 28" method="generated"/>
+                <test cmd="gen1 29" method="generated"/>
+                <test cmd="gen1 30" method="generated"/>
+                <test cmd="gen2 31 10" method="generated"/>
+                <test cmd="gen2 32 100" method="generated"/>
+                <test cmd="gen2 33 100" method="generated"/>
+                <test cmd="gen2 34 100" method="generated"/>
+                <test cmd="gen2 35 1000" method="generated"/>
+                <test cmd="gen2 36 1000" method="generated"/>
+                <test cmd="gen2 37 1000" method="generated"/>
+                <test cmd="gen2 38 11111" method="generated"/>
+                <test cmd="gen2 39 11111" method="generated"/>
+                <test cmd="gen2 40 11111" method="generated"/>
+                <test cmd="gen3" method="generated"/>
+                <test cmd="gen4" method="generated"/>
+                <test cmd="gen5" method="generated"/>
+                <test cmd="gen6" method="generated"/>
+                <test cmd="gen7" method="generated"/>
+            </tests>
+        </testset>
+        <testset name="pretests">
+            <time-limit>3000</time-limit>
+            <memory-limit>536870912</memory-limit>
+            <test-count>46</test-count>
+            <input-path-pattern>pretests/%02d</input-path-pattern>
+            <answer-path-pattern>pretests/%02d.a</answer-path-pattern>
+            <tests>
+                <test method="manual" sample="true"/>
+                <test cmd="gen1 1" method="generated"/>
+                <test cmd="gen1 2" method="generated"/>
+                <test cmd="gen1 3" method="generated"/>
+                <test cmd="gen1 4" method="generated"/>
+                <test cmd="gen1 5" method="generated"/>
+                <test cmd="gen1 6" method="generated"/>
+                <test cmd="gen1 7" method="generated"/>
+                <test cmd="gen1 8" method="generated"/>
+                <test cmd="gen1 9" method="generated"/>
+                <test cmd="gen1 10" method="generated"/>
+                <test cmd="gen1 11" method="generated"/>
+                <test cmd="gen1 12" method="generated"/>
+                <test cmd="gen1 13" method="generated"/>
+                <test cmd="gen1 14" method="generated"/>
+                <test cmd="gen1 15" method="generated"/>
+                <test cmd="gen1 16" method="generated"/>
+                <test cmd="gen1 17" method="generated"/>
+                <test cmd="gen1 18" method="generated"/>
+                <test cmd="gen1 19" method="generated"/>
+                <test cmd="gen1 20" method="generated"/>
+                <test cmd="gen1 21" method="generated"/>
+                <test cmd="gen1 22" method="generated"/>
+                <test cmd="gen1 23" method="generated"/>
+                <test cmd="gen1 24" method="generated"/>
+                <test cmd="gen1 25" method="generated"/>
+                <test cmd="gen1 26" method="generated"/>
+                <test cmd="gen1 27" method="generated"/>
+                <test cmd="gen1 28" method="generated"/>
+                <test cmd="gen1 29" method="generated"/>
+                <test cmd="gen1 30" method="generated"/>
+                <test cmd="gen2 31 10" method="generated"/>
+                <test cmd="gen2 32 100" method="generated"/>
+                <test cmd="gen2 33 100" method="generated"/>
+                <test cmd="gen2 34 100" method="generated"/>
+                <test cmd="gen2 35 1000" method="generated"/>
+                <test cmd="gen2 36 1000" method="generated"/>
+                <test cmd="gen2 37 1000" method="generated"/>
+                <test cmd="gen2 38 11111" method="generated"/>
+                <test cmd="gen2 39 11111" method="generated"/>
+                <test cmd="gen2 40 11111" method="generated"/>
+                <test cmd="gen3" method="generated"/>
+                <test cmd="gen4" method="generated"/>
+                <test cmd="gen5" method="generated"/>
+                <test cmd="gen6" method="generated"/>
+                <test cmd="gen7" method="generated"/>
+            </tests>
+        </testset>
+    </judging>
+    <files>
+        <resources>
+            <file path="files/defs.toml"/>
+            <file path="files/olymp.sty"/>
+            <file path="files/problem.tex"/>
+            <file path="files/statements.ftl"/>
+            <file path="files/testlib.h" type="h.g++"/>
+            <file path="files/tutorial.tex"/>
+        </resources>
+        <executables>
+            <executable>
+                <source path="files/gen1.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/gen1.exe" type="exe.win32"/>
+            </executable>
+            <executable>
+                <source path="files/gen2.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/gen2.exe" type="exe.win32"/>
+            </executable>
+            <executable>
+                <source path="files/gen3.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/gen3.exe" type="exe.win32"/>
+            </executable>
+            <executable>
+                <source path="files/gen4.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/gen4.exe" type="exe.win32"/>
+            </executable>
+            <executable>
+                <source path="files/gen5.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/gen5.exe" type="exe.win32"/>
+            </executable>
+            <executable>
+                <source path="files/gen6.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/gen6.exe" type="exe.win32"/>
+            </executable>
+            <executable>
+                <source path="files/gen7.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/gen7.exe" type="exe.win32"/>
+            </executable>
+            <executable>
+                <source path="files/val.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/val.exe" type="exe.win32"/>
+            </executable>
+        </executables>
+    </files>
+    <assets>
+        <checker name="std::ncmp.cpp" type="testlib">
+            <source path="files/check.cpp" type="cpp.g++17"/>
+            <binary path="check.exe" type="exe.win32"/>
+            <copy path="check.cpp"/>
+            <testset>
+                <test-count>0</test-count>
+                <input-path-pattern>files/tests/checker-tests/%02d</input-path-pattern>
+                <output-path-pattern>files/tests/checker-tests/%02d.o</output-path-pattern>
+                <answer-path-pattern>files/tests/checker-tests/%02d.a</answer-path-pattern>
+                <tests/>
+            </testset>
+        </checker>
+        <validators>
+            <validator>
+                <source path="files/val.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/val.exe" type="exe.win32"/>
+                <testset>
+                    <test-count>7</test-count>
+                    <input-path-pattern>files/tests/validator-tests/%02d</input-path-pattern>
+                    <tests>
+                        <test verdict="valid"/>
+                        <test verdict="invalid"/>
+                        <test verdict="invalid"/>
+                        <test verdict="valid"/>
+                        <test verdict="invalid"/>
+                        <test verdict="invalid"/>
+                        <test verdict="invalid"/>
+                    </tests>
+                </testset>
+            </validator>
+        </validators>
+        <solutions>
+            <solution tag="rejected">
+                <source path="solutions/bf.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/bf.exe" type="exe.win32"/>
+                <extra-tags>
+                    <extra-tag tag="rejected" testset="tests"/>
+                </extra-tags>
+            </solution>
+            <solution tag="accepted">
+                <source path="solutions/std.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/std.exe" type="exe.win32"/>
+                <extra-tags>
+                    <extra-tag tag="accepted" testset="tests"/>
+                </extra-tags>
+            </solution>
+            <solution tag="accepted">
+                <source path="solutions/std_cxr.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/std_cxr.exe" type="exe.win32"/>
+                <extra-tags>
+                    <extra-tag tag="accepted" testset="tests"/>
+                </extra-tags>
+            </solution>
+            <solution tag="main">
+                <source path="solutions/std_iter.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/std_iter.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="accepted">
+                <source path="solutions/std_with_arropt.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/std_with_arropt.exe" type="exe.win32"/>
+                <extra-tags>
+                    <extra-tag tag="accepted" testset="tests"/>
+                </extra-tags>
+            </solution>
+            <solution tag="rejected">
+                <source path="solutions/tle.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/tle.exe" type="exe.win32"/>
+                <extra-tags>
+                    <extra-tag tag="rejected" testset="tests"/>
+                </extra-tags>
+            </solution>
+            <solution tag="rejected">
+                <source path="solutions/tle2.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/tle2.exe" type="exe.win32"/>
+                <extra-tags>
+                    <extra-tag tag="rejected" testset="tests"/>
+                </extra-tags>
+            </solution>
+            <solution tag="wrong-answer">
+                <source path="solutions/wa1.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/wa1.exe" type="exe.win32"/>
+                <extra-tags>
+                    <extra-tag tag="wrong-answer" testset="tests"/>
+                </extra-tags>
+            </solution>
+            <solution tag="wrong-answer">
+                <source path="solutions/wa2.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/wa2.exe" type="exe.win32"/>
+                <extra-tags>
+                    <extra-tag tag="wrong-answer" testset="tests"/>
+                </extra-tags>
+            </solution>
+        </solutions>
+    </assets>
+    <properties>
+        <property name="tests-wellformed" value="true"/>
+    </properties>
+    <stresses>
+        <stress-count>0</stress-count>
+        <stress-path-pattern>stresses/%03d</stress-path-pattern>
+        <list/>
+    </stresses>
+    <tags>
+        <tag value="game theory"/>
+    </tags>
+</problem>

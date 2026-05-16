@@ -1,0 +1,10 @@
+You are given an array $a$ consisting of $n$ integers, as well as a parameter $k$ and an integer set $M=\{p, q\}$.
+
+You can perform the following operation on $a$ an arbitrary number of times (possibly zero):
+
+\begin{itemize}
+\item First, choose an interval $[l,r]$ ($1 \le l \le r \le n$) of length \textbf{at least} $k$ (i.e., $r-l+1\ge k$) and an integer $m \in M$;
+\item Then, set $a_i \gets a_i \bmod m$ for each $l \le i \le r$.
+\end{itemize}
+
+You have to find the minimum possible value of $\sum \limits_{i=1}^n a_i$ after all operations.

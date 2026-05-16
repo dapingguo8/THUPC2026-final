@@ -1,0 +1,34 @@
+<HTML><HEAD><META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <META content="no-cache" http-equiv="pragma">
+    <META content="-1" http-equiv="expires">
+    <META content="text/html;charset=UTF-8" http-equiv="content-type">
+    <LINK href="problem-statement.css" rel="stylesheet" type="text/css">
+    <TITLE>Лабиринт</TITLE>
+    <SCRIPT type="text/x-mathjax-config">
+        MathJax.Hub.Config({
+          tex2jax: {inlineMath: [['$$$','$$$']], displayMath: [['$$$$$$','$$$$$$']]}
+        });
+        </SCRIPT>
+        <SCRIPT async="" src="https://polygon.codeforces.com/lib/MathJax/MathJax.js?config=TeX-MML-AM_CHTML" type="text/javascript">
+    </SCRIPT>
+</HEAD><BODY>
+    <DIV class="problem-statement"><DIV class="header"><DIV class="title">Лабиринт</DIV><DIV class="time-limit"><DIV class="property-title">ограничение по времени на тест</DIV>4 секунды</DIV><DIV class="memory-limit"><DIV class="property-title">ограничение по памяти на тест</DIV>1024 мегабайта</DIV><DIV class="input-file input-standard"><DIV class="property-title">ввод</DIV>стандартный ввод</DIV><DIV class="output-file output-standard"><DIV class="property-title">вывод</DIV>стандартный вывод</DIV></DIV><DIV class="legend"><P>Есть сетка размера $$$(n+2) \times (n+2)$$$, где обе координаты принимают значения от $$$0$$$ до $$$n+1$$$ включительно. Все клетки по внешней границе сетки являются клетками-препятствиями.</P><P>Кроме того, в сетке есть ещё $$$m$$$ клеток-препятствий. $$$i$$$-я клетка-препятствие находится в точке $$$(x_i, y_i)$$$. <SPAN class="tex-font-style-bf">Гарантируется, что все препятствия (включая клетки внешней границы) 4-связны.</SPAN> То есть из любой клетки-препятствия можно добраться до любой другой, перемещаясь вверх, вниз, влево или вправо через другие клетки-препятствия.</P><P>Маленький L гуляет по этому лабиринту. Он не может заходить ни в одну клетку-препятствие. Если Маленький L находится в позиции $$$(x, y)$$$, он может сделать следующие ходы: </P><UL> <LI> Перейти по ортогонали в соседнюю клетку $$$(x+1,y)$$$, $$$(x-1,y)$$$, $$$(x,y+1)$$$ или $$$(x,y-1)$$$ за цену $$$2$$$. </LI><LI> Перейти по диагонали в соседнюю клетку $$$(x+1,y+1)$$$, $$$(x+1,y-1)$$$, $$$(x-1,y+1)$$$ или $$$(x-1,y-1)$$$ за цену $$$3$$$. </LI></UL><P></P><P>Есть $$$q$$$ запросов. Для каждого запроса заданы начальная и конечная точки. Нужно найти минимальную суммарную стоимость пути Маленького L из начальной точки в конечную. Если добраться до конечной точки невозможно, выведите $$$-1$$$.</P></DIV><P></P><P></P><DIV class="input-specification"><DIV class="section-title">Входные данные</DIV><P></P><P>В первой строке входных данных содержатся три целых числа $$$n$$$, $$$m$$$ и $$$q$$$ ($$$1 \le n \le 10^5$$$, $$$1 \le m, q \le 3 \cdot 10^5$$$).</P><P>Следующие $$$m$$$ строк содержат по два целых числа $$$x_i$$$ и $$$y_i$$$&nbsp;&mdash; координаты $$$i$$$-й клетки-препятствия. Гарантируется, что все координаты препятствий различны, и что все препятствия (включая клетки внешней границы) 4-связны.</P><P>Следующие $$$q$$$ строк содержат по четыре целых числа $$$s_x$$$, $$$s_y$$$, $$$t_x$$$ и $$$t_y$$$&nbsp;&mdash; запрос с начальной точкой $$$(s_x, s_y)$$$ и конечной точкой $$$(t_x, t_y)$$$. Гарантируется, что ни $$$(s_x,s_y)$$$, ни $$$(t_x,t_y)$$$ не являются клетками-препятствиями.</P></DIV><P></P><P></P><DIV class="output-specification"><DIV class="section-title">Выходные данные</DIV><P></P><P>Для каждого запроса выведите одно целое число&nbsp;&mdash; минимальную стоимость пути из начальной точки в конечную. Или выведите $$$-1$$$, если такого пути нет.</P></DIV><P></P><P></P><DIV class="sample-tests"><DIV class="section-title">Пример</DIV><P></P><P></P><DIV class="sample-test"><DIV class="input"><DIV class="title">Входные данные</DIV><PRE class="content" data-content="4 4 5
+2 1
+2 2
+3 2
+3 3
+1 1 1 2
+1 1 3 1
+4 1 1 4
+4 4 1 1
+2 3 3 1
+">
+<DIV class="test-example-line test-example-line-even test-example-line-0">4 4 5</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">2 1</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">2 2</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">3 2</DIV><DIV class="test-example-line test-example-line-even test-example-line-0">3 3</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">1 1 1 2</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">1 1 3 1</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">4 1 1 4</DIV><DIV class="test-example-line test-example-line-even test-example-line-4">4 4 1 1</DIV><DIV class="test-example-line test-example-line-odd test-example-line-5">2 3 3 1</DIV></PRE></DIV><DIV class="output"><DIV class="title">Выходные данные</DIV><PRE class="content">
+2
+16
+11
+10
+11
+</PRE></DIV></DIV></DIV><P></P><P></P><DIV class="note"><DIV class="section-title">Примечание</DIV><P></P><P>Для второго запроса можно пройти следующим образом: $$$(1, 1) \to (1, 2) \to (2, 3) \to (3, 4) \to (4, 3) \to (4, 2) \to (3, 1)$$$. Общая стоимость равна $$$2 + 3 + 3 + 3 + 2 + 3 = 16$$$.</P></DIV></DIV><P></P><P>  </P>
+
+</BODY></HTML>

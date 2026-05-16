@@ -1,0 +1,17 @@
+<HTML><HEAD><META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <META content="no-cache" http-equiv="pragma">
+    <META content="-1" http-equiv="expires">
+    <META content="text/html;charset=UTF-8" http-equiv="content-type">
+    <LINK href="problem-statement.css" rel="stylesheet" type="text/css">
+    <TITLE>Interval Mod</TITLE>
+    <SCRIPT type="text/x-mathjax-config">
+        MathJax.Hub.Config({
+          tex2jax: {inlineMath: [['$$$','$$$']], displayMath: [['$$$$$$','$$$$$$']]}
+        });
+        </SCRIPT>
+        <SCRIPT async="" src="https://polygon.codeforces.com/lib/MathJax/MathJax.js?config=TeX-MML-AM_CHTML" type="text/javascript">
+    </SCRIPT>
+</HEAD><BODY>
+    <DIV class="problem-statement"><DIV class="header"><DIV class="title">Interval Mod</DIV></DIV><DIV class="tutorial"><P>Let $$$f(x) = (x \bmod p) \bmod q$$$ and $$$g(x) = (x \bmod q) \bmod p$$$.</P><P>Let $$$A(l, r) = \min(\sum \limits_{l \le i \le r} f(a_i), \sum \limits_{l \le i \le r} g(a_i))$$$ and $$$B(l, r) = \sum \limits_{l \le i \le r} min(f(a_i), g(a_i))$$$.</P><P>The answer is $$$\min \limits_{i=1}^{n-k+1} (A(i, i+k-1) + B(1, i-1) + B(i+k, n))$$$.</P></DIV></DIV>   
+
+</BODY></HTML>

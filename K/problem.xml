@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<problem revision="41" short-name="treedir" url="https://polygon.codeforces.com/p1wjXkd/dapingguo7/treedir">
+    <names>
+        <name language="chinese" value="流光解密"/>
+        <name language="english" value="Oriented Journey"/>
+        <name language="russian" value="Ориентированное путешествие"/>
+    </names>
+    <statements latex-pdf-mode="obsolete">
+        <statement charset="UTF-8" language="chinese" mathjax="true" path="statements/chinese/problem.tex" type="application/x-tex"/>
+        <statement charset="UTF-8" language="english" mathjax="true" path="statements/english/problem.tex" type="application/x-tex"/>
+        <statement charset="UTF-8" language="russian" mathjax="true" path="statements/russian/problem.tex" type="application/x-tex"/>
+        <statement charset="UTF-8" language="chinese" mathjax="true" path="statements/.html/chinese/problem.html" type="text/html"/>
+        <statement charset="UTF-8" language="english" mathjax="true" path="statements/.html/english/problem.html" type="text/html"/>
+        <statement charset="UTF-8" language="russian" mathjax="true" path="statements/.html/russian/problem.html" type="text/html"/>
+    </statements>
+    <judging cpu-name="Intel(R) Core(TM) i3-8100 CPU @ 3.60GHz" cpu-speed="3600" input-file="" output-file="" run-count="2">
+        <testset name="tests">
+            <time-limit>3000</time-limit>
+            <memory-limit>268435456</memory-limit>
+            <test-count>10</test-count>
+            <input-path-pattern>tests/%02d</input-path-pattern>
+            <answer-path-pattern>tests/%02d.a</answer-path-pattern>
+            <tests>
+                <test description="File &quot;1.in&quot;" method="manual"/>
+                <test method="manual"/>
+                <test cmd="datagen_enum --n=5 --t=1" method="generated"/>
+                <test cmd="datagen_enum --n=6 --t=1" method="generated"/>
+                <test cmd="datagen_enum --n=7 --t=1" method="generated"/>
+                <test cmd="datagen_enum --n=7 --t=2" method="generated"/>
+                <test cmd="datagen_enum --n=10 --t=10000" method="generated"/>
+                <test cmd="datagen_enum --n=30 --t=10000 1" method="generated"/>
+                <test cmd="datagen_enum --n=30 --t=10000 2" method="generated"/>
+                <test cmd="datagen_enum --n=30 --t=10000 3" method="generated"/>
+            </tests>
+        </testset>
+        <testset name="pretests">
+            <time-limit>3000</time-limit>
+            <memory-limit>268435456</memory-limit>
+            <test-count>10</test-count>
+            <input-path-pattern>pretests/%02d</input-path-pattern>
+            <answer-path-pattern>pretests/%02d.a</answer-path-pattern>
+            <tests>
+                <test description="File &quot;1.in&quot;" method="manual" sample="true"/>
+                <test method="manual" sample="true"/>
+                <test cmd="datagen_enum --n=5 --t=1" method="generated"/>
+                <test cmd="datagen_enum --n=6 --t=1" method="generated"/>
+                <test cmd="datagen_enum --n=7 --t=1" method="generated"/>
+                <test cmd="datagen_enum --n=7 --t=2" method="generated"/>
+                <test cmd="datagen_enum --n=10 --t=10000" method="generated"/>
+                <test cmd="datagen_enum --n=30 --t=10000 1" method="generated"/>
+                <test cmd="datagen_enum --n=30 --t=10000 2" method="generated"/>
+                <test cmd="datagen_enum --n=30 --t=10000 3" method="generated"/>
+            </tests>
+        </testset>
+    </judging>
+    <files>
+        <resources>
+            <file path="files/defs.toml"/>
+            <file path="files/olymp.sty"/>
+            <file path="files/problem.tex"/>
+            <file path="files/statement_zh-cn.md"/>
+            <file path="files/statements.ftl"/>
+            <file path="files/testlib.h" type="h.g++"/>
+        </resources>
+        <attachments>
+            <file path="files/treedir_testing_tool.py" type="python.3"/>
+        </attachments>
+        <executables>
+            <executable>
+                <source path="files/chk.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/chk.exe" type="exe.win32"/>
+            </executable>
+            <executable>
+                <source path="files/datagen_center.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/datagen_center.exe" type="exe.win32"/>
+            </executable>
+            <executable>
+                <source path="files/datagen_chain.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/datagen_chain.exe" type="exe.win32"/>
+            </executable>
+            <executable>
+                <source path="files/datagen_enum.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/datagen_enum.exe" type="exe.win32"/>
+            </executable>
+            <executable>
+                <source path="files/datagen_repeat.cpp" type="cpp.g++17"/>
+                <binary path="files/datagen_repeat.exe" type="exe.win32"/>
+            </executable>
+            <executable>
+                <source path="files/interactive_lib.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/interactive_lib.exe" type="exe.win32"/>
+            </executable>
+            <executable>
+                <source path="files/val.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/val.exe" type="exe.win32"/>
+            </executable>
+        </executables>
+    </files>
+    <assets>
+        <checker type="testlib">
+            <source path="files/chk.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+            <binary path="check.exe" type="exe.win32"/>
+            <copy path="check.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+            <testset>
+                <test-count>1</test-count>
+                <input-path-pattern>files/tests/checker-tests/%02d</input-path-pattern>
+                <output-path-pattern>files/tests/checker-tests/%02d.o</output-path-pattern>
+                <answer-path-pattern>files/tests/checker-tests/%02d.a</answer-path-pattern>
+                <tests>
+                    <test verdict="ok"/>
+                </tests>
+            </testset>
+        </checker>
+        <interactor>
+            <source path="files/interactive_lib.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+            <binary path="files/interactive_lib.exe" type="exe.win32"/>
+            <runs>
+                <run>1</run>
+                <run>2</run>
+            </runs>
+        </interactor>
+        <validators>
+            <validator>
+                <source path="files/val.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/val.exe" type="exe.win32"/>
+                <testset>
+                    <test-count>1</test-count>
+                    <input-path-pattern>files/tests/validator-tests/%02d</input-path-pattern>
+                    <tests>
+                        <test verdict="valid"/>
+                    </tests>
+                </testset>
+            </validator>
+        </validators>
+        <solutions>
+            <solution tag="main">
+                <source path="solutions/ey_larger_s.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/ey_larger_s.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="wrong-answer">
+                <source path="solutions/std.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/std.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="rejected">
+                <source path="solutions/std2.cpp" type="cpp.g++17"/>
+                <binary path="solutions/std2.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="wrong-answer">
+                <source path="solutions/tl.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/tl.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="wrong-answer">
+                <source path="solutions/wa.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/wa.exe" type="exe.win32"/>
+            </solution>
+        </solutions>
+    </assets>
+    <properties>
+        <property name="tests-wellformed" value="true"/>
+    </properties>
+    <stresses>
+        <stress-count>0</stress-count>
+        <stress-path-pattern>stresses/%03d</stress-path-pattern>
+        <list/>
+    </stresses>
+    <tags>
+        <tag value="communication"/>
+        <tag value="constructive algorithms"/>
+        <tag value="interactive"/>
+    </tags>
+    <materials>
+        <material path="materials/testing-tool.zip" publish="with-statement"/>
+    </materials>
+</problem>

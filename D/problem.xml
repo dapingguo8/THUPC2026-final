@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<problem revision="7" short-name="mrds" url="https://polygon.codeforces.com/p7WJAur/Kratrissa/mrds">
+    <names>
+        <name language="chinese" value="幻光留影"/>
+    </names>
+    <statements latex-pdf-mode="obsolete">
+        <statement charset="UTF-8" language="chinese" mathjax="true" path="statements/chinese/problem.tex" type="application/x-tex"/>
+        <statement charset="UTF-8" language="chinese" mathjax="true" path="statements/.html/chinese/problem.html" type="text/html"/>
+    </statements>
+    <tutorials latex-pdf-mode="obsolete">
+        <tutorial charset="UTF-8" language="chinese" mathjax="true" path="statements/chinese/tutorial.tex" type="application/x-tex"/>
+        <tutorial charset="UTF-8" language="chinese" mathjax="true" path="statements/.html/chinese/tutorial.html" type="text/html"/>
+    </tutorials>
+    <judging cpu-name="Intel(R) Core(TM) i3-8100 CPU @ 3.60GHz" cpu-speed="3600" input-file="" output-file="" run-count="1">
+        <testset name="tests">
+            <time-limit>8000</time-limit>
+            <memory-limit>1073741824</memory-limit>
+            <test-count>113</test-count>
+            <input-path-pattern>tests/%02d</input-path-pattern>
+            <answer-path-pattern>tests/%02d.a</answer-path-pattern>
+            <tests>
+                <test method="manual" sample="true"/>
+                <test cmd="gen 12 20 --tree=prufer --order=shuffle --color=mixed --query=mixed --seed=19260817" method="generated"/>
+                <test cmd="gen 1000 1000 --tree=prufer --order=shuffle --color=mixed --query=mixed --seed=2" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=prufer --order=shuffle --color=mixed --query=random --seed=3" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=prufer --order=shuffle --color=mixed --query=point --seed=4" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=prufer --order=shuffle --color=mixed --query=sqrt --seed=5" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=prufer --order=shuffle --color=mixed --query=full --seed=6" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=prufer --order=shuffle --color=same --query=mixed --seed=7" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=prufer --order=shuffle --color=few --query=mixed --seed=8" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=prufer --order=shuffle --color=medium --query=mixed --seed=9" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=prufer --order=shuffle --color=random --query=mixed --seed=10" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=prufer --order=shuffle --color=many --query=mixed --seed=11" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=prufer --order=shuffle --color=mixed --query=mixed --seed=12" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=parent --order=shuffle --color=mixed --query=random --seed=13" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=parent --order=shuffle --color=mixed --query=point --seed=14" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=parent --order=shuffle --color=mixed --query=sqrt --seed=15" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=parent --order=shuffle --color=mixed --query=full --seed=16" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=parent --order=shuffle --color=same --query=mixed --seed=17" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=parent --order=shuffle --color=few --query=mixed --seed=18" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=parent --order=shuffle --color=medium --query=mixed --seed=19" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=parent --order=shuffle --color=random --query=mixed --seed=20" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=parent --order=shuffle --color=many --query=mixed --seed=21" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=parent --order=shuffle --color=mixed --query=mixed --seed=22" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=chain --order=shuffle --color=mixed --query=random --seed=23" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=chain --order=shuffle --color=mixed --query=point --seed=24" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=chain --order=shuffle --color=mixed --query=sqrt --seed=25" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=chain --order=shuffle --color=mixed --query=full --seed=26" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=chain --order=shuffle --color=same --query=mixed --seed=27" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=chain --order=shuffle --color=few --query=mixed --seed=28" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=chain --order=shuffle --color=medium --query=mixed --seed=29" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=chain --order=shuffle --color=random --query=mixed --seed=30" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=chain --order=shuffle --color=many --query=mixed --seed=31" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=chain --order=shuffle --color=mixed --query=mixed --seed=32" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=chain --order=chain_heavy --color=mixed --query=random --seed=33" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=chain --order=chain_heavy --color=mixed --query=point --seed=34" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=chain --order=chain_heavy --color=mixed --query=sqrt --seed=35" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=chain --order=chain_heavy --color=mixed --query=full --seed=36" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=chain --order=chain_heavy --color=same --query=mixed --seed=37" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=chain --order=chain_heavy --color=few --query=mixed --seed=38" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=chain --order=chain_heavy --color=medium --query=mixed --seed=39" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=chain --order=chain_heavy --color=random --query=mixed --seed=40" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=chain --order=chain_heavy --color=many --query=mixed --seed=41" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=chain --order=chain_heavy --color=mixed --query=mixed --seed=42" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=chain --order=odd_even --color=mixed --query=random --seed=43" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=chain --order=odd_even --color=mixed --query=point --seed=44" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=chain --order=odd_even --color=mixed --query=sqrt --seed=45" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=chain --order=odd_even --color=mixed --query=full --seed=46" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=chain --order=odd_even --color=same --query=mixed --seed=47" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=chain --order=odd_even --color=few --query=mixed --seed=48" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=chain --order=odd_even --color=medium --query=mixed --seed=49" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=chain --order=odd_even --color=random --query=mixed --seed=50" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=chain --order=odd_even --color=many --query=mixed --seed=51" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=chain --order=odd_even --color=mixed --query=mixed --seed=52" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=star --order=shuffle --color=mixed --query=random --seed=53" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=star --order=shuffle --color=mixed --query=point --seed=54" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=star --order=shuffle --color=mixed --query=sqrt --seed=55" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=star --order=shuffle --color=mixed --query=full --seed=56" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=star --order=shuffle --color=same --query=mixed --seed=57" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=star --order=shuffle --color=few --query=mixed --seed=58" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=star --order=shuffle --color=medium --query=mixed --seed=59" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=star --order=shuffle --color=random --query=mixed --seed=60" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=star --order=shuffle --color=many --query=mixed --seed=61" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=star --order=shuffle --color=mixed --query=mixed --seed=62" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=sqrt_binary --order=shuffle --color=mixed --query=random --seed=63" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=sqrt_binary --order=shuffle --color=mixed --query=point --seed=64" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=sqrt_binary --order=shuffle --color=mixed --query=sqrt --seed=65" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=sqrt_binary --order=shuffle --color=mixed --query=full --seed=66" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=sqrt_binary --order=shuffle --color=same --query=mixed --seed=67" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=sqrt_binary --order=shuffle --color=few --query=mixed --seed=68" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=sqrt_binary --order=shuffle --color=medium --query=mixed --seed=69" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=sqrt_binary --order=shuffle --color=random --query=mixed --seed=70" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=sqrt_binary --order=shuffle --color=many --query=mixed --seed=71" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=sqrt_binary --order=shuffle --color=mixed --query=mixed --seed=72" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=sqrt_star --order=shuffle --color=mixed --query=random --seed=73" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=sqrt_star --order=shuffle --color=mixed --query=point --seed=74" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=sqrt_star --order=shuffle --color=mixed --query=sqrt --seed=75" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=sqrt_star --order=shuffle --color=mixed --query=full --seed=76" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=sqrt_star --order=shuffle --color=same --query=mixed --seed=77" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=sqrt_star --order=shuffle --color=few --query=mixed --seed=78" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=sqrt_star --order=shuffle --color=medium --query=mixed --seed=79" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=sqrt_star --order=shuffle --color=random --query=mixed --seed=80" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=sqrt_star --order=shuffle --color=many --query=mixed --seed=81" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=sqrt_star --order=shuffle --color=mixed --query=mixed --seed=82" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=almost_chain --order=shuffle --color=mixed --query=random --seed=83" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=almost_chain --order=shuffle --color=mixed --query=point --seed=84" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=almost_chain --order=shuffle --color=mixed --query=sqrt --seed=85" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=almost_chain --order=shuffle --color=mixed --query=full --seed=86" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=almost_chain --order=shuffle --color=same --query=mixed --seed=87" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=almost_chain --order=shuffle --color=few --query=mixed --seed=88" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=almost_chain --order=shuffle --color=medium --query=mixed --seed=89" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=almost_chain --order=shuffle --color=random --query=mixed --seed=90" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=almost_chain --order=shuffle --color=many --query=mixed --seed=91" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=almost_chain --order=shuffle --color=mixed --query=mixed --seed=92" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=dandelion_top --order=shuffle --color=mixed --query=random --seed=93" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=dandelion_top --order=shuffle --color=mixed --query=point --seed=94" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=dandelion_top --order=shuffle --color=mixed --query=sqrt --seed=95" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=dandelion_top --order=shuffle --color=mixed --query=full --seed=96" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=dandelion_top --order=shuffle --color=same --query=mixed --seed=97" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=dandelion_top --order=shuffle --color=few --query=mixed --seed=98" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=dandelion_top --order=shuffle --color=medium --query=mixed --seed=99" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=dandelion_top --order=shuffle --color=random --query=mixed --seed=100" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=dandelion_top --order=shuffle --color=many --query=mixed --seed=101" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=dandelion_top --order=shuffle --color=mixed --query=mixed --seed=102" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=dandelion_bottom --order=shuffle --color=mixed --query=random --seed=103" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=dandelion_bottom --order=shuffle --color=mixed --query=point --seed=104" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=dandelion_bottom --order=shuffle --color=mixed --query=sqrt --seed=105" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=dandelion_bottom --order=shuffle --color=mixed --query=full --seed=106" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=dandelion_bottom --order=shuffle --color=same --query=mixed --seed=107" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=dandelion_bottom --order=shuffle --color=few --query=mixed --seed=108" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=dandelion_bottom --order=shuffle --color=medium --query=mixed --seed=109" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=dandelion_bottom --order=shuffle --color=random --query=mixed --seed=110" method="generated"/>
+                <test cmd="gen 100000 100000 --tree=dandelion_bottom --order=shuffle --color=many --query=mixed --seed=111" method="generated"/>
+                <test cmd="gen 100000 300000 --tree=dandelion_bottom --order=shuffle --color=mixed --query=mixed --seed=112" method="generated"/>
+            </tests>
+        </testset>
+    </judging>
+    <files>
+        <resources>
+            <file path="files/olymp.sty"/>
+            <file path="files/problem.tex"/>
+            <file path="files/statements.ftl"/>
+            <file path="files/testlib.h" type="h.g++"/>
+            <file path="files/tutorial.tex"/>
+        </resources>
+        <executables>
+            <executable>
+                <source path="files/gen.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/gen.exe" type="exe.win32"/>
+            </executable>
+            <executable>
+                <source path="files/validator.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/validator.exe" type="exe.win32"/>
+            </executable>
+        </executables>
+    </files>
+    <assets>
+        <checker name="std::fcmp.cpp" type="testlib">
+            <source path="files/check.cpp" type="cpp.g++17"/>
+            <binary path="check.exe" type="exe.win32"/>
+            <copy path="check.cpp"/>
+            <testset>
+                <test-count>0</test-count>
+                <input-path-pattern>files/tests/checker-tests/%02d</input-path-pattern>
+                <output-path-pattern>files/tests/checker-tests/%02d.o</output-path-pattern>
+                <answer-path-pattern>files/tests/checker-tests/%02d.a</answer-path-pattern>
+                <tests/>
+            </testset>
+        </checker>
+        <validators>
+            <validator>
+                <source path="files/validator.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/validator.exe" type="exe.win32"/>
+                <testset>
+                    <test-count>0</test-count>
+                    <input-path-pattern>files/tests/validator-tests/%02d</input-path-pattern>
+                    <tests/>
+                </testset>
+            </validator>
+        </validators>
+        <solutions>
+            <solution tag="time-limit-exceeded">
+                <source path="solutions/TL.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/TL.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="time-limit-exceeded">
+                <source path="solutions/brute.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/brute.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="main">
+                <source path="solutions/std.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/std.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="rejected">
+                <source path="solutions/std_ML.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/std_ML.exe" type="exe.win32"/>
+            </solution>
+        </solutions>
+    </assets>
+    <properties>
+        <property name="tests-wellformed" value="true"/>
+    </properties>
+    <stresses>
+        <stress-count>0</stress-count>
+        <stress-path-pattern>stresses/%03d</stress-path-pattern>
+        <list/>
+    </stresses>
+</problem>

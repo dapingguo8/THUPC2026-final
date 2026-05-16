@@ -1,0 +1,32 @@
+<HTML><HEAD><META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <META content="no-cache" http-equiv="pragma">
+    <META content="-1" http-equiv="expires">
+    <META content="text/html;charset=UTF-8" http-equiv="content-type">
+    <LINK href="problem-statement.css" rel="stylesheet" type="text/css">
+    <TITLE>Research</TITLE>
+    <SCRIPT type="text/x-mathjax-config">
+        MathJax.Hub.Config({
+          tex2jax: {inlineMath: [['$$$','$$$']], displayMath: [['$$$$$$','$$$$$$']]}
+        });
+        </SCRIPT>
+        <SCRIPT async="" src="https://polygon.codeforces.com/lib/MathJax/MathJax.js?config=TeX-MML-AM_CHTML" type="text/javascript">
+    </SCRIPT>
+</HEAD><BODY>
+    <DIV class="problem-statement"><DIV class="header"><DIV class="title">Research</DIV><DIV class="time-limit"><DIV class="property-title">time limit per test</DIV>3 seconds</DIV><DIV class="memory-limit"><DIV class="property-title">memory limit per test</DIV>512 megabytes</DIV><DIV class="input-file input-standard"><DIV class="property-title">input</DIV>standard input</DIV><DIV class="output-file output-standard"><DIV class="property-title">output</DIV>standard output</DIV></DIV><DIV class="legend"><P></P><P><SPAN class="tex-font-style-it">Research: Draw cards from 1 of the facedown Level Decks equal to your Research Amount. You may choose 1 to Build or File.</SPAN></P><P>Alice and Bob will play a game with a deck of cards. This deck consists of $$$n-1$$$ white cards and one green card. Initially, the green card is located at the $$$s$$$-th place from the top of the deck, with the number $$$1$$$ written on it. Both Alice and Bob know the place of the green card.</P><P>Alice goes first. In each turn, they should proceed as follows:</P><P></P><UL> <LI> Take $$$k$$$ cards from the top of the deck. (If the deck has fewer than $$$k$$$ cards, take all of them.) After that, discard $$$0$$$ or $$$1$$$ card among those $$$k$$$ cards, and put the remaining cards at the bottom of the deck in any order they like. </LI><LI> If the green card is discarded by Bob, the game ends immediately with a score of $$$0$$$. </LI><LI> If the green card is discarded by Alice, the game ends immediately with a score equal to the number written on the green card. </LI><LI> If Alice takes the green card and returns it to the deck, she should tell Bob the new location of the green card and increase the number on the green card by $$$1$$$. </LI></UL><P></P><P>Alice needs to maximize the score, while Bob needs to minimize it. You have to find the final score of the game if both of them play optimally. </P></DIV><P></P><P></P><DIV class="input-specification"><DIV class="section-title">Input</DIV><P></P><P>Each test contains multiple test cases. The first line contains the number of test cases $$$t$$$ ($$$1 \le t \le 50$$$). The description of the test cases follows. </P><P>The only line of each test case contains three integers $$$n$$$, $$$k$$$, and $$$s$$$ ($$$1\le n,k\le 10^9$$$, $$$1\le s\le n$$$).</P></DIV><P></P><P></P><DIV class="output-specification"><DIV class="section-title">Output</DIV><P></P><P>For each test case, if the game will never end, output a line with the word <SPAN class="tex-font-style-tt">Infinity</SPAN>; otherwise, output a single integer &mdash; the score of the game.</P></DIV><P></P><P></P><DIV class="sample-tests"><DIV class="section-title">Example</DIV><P></P><P></P><DIV class="sample-test"><DIV class="input"><DIV class="title">Input</DIV><PRE class="content" data-content="6
+3 2 1
+5 3 4
+10 3 1
+7 3 7
+817247666 7237 327476688
+610723117 332458760 292738094
+">
+<DIV class="test-example-line test-example-line-even test-example-line-0">6</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">3 2 1</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">5 3 4</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">10 3 1</DIV><DIV class="test-example-line test-example-line-even test-example-line-4">7 3 7</DIV><DIV class="test-example-line test-example-line-odd test-example-line-5">817247666 7237 327476688</DIV><DIV class="test-example-line test-example-line-even test-example-line-6">610723117 332458760 292738094</DIV></PRE></DIV><DIV class="output"><DIV class="title">Output</DIV><PRE class="content" data-content="2
+0
+2
+4
+3470
+278264358
+">
+<DIV class="test-example-line test-example-line-odd test-example-line-1">2</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">0</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">2</DIV><DIV class="test-example-line test-example-line-even test-example-line-4">4</DIV><DIV class="test-example-line test-example-line-odd test-example-line-5">3470</DIV><DIV class="test-example-line test-example-line-even test-example-line-6">278264358</DIV></PRE></DIV></DIV></DIV><P></P><P></P><DIV class="note"><DIV class="section-title">Note</DIV><P></P><P>In the first test case, an optimal process of the game is as follows. Alice should take $$$2$$$ cards from the top, discard nothing, and return the green card to the bottom of the deck. Then Bob should take $$$2$$$ white cards from the top and discard one. On the third turn, Alice should discard the green card with the number $$$2$$$ written on it.</P><P>In the second test case, Bob will take the green card first and discard it. Therefore, the score should be $$$0$$$.</P></DIV></DIV><P></P><P>  </P>
+
+</BODY></HTML>

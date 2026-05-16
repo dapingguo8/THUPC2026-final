@@ -1,0 +1,38 @@
+<HTML><HEAD><META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <META content="no-cache" http-equiv="pragma">
+    <META content="-1" http-equiv="expires">
+    <META content="text/html;charset=UTF-8" http-equiv="content-type">
+    <LINK href="problem-statement.css" rel="stylesheet" type="text/css">
+    <TITLE>Interval Mod</TITLE>
+    <SCRIPT type="text/x-mathjax-config">
+        MathJax.Hub.Config({
+          tex2jax: {inlineMath: [['$$$','$$$']], displayMath: [['$$$$$$','$$$$$$']]}
+        });
+        </SCRIPT>
+        <SCRIPT async="" src="https://polygon.codeforces.com/lib/MathJax/MathJax.js?config=TeX-MML-AM_CHTML" type="text/javascript">
+    </SCRIPT>
+</HEAD><BODY>
+    <DIV class="problem-statement"><DIV class="header"><DIV class="title">Interval Mod</DIV><DIV class="time-limit"><DIV class="property-title">time limit per test</DIV>2 seconds</DIV><DIV class="memory-limit"><DIV class="property-title">memory limit per test</DIV>256 megabytes</DIV><DIV class="input-file input-standard"><DIV class="property-title">input</DIV>standard input</DIV><DIV class="output-file output-standard"><DIV class="property-title">output</DIV>standard output</DIV></DIV><DIV class="legend"><P> </P><P>You are given an array $$$a$$$ consisting of $$$n$$$ integers, as well as a parameter $$$k$$$ and an integer set $$$M=\{p, q\}$$$.</P><P>You can perform the following operation on $$$a$$$ an arbitrary number of times (possibly zero):</P><P></P><UL> <LI> First, choose an interval $$$[l,r]$$$ ($$$1 \le l \le r \le n$$$) of length <SPAN class="tex-font-style-bf">at least</SPAN> $$$k$$$ (i.e., $$$r-l+1\ge k$$$) and an integer $$$m \in M$$$; </LI><LI> Then, set $$$a_i \gets a_i \bmod m$$$ for each $$$l \le i \le r$$$. </LI></UL><P></P><P>You have to find the minimum possible value of $$$\sum \limits_{i=1}^n a_i$$$ after all operations.</P></DIV><P></P><P></P><DIV class="input-specification"><DIV class="section-title">Input</DIV><P></P><P>Each test contains multiple test cases. The first line contains the number of test cases $$$t$$$ ($$$1 \le t \le 10^4$$$). The description of the test cases follows. </P><P>The first line of each test case contains four integers $$$n$$$, $$$k$$$, $$$p$$$, and $$$q$$$ ($$$1\le k\le n\le 10^5$$$, $$$1\le p \lt q\le 10^9$$$) &mdash; the length of $$$a$$$, the parameter, and the elements of $$$M$$$.</P><P>The second line contains $$$n$$$ integers $$$a_1, a_2, \ldots, a_n$$$ ($$$1\le a_i\le 10^9$$$) &mdash; the elements of $$$a$$$.</P><P>It is guaranteed that the sum of $$$n$$$ over all test cases does not exceed $$$10^5$$$. </P></DIV><P></P><P></P><DIV class="output-specification"><DIV class="section-title">Output</DIV><P></P><P>For each test case, output a single integer &mdash; the minimum possible value of $$$\sum \limits_{i=1}^n a_i$$$ after all operations.</P></DIV><P></P><P></P><DIV class="sample-tests"><DIV class="section-title">Example</DIV><P></P><P></P><DIV class="sample-test"><DIV class="input"><DIV class="title">Input</DIV><PRE class="content" data-content="6
+1 1 3 4
+2026
+3 2 10 20
+31 41 59
+4 3 3 4
+1 2 3 4
+6 4 9 20
+18 27 180 9 45 99
+7 4 3 5
+6 7 14 12 100 78 4
+9 4 244 353
+9982 4435 3998 2443 5399 8244 3539 9824 4353
+">
+<DIV class="test-example-line test-example-line-even test-example-line-0">6</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">1 1 3 4</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">2026</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">3 2 10 20</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">31 41 59</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">4 3 3 4</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">1 2 3 4</DIV><DIV class="test-example-line test-example-line-even test-example-line-4">6 4 9 20</DIV><DIV class="test-example-line test-example-line-even test-example-line-4">18 27 180 9 45 99</DIV><DIV class="test-example-line test-example-line-odd test-example-line-5">7 4 3 5</DIV><DIV class="test-example-line test-example-line-odd test-example-line-5">6 7 14 12 100 78 4</DIV><DIV class="test-example-line test-example-line-even test-example-line-6">9 4 244 353</DIV><DIV class="test-example-line test-example-line-even test-example-line-6">9982 4435 3998 2443 5399 8244 3539 9824 4353</DIV></PRE></DIV><DIV class="output"><DIV class="title">Output</DIV><PRE class="content" data-content="1
+11
+3
+0
+4
+569
+">
+<DIV class="test-example-line test-example-line-odd test-example-line-1">1</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">11</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">3</DIV><DIV class="test-example-line test-example-line-even test-example-line-4">0</DIV><DIV class="test-example-line test-example-line-odd test-example-line-5">4</DIV><DIV class="test-example-line test-example-line-even test-example-line-6">569</DIV></PRE></DIV></DIV></DIV><P></P><P></P><DIV class="note"><DIV class="section-title">Note</DIV><P></P><P>In the second test case, a possible way to obtain $$$\sum \limits_{i=1}^n a_i=11$$$ is to apply the following operation to $$$a$$$:</P><P></P><OL> <LI> Choose $$$[l,r]=[1,3]$$$ and $$$m=10$$$, then $$$a$$$ becomes $$$[1,1,9]$$$. </LI></OL><P></P><P>In the third test case, a possible way to obtain $$$\sum \limits_{i=1}^n a_i=3$$$ is to apply the following operations to $$$a$$$:</P><P></P><OL> <LI> Choose $$$[l,r]=[1,4]$$$ and $$$m=4$$$, then $$$a$$$ becomes $$$[1,2,3,0]$$$; </LI><LI> Choose $$$[l,r]=[2,4]$$$ and $$$m=3$$$, then $$$a$$$ becomes $$$[1,2,0,0]$$$. </LI></OL></DIV></DIV><P></P><P>  </P>
+
+</BODY></HTML>

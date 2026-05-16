@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<problem revision="20" short-name="graph" url="https://polygon.codeforces.com/p0eHK22/qwqkawaii/graph">
+    <names>
+        <name language="chinese" value="社交网络"/>
+        <name language="english" value="graph"/>
+    </names>
+    <statements latex-pdf-mode="obsolete">
+        <statement charset="UTF-8" language="chinese" mathjax="true" path="statements/chinese/problem.tex" type="application/x-tex"/>
+        <statement charset="UTF-8" language="english" mathjax="true" path="statements/english/problem.tex" type="application/x-tex"/>
+        <statement charset="UTF-8" language="chinese" mathjax="true" path="statements/.html/chinese/problem.html" type="text/html"/>
+        <statement charset="UTF-8" language="english" mathjax="true" path="statements/.html/english/problem.html" type="text/html"/>
+        <statement language="english" path="statements/.pdf/english/problem.pdf" type="application/pdf"/>
+    </statements>
+    <tutorials latex-pdf-mode="obsolete">
+        <tutorial charset="UTF-8" language="chinese" mathjax="true" path="statements/chinese/tutorial.tex" type="application/x-tex"/>
+        <tutorial charset="UTF-8" language="english" mathjax="true" path="statements/english/tutorial.tex" type="application/x-tex"/>
+        <tutorial charset="UTF-8" language="chinese" mathjax="true" path="statements/.html/chinese/tutorial.html" type="text/html"/>
+        <tutorial charset="UTF-8" language="english" mathjax="true" path="statements/.html/english/tutorial.html" type="text/html"/>
+        <tutorial language="english" path="statements/.pdf/english/tutorial.pdf" type="application/pdf"/>
+    </tutorials>
+    <judging cpu-name="Intel(R) Core(TM) i3-8100 CPU @ 3.60GHz" cpu-speed="3600" input-file="" output-file="" run-count="1">
+        <testset name="tests">
+            <time-limit>1000</time-limit>
+            <memory-limit>268435456</memory-limit>
+            <test-count>23</test-count>
+            <input-path-pattern>tests/%02d</input-path-pattern>
+            <answer-path-pattern>tests/%02d.a</answer-path-pattern>
+            <tests>
+                <test cmd="gen --o=0 --n=5" method="generated" sample="true"/>
+                <test cmd="gen --o=1 --n=500" method="generated"/>
+                <test cmd="gen --o=1 --n=1000" method="generated"/>
+                <test cmd="gen --o=1 --n=1500" method="generated"/>
+                <test cmd="gen --o=1 --n=1700" method="generated"/>
+                <test cmd="gen --o=1 --n=2000" method="generated"/>
+                <test cmd="gen --o=2 --n=200000" method="generated"/>
+                <test cmd="gen --o=2 --n=400000" method="generated"/>
+                <test cmd="gen --o=2 --n=600000" method="generated"/>
+                <test cmd="gen --o=2 --n=800000" method="generated"/>
+                <test cmd="gen --o=2 --n=1000000" method="generated"/>
+                <test cmd="gen --o=3 --n=1600" method="generated"/>
+                <test cmd="gen --o=3 --n=1700" method="generated"/>
+                <test cmd="gen --o=3 --n=1800" method="generated"/>
+                <test cmd="gen --o=3 --n=1900" method="generated"/>
+                <test cmd="gen --o=3 --n=2000" method="generated"/>
+                <test cmd="gen --o=4 --n=920000" method="generated"/>
+                <test cmd="gen --o=4 --n=940000" method="generated"/>
+                <test cmd="gen --o=4 --n=960000" method="generated"/>
+                <test cmd="gen --o=4 --n=980000" method="generated"/>
+                <test cmd="gen --o=4 --n=1000000" method="generated"/>
+                <test cmd="gen --o=5 --n=5" method="generated"/>
+                <test cmd="gen --o=6 --n=2" method="generated"/>
+            </tests>
+        </testset>
+    </judging>
+    <files>
+        <resources>
+            <file path="files/olymp.sty"/>
+            <file path="files/problem.tex"/>
+            <file path="files/statements.ftl"/>
+            <file path="files/testlib.h" type="h.g++"/>
+            <file path="files/tutorial.tex"/>
+        </resources>
+        <executables>
+            <executable>
+                <source path="files/checker.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/checker.exe" type="exe.win32"/>
+            </executable>
+            <executable>
+                <source path="files/gen.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/gen.exe" type="exe.win32"/>
+            </executable>
+            <executable>
+                <source path="files/val.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/val.exe" type="exe.win32"/>
+            </executable>
+        </executables>
+    </files>
+    <assets>
+        <checker type="testlib">
+            <source path="files/checker.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+            <binary path="check.exe" type="exe.win32"/>
+            <copy path="check.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+            <testset>
+                <test-count>3</test-count>
+                <input-path-pattern>files/tests/checker-tests/%02d</input-path-pattern>
+                <output-path-pattern>files/tests/checker-tests/%02d.o</output-path-pattern>
+                <answer-path-pattern>files/tests/checker-tests/%02d.a</answer-path-pattern>
+                <tests>
+                    <test verdict="presentation-error"/>
+                    <test verdict="wrong-answer"/>
+                    <test verdict="wrong-answer"/>
+                </tests>
+            </testset>
+        </checker>
+        <validators>
+            <validator>
+                <source path="files/val.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/val.exe" type="exe.win32"/>
+                <testset>
+                    <test-count>4</test-count>
+                    <input-path-pattern>files/tests/validator-tests/%02d</input-path-pattern>
+                    <tests>
+                        <test verdict="valid"/>
+                        <test verdict="invalid"/>
+                        <test verdict="invalid"/>
+                        <test verdict="invalid"/>
+                    </tests>
+                </testset>
+            </validator>
+        </validators>
+        <solutions>
+            <solution tag="accepted">
+                <source path="solutions/nlogn.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/nlogn.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="time-limit-exceeded-or-accepted">
+                <source path="solutions/slow.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/slow.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="main">
+                <source path="solutions/std.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/std.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="accepted">
+                <source path="solutions/std_val.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/std_val.exe" type="exe.win32"/>
+            </solution>
+        </solutions>
+    </assets>
+    <properties>
+        <property name="tests-wellformed" value="true"/>
+    </properties>
+    <stresses>
+        <stress-count>0</stress-count>
+        <stress-path-pattern>stresses/%03d</stress-path-pattern>
+        <list/>
+    </stresses>
+    <tags>
+        <tag value="graph theory"/>
+    </tags>
+</problem>

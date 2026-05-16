@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<problem revision="25" short-name="exp3" url="https://polygon.codeforces.com/p426zvH/xiaoziyao/exp3">
+    <names>
+        <name language="chinese" value="棋盘对弈游戏"/>
+        <name language="english" value="EXPloration, EXPloitation, and Gain Some EXPerience!"/>
+        <name language="russian" value="Алгоритм трёх EXP"/>
+    </names>
+    <statements latex-pdf-mode="obsolete">
+        <statement charset="UTF-8" language="chinese" mathjax="true" path="statements/chinese/problem.tex" type="application/x-tex"/>
+        <statement charset="UTF-8" language="english" mathjax="true" path="statements/english/problem.tex" type="application/x-tex"/>
+        <statement charset="UTF-8" language="russian" mathjax="true" path="statements/russian/problem.tex" type="application/x-tex"/>
+        <statement charset="UTF-8" language="chinese" mathjax="true" path="statements/.html/chinese/problem.html" type="text/html"/>
+        <statement charset="UTF-8" language="english" mathjax="true" path="statements/.html/english/problem.html" type="text/html"/>
+        <statement charset="UTF-8" language="russian" mathjax="true" path="statements/.html/russian/problem.html" type="text/html"/>
+        <statement language="english" path="statements/.pdf/english/problem.pdf" type="application/pdf"/>
+        <statement language="russian" path="statements/.pdf/russian/problem.pdf" type="application/pdf"/>
+    </statements>
+    <judging cpu-name="Intel(R) Core(TM) i3-8100 CPU @ 3.60GHz" cpu-speed="3600" input-file="" output-file="" run-count="1">
+        <testset name="tests">
+            <time-limit>5000</time-limit>
+            <memory-limit>1073741824</memory-limit>
+            <test-count>17</test-count>
+            <input-path-pattern>tests/%02d</input-path-pattern>
+            <answer-path-pattern>tests/%02d.a</answer-path-pattern>
+            <tests>
+                <test method="manual"/>
+                <test method="manual"/>
+                <test cmd="gen 1 123456" method="generated"/>
+                <test cmd="gen 2 123456" method="generated"/>
+                <test cmd="gen 3 123456" method="generated"/>
+                <test cmd="gen 4 123456" method="generated"/>
+                <test cmd="gen 5 123456" method="generated"/>
+                <test cmd="gen 6 123456" method="generated"/>
+                <test cmd="gen 7 123456" method="generated"/>
+                <test cmd="gen 8 123456" method="generated"/>
+                <test cmd="gen 9 123456" method="generated"/>
+                <test cmd="gen 10 123456" method="generated"/>
+                <test cmd="gen 11 123456" method="generated"/>
+                <test cmd="gen 12 234567" method="generated"/>
+                <test cmd="gen 13 123456" method="generated"/>
+                <test cmd="gen 14 123456" method="generated"/>
+                <test description="Added via external API by 'codeforces'. Had custom generator with line &quot;main&quot;, see attachment file main.cpp-for-test-17-09ba5d2f01cd101c212cc865f7950c39" method="manual"/>
+            </tests>
+        </testset>
+        <testset name="pretests">
+            <time-limit>5000</time-limit>
+            <memory-limit>1073741824</memory-limit>
+            <test-count>16</test-count>
+            <input-path-pattern>pretests/%02d</input-path-pattern>
+            <answer-path-pattern>pretests/%02d.a</answer-path-pattern>
+            <tests>
+                <test method="manual" sample="true"/>
+                <test method="manual" sample="true"/>
+                <test cmd="gen 1 123456" method="generated"/>
+                <test cmd="gen 2 123456" method="generated"/>
+                <test cmd="gen 3 123456" method="generated"/>
+                <test cmd="gen 4 123456" method="generated"/>
+                <test cmd="gen 5 123456" method="generated"/>
+                <test cmd="gen 6 123456" method="generated"/>
+                <test cmd="gen 7 123456" method="generated"/>
+                <test cmd="gen 8 123456" method="generated"/>
+                <test cmd="gen 9 123456" method="generated"/>
+                <test cmd="gen 10 123456" method="generated"/>
+                <test cmd="gen 11 123456" method="generated"/>
+                <test cmd="gen 12 234567" method="generated"/>
+                <test cmd="gen 13 123456" method="generated"/>
+                <test cmd="gen 14 123456" method="generated"/>
+            </tests>
+        </testset>
+    </judging>
+    <files>
+        <resources>
+            <file path="files/defs.toml"/>
+            <file path="files/olymp.sty"/>
+            <file path="files/problem.tex"/>
+            <file path="files/statements.ftl"/>
+            <file path="files/testlib.h" type="h.g++"/>
+        </resources>
+        <attachments>
+            <file path="files/main.cpp-for-test-17-09ba5d2f01cd101c212cc865f7950c39"/>
+        </attachments>
+        <executables>
+            <executable>
+                <source path="files/gen.cpp" type="cpp.g++17"/>
+                <binary path="files/gen.exe" type="exe.win32"/>
+            </executable>
+            <executable>
+                <source path="files/val.cpp" type="cpp.g++17"/>
+                <binary path="files/val.exe" type="exe.win32"/>
+            </executable>
+        </executables>
+    </files>
+    <assets>
+        <checker name="std::ncmp.cpp" type="testlib">
+            <source path="files/check.cpp" type="cpp.g++17"/>
+            <binary path="check.exe" type="exe.win32"/>
+            <copy path="check.cpp"/>
+            <testset>
+                <test-count>0</test-count>
+                <input-path-pattern>files/tests/checker-tests/%02d</input-path-pattern>
+                <output-path-pattern>files/tests/checker-tests/%02d.o</output-path-pattern>
+                <answer-path-pattern>files/tests/checker-tests/%02d.a</answer-path-pattern>
+                <tests/>
+            </testset>
+        </checker>
+        <validators>
+            <validator>
+                <source path="files/val.cpp" type="cpp.g++17"/>
+                <binary path="files/val.exe" type="exe.win32"/>
+                <testset>
+                    <test-count>9</test-count>
+                    <input-path-pattern>files/tests/validator-tests/%02d</input-path-pattern>
+                    <tests>
+                        <test verdict="invalid"/>
+                        <test verdict="invalid"/>
+                        <test verdict="invalid"/>
+                        <test verdict="invalid"/>
+                        <test verdict="valid"/>
+                        <test verdict="invalid"/>
+                        <test verdict="valid"/>
+                        <test verdict="invalid"/>
+                        <test verdict="invalid"/>
+                    </tests>
+                </testset>
+            </validator>
+        </validators>
+        <solutions>
+            <solution tag="rejected">
+                <source path="solutions/369879733_nifeshe_tl10.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/369879733_nifeshe_tl10.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="time-limit-exceeded-or-accepted">
+                <source path="solutions/369905463_nifeshe_tl12.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/369905463_nifeshe_tl12.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="rejected">
+                <source path="solutions/BF.cpp" type="cpp.g++17"/>
+                <binary path="solutions/BF.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="rejected">
+                <source path="solutions/BF2.cpp" type="cpp.g++17"/>
+                <binary path="solutions/BF2.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="rejected">
+                <source path="solutions/BF3.cpp" type="cpp.g++17"/>
+                <binary path="solutions/BF3.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="accepted">
+                <source path="solutions/reviewer.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/reviewer.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="accepted">
+                <source path="solutions/std-biggerthreshold.cpp" type="cpp.g++17"/>
+                <binary path="solutions/std-biggerthreshold.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="accepted">
+                <source path="solutions/std-onlydfs.cpp" type="cpp.g++17"/>
+                <binary path="solutions/std-onlydfs.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="wrong-answer">
+                <source path="solutions/std-smallerthreshold.cpp" type="cpp.g++17"/>
+                <binary path="solutions/std-smallerthreshold.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="main">
+                <source path="solutions/std.cpp" type="cpp.g++17"/>
+                <binary path="solutions/std.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="wrong-answer">
+                <source path="solutions/stdwithoutLL.cpp" type="cpp.g++17"/>
+                <binary path="solutions/stdwithoutLL.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="wrong-answer">
+                <source path="solutions/stdwithoutstop.cpp" type="cpp.g++17"/>
+                <binary path="solutions/stdwithoutstop.exe" type="exe.win32"/>
+            </solution>
+        </solutions>
+    </assets>
+    <properties>
+        <property name="tests-wellformed" value="true"/>
+    </properties>
+    <stresses>
+        <stress-count>0</stress-count>
+        <stress-path-pattern>stresses/%03d</stress-path-pattern>
+        <list/>
+    </stresses>
+    <tags>
+        <tag value="bitmasks"/>
+        <tag value="dp"/>
+        <tag value="greedy"/>
+    </tags>
+</problem>

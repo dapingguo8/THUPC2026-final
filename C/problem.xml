@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<problem revision="7" short-name="fourth" url="https://polygon.codeforces.com/p8yh9fg/Doqe/fourth">
+    <names>
+        <name language="chinese" value="零叉零寺"/>
+    </names>
+    <statements latex-pdf-mode="obsolete">
+        <statement charset="UTF-8" language="chinese" mathjax="true" path="statements/chinese/problem.tex" type="application/x-tex"/>
+        <statement charset="UTF-8" language="chinese" mathjax="true" path="statements/.html/chinese/problem.html" type="text/html"/>
+    </statements>
+    <tutorials latex-pdf-mode="obsolete">
+        <tutorial charset="UTF-8" language="chinese" mathjax="true" path="statements/chinese/tutorial.tex" type="application/x-tex"/>
+        <tutorial charset="UTF-8" language="chinese" mathjax="true" path="statements/.html/chinese/tutorial.html" type="text/html"/>
+    </tutorials>
+    <judging cpu-name="Intel(R) Core(TM) i3-8100 CPU @ 3.60GHz" cpu-speed="3600" input-file="" output-file="" run-count="1">
+        <testset name="tests">
+            <time-limit>1000</time-limit>
+            <memory-limit>1073741824</memory-limit>
+            <test-count>42</test-count>
+            <input-path-pattern>tests/%02d</input-path-pattern>
+            <answer-path-pattern>tests/%02d.a</answer-path-pattern>
+            <tests>
+                <test method="manual" sample="true"/>
+                <test cmd="script 5000000 100000000 2 1" method="generated"/>
+                <test cmd="script 5000000 100000000 3 1" method="generated"/>
+                <test cmd="script 5000000 100000000 4 1" method="generated"/>
+                <test cmd="script 5000000 100000000 5 1" method="generated"/>
+                <test cmd="script 5000000 100000000 6 1" method="generated"/>
+                <test cmd="script 5000000 100000000 7 1" method="generated"/>
+                <test cmd="script 5000000 100000000 8 1" method="generated"/>
+                <test cmd="script 5000000 100000000 9 1" method="generated"/>
+                <test cmd="script 5000000 100000000 23 1" method="generated"/>
+                <test cmd="script 5000000 100000000 36 1" method="generated"/>
+                <test cmd="script 5000000 100000000 128 1" method="generated"/>
+                <test cmd="script 5000000 100000000 512 1" method="generated"/>
+                <test cmd="script 5000000 100000000 1023 1" method="generated"/>
+                <test cmd="script 5000000 100000000 1025 1" method="generated"/>
+                <test cmd="script 5000000 100000000 52428 1" method="generated"/>
+                <test cmd="script 5000000 100000000 13421772 1" method="generated"/>
+                <test cmd="script 5000000 100000000 12635340 1" method="generated"/>
+                <test cmd="script 5000000 100000000 2 2" method="generated"/>
+                <test cmd="script 5000000 100000000 3 2" method="generated"/>
+                <test cmd="script 5000000 100000000 4 2" method="generated"/>
+                <test cmd="script 5000000 100000000 5 2" method="generated"/>
+                <test cmd="script 5000000 100000000 6 2" method="generated"/>
+                <test cmd="script 5000000 100000000 7 2" method="generated"/>
+                <test cmd="script 5000000 100000000 8 2" method="generated"/>
+                <test cmd="script 5000000 100000000 9 2" method="generated"/>
+                <test cmd="script 5000000 100000000 23 2" method="generated"/>
+                <test cmd="script 5000000 100000000 36 2" method="generated"/>
+                <test cmd="script 5000000 100000000 128 2" method="generated"/>
+                <test cmd="script 5000000 100000000 512 2" method="generated"/>
+                <test cmd="script 5000000 100000000 1023 2" method="generated"/>
+                <test cmd="script 5000000 100000000 1025 2" method="generated"/>
+                <test cmd="script 5000000 100000000 52428 2" method="generated"/>
+                <test cmd="script 5000000 100000000 13421772 2" method="generated"/>
+                <test cmd="script 5000000 100000000 12635340 2" method="generated"/>
+                <test cmd="script 5000000 100000000 2 3" method="generated"/>
+                <test cmd="script 5000000 100000000 4 3" method="generated"/>
+                <test cmd="script 5000000 100000000 8 3" method="generated"/>
+                <test cmd="script 5000000 100000000 65 4" method="generated"/>
+                <test cmd="script 5000000 100000000 67 4" method="generated"/>
+                <test method="manual"/>
+                <test method="manual"/>
+            </tests>
+        </testset>
+    </judging>
+    <files>
+        <resources>
+            <file path="files/olymp.sty"/>
+            <file path="files/problem.tex"/>
+            <file path="files/statements.ftl"/>
+            <file path="files/testlib.h" type="h.g++"/>
+            <file path="files/tutorial.tex"/>
+        </resources>
+        <executables>
+            <executable>
+                <source path="files/script.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/script.exe" type="exe.win32"/>
+            </executable>
+            <executable>
+                <source path="files/val.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/val.exe" type="exe.win32"/>
+            </executable>
+        </executables>
+    </files>
+    <assets>
+        <checker name="std::lcmp.cpp" type="testlib">
+            <source path="files/check.cpp" type="cpp.g++17"/>
+            <binary path="check.exe" type="exe.win32"/>
+            <copy path="check.cpp"/>
+            <testset>
+                <test-count>0</test-count>
+                <input-path-pattern>files/tests/checker-tests/%02d</input-path-pattern>
+                <output-path-pattern>files/tests/checker-tests/%02d.o</output-path-pattern>
+                <answer-path-pattern>files/tests/checker-tests/%02d.a</answer-path-pattern>
+                <tests/>
+            </testset>
+        </checker>
+        <validators>
+            <validator>
+                <source path="files/val.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/val.exe" type="exe.win32"/>
+                <testset>
+                    <test-count>7</test-count>
+                    <input-path-pattern>files/tests/validator-tests/%02d</input-path-pattern>
+                    <tests>
+                        <test verdict="invalid"/>
+                        <test verdict="valid"/>
+                        <test verdict="valid"/>
+                        <test verdict="valid"/>
+                        <test verdict="invalid"/>
+                        <test verdict="invalid"/>
+                        <test verdict="invalid"/>
+                    </tests>
+                </testset>
+            </validator>
+        </validators>
+        <solutions>
+            <solution tag="time-limit-exceeded">
+                <source path="solutions/bf.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/bf.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="rejected">
+                <source path="solutions/fast_bf.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/fast_bf.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="main">
+                <source path="solutions/std.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/std.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="accepted">
+                <source path="solutions/std1.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/std1.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="time-limit-exceeded-or-accepted">
+                <source path="solutions/std_umap.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/std_umap.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="accepted">
+                <source path="solutions/stdu.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/stdu.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="rejected">
+                <source path="solutions/ww.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/ww.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="rejected">
+                <source path="solutions/ww1.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/ww1.exe" type="exe.win32"/>
+            </solution>
+        </solutions>
+    </assets>
+    <properties>
+        <property name="tests-wellformed" value="true"/>
+    </properties>
+    <stresses>
+        <stress-count>0</stress-count>
+        <stress-path-pattern>stresses/%03d</stress-path-pattern>
+        <list/>
+    </stresses>
+</problem>

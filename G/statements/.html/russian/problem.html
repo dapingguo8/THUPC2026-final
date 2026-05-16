@@ -1,0 +1,32 @@
+<HTML><HEAD><META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <META content="no-cache" http-equiv="pragma">
+    <META content="-1" http-equiv="expires">
+    <META content="text/html;charset=UTF-8" http-equiv="content-type">
+    <LINK href="problem-statement.css" rel="stylesheet" type="text/css">
+    <TITLE>Исследование</TITLE>
+    <SCRIPT type="text/x-mathjax-config">
+        MathJax.Hub.Config({
+          tex2jax: {inlineMath: [['$$$','$$$']], displayMath: [['$$$$$$','$$$$$$']]}
+        });
+        </SCRIPT>
+        <SCRIPT async="" src="https://polygon.codeforces.com/lib/MathJax/MathJax.js?config=TeX-MML-AM_CHTML" type="text/javascript">
+    </SCRIPT>
+</HEAD><BODY>
+    <DIV class="problem-statement"><DIV class="header"><DIV class="title">Исследование</DIV><DIV class="time-limit"><DIV class="property-title">ограничение по времени на тест</DIV>3 секунды</DIV><DIV class="memory-limit"><DIV class="property-title">ограничение по памяти на тест</DIV>512 мегабайт</DIV><DIV class="input-file input-standard"><DIV class="property-title">ввод</DIV>стандартный ввод</DIV><DIV class="output-file output-standard"><DIV class="property-title">вывод</DIV>стандартный вывод</DIV></DIV><DIV class="legend"><P></P><P><SPAN class="tex-font-style-it">Исследовать: возьмите карты из одной из закрытых колод в количестве, равном вашему показателю исследования. Вы можете выбрать одну карту: Построить или Сохранить.</SPAN></P><P>Алиса и Боб играют в игру с колодой карт. Эта колода состоит из $$$n-1$$$ белых карт и одной зелёной карты. Изначально зелёная карта находится на $$$s$$$-м месте сверху колоды, и на ней написано число $$$1$$$. И Алиса, и Боб знают, где находится зелёная карта.</P><P>Алиса ходит первой. На каждом ходу они должны действовать следующим образом:</P><P></P><UL> <LI> Взять $$$k$$$ карт сверху колоды. (Если в колоде меньше чем $$$k$$$ карт, взять все карты.) После этого выбросить $$$0$$$ или $$$1$$$ карту среди этих $$$k$$$ карт и положить оставшиеся карты в нижнюю часть колоды в любом порядке. </LI><LI> Если Боб выбрасывает зелёную карту, игра немедленно заканчивается, а счёт равен $$$0$$$. </LI><LI> Если Алиса выбрасывает зелёную карту, игра немедленно заканчивается, а счёт равен числу, написанному на зелёной карте. </LI><LI> Если Алиса берёт зелёную карту и возвращает её в колоду, она должна сообщить Бобу новое положение зелёной карты и увеличить число на зелёной карте на $$$1$$$. </LI></UL><P></P><P>Алиса должна максимизировать счёт, а Боб&nbsp;&mdash; минимизировать его. Требуется найти итоговый счёт игры, если оба играют оптимально.</P></DIV><P></P><P></P><DIV class="input-specification"><DIV class="section-title">Входные данные</DIV><P></P><P>Каждый тест состоит из нескольких наборов входных данных. В первой строке находится одно целое число $$$t$$$ ($$$1 \le t \le 50$$$)&nbsp;&mdash; количество наборов входных данных. Далее следует описание наборов входных данных. </P><P>В единственной строке каждого набора входных данных содержатся три целых числа $$$n$$$, $$$k$$$ и $$$s$$$ ($$$1\le n,k\le 10^9$$$, $$$1\le s\le n$$$).</P></DIV><P></P><P></P><DIV class="output-specification"><DIV class="section-title">Выходные данные</DIV><P></P><P>Для каждого набора входных данных, если игра никогда не закончится, выведите строку <SPAN class="tex-font-style-tt">Infinity</SPAN>; иначе выведите одно целое число&nbsp;&mdash; счёт игры.</P></DIV><P></P><P></P><DIV class="sample-tests"><DIV class="section-title">Пример</DIV><P></P><P></P><DIV class="sample-test"><DIV class="input"><DIV class="title">Входные данные</DIV><PRE class="content" data-content="6
+3 2 1
+5 3 4
+10 3 1
+7 3 7
+817247666 7237 327476688
+610723117 332458760 292738094
+">
+<DIV class="test-example-line test-example-line-even test-example-line-0">6</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">3 2 1</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">5 3 4</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">10 3 1</DIV><DIV class="test-example-line test-example-line-even test-example-line-4">7 3 7</DIV><DIV class="test-example-line test-example-line-odd test-example-line-5">817247666 7237 327476688</DIV><DIV class="test-example-line test-example-line-even test-example-line-6">610723117 332458760 292738094</DIV></PRE></DIV><DIV class="output"><DIV class="title">Выходные данные</DIV><PRE class="content" data-content="2
+0
+2
+4
+3470
+278264358
+">
+<DIV class="test-example-line test-example-line-odd test-example-line-1">2</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">0</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">2</DIV><DIV class="test-example-line test-example-line-even test-example-line-4">4</DIV><DIV class="test-example-line test-example-line-odd test-example-line-5">3470</DIV><DIV class="test-example-line test-example-line-even test-example-line-6">278264358</DIV></PRE></DIV></DIV></DIV><P></P><P></P><DIV class="note"><DIV class="section-title">Примечание</DIV><P></P><P>В первом наборе входных данных оптимальный ход игры выглядит так. Алиса должна взять $$$2$$$ карты сверху, ничего не выбрасывать и вернуть зелёную карту в нижнюю часть колоды. Затем Боб должен взять $$$2$$$ белые карты сверху и выбросить одну. На третьем ходу Алиса должна выбросить зелёную карту с числом $$$2$$$.</P><P>Во втором наборе входных данных Боб первым возьмёт зелёную карту и выбросит её. Поэтому счёт должен быть равен $$$0$$$.</P></DIV></DIV><P></P><P>  </P>
+
+</BODY></HTML>

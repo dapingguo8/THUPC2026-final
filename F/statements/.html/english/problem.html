@@ -1,0 +1,59 @@
+<HTML><HEAD><META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <META content="no-cache" http-equiv="pragma">
+    <META content="-1" http-equiv="expires">
+    <META content="text/html;charset=UTF-8" http-equiv="content-type">
+    <LINK href="problem-statement.css" rel="stylesheet" type="text/css">
+    <TITLE>EXPloration, EXPloitation, and Gain Some EXPerience!</TITLE>
+    <SCRIPT type="text/x-mathjax-config">
+        MathJax.Hub.Config({
+          tex2jax: {inlineMath: [['$$$','$$$']], displayMath: [['$$$$$$','$$$$$$']]}
+        });
+        </SCRIPT>
+        <SCRIPT async="" src="https://polygon.codeforces.com/lib/MathJax/MathJax.js?config=TeX-MML-AM_CHTML" type="text/javascript">
+    </SCRIPT>
+</HEAD><BODY>
+    <DIV class="problem-statement"><DIV class="header"><DIV class="title">EXPloration, EXPloitation, and Gain Some EXPerience!</DIV><DIV class="time-limit"><DIV class="property-title">time limit per test</DIV>5 seconds</DIV><DIV class="memory-limit"><DIV class="property-title">memory limit per test</DIV>1024 megabytes</DIV><DIV class="input-file input-standard"><DIV class="property-title">input</DIV>standard input</DIV><DIV class="output-file output-standard"><DIV class="property-title">output</DIV>standard output</DIV></DIV><DIV class="legend"><P> </P><P><SPAN class="tex-font-style-it">Years later, Shiro and White both enrolled in THU. After learning about the EXP3 algorithm for the "Multi-armed Bandit" problem in class, they suddenly had a whim and devised a game unrelated to this.</SPAN></P><P>There are $$$n$$$ positions arranged in a row, numbered $$$1,2,\ldots,n$$$ from front to back. Each position can be in one of two states: <SPAN class="tex-font-style-it">blackened</SPAN> or <SPAN class="tex-font-style-it">unblackened</SPAN>. Shiro's piece starts at position $$$1$$$, and White's piece starts at position $$$2$$$. At the beginning of the game, only positions $$$1$$$ and $$$2$$$ are <SPAN class="tex-font-style-it">blackened</SPAN>.</P><P>The players take turns making moves, with Shiro going first. In each turn, the current player must choose their own piece and jump forward $$$1$$$ to $$$4$$$ steps to an <SPAN class="tex-font-style-bf">unblackened</SPAN> position, and <SPAN class="tex-font-style-it">blacken</SPAN> the position they land on. If a player cannot make a legal move (i.e., all positions within $$$1$$$ to $$$4$$$ steps forward from their current position are either beyond $$$n$$$ or already <SPAN class="tex-font-style-it">blackened</SPAN>), the player will skip this turn (i.e., make no move).</P><P>The game ends when <SPAN class="tex-font-style-bf">both</SPAN> Shiro and White cannot make any valid move. It is easy to prove that the game is guaranteed to terminate within a finite number of steps.</P><P>For each $$$3\le k\le n$$$, position $$$k$$$ has a <SPAN class="tex-font-style-bf">positive</SPAN> integer weight $$$a_k$$$. Whenever a player <SPAN class="tex-font-style-it">blackens</SPAN> such a position $$$k$$$, their score increases by $$$a_k$$$. Both Shiro and White start with a score of $$$0$$$, and both of them aim to maximize the difference between their own score and their opponent's score by the end of the game.</P><P>Let $$$d=s_1 - s_2$$$, where $$$s_1$$$ is Shiro's score and $$$s_2$$$ is White's score. Shiro and White want to know: if both players act according to optimal strategies, what will be the value of $$$d$$$ after the game ends? Since this problem is too complex, they have turned to you from THUSAA. You have to help them solve the problem.</P></DIV><P></P><P></P><DIV class="input-specification"><DIV class="section-title">Input</DIV><P></P><P>Each test contains multiple test cases. The first line contains the number of test cases $$$t$$$ ($$$1 \le t \le 1000$$$). The description of the test cases follows. </P><P>The first line of each test case contains a single integer $$$n$$$ ($$$6\le n\le 10^5$$$) &mdash; the number of positions.</P><P>The second line contains $$$n-2$$$ integers $$$a_3, a_4, \ldots, a_n$$$ ($$$1\le a_i\le 10^9$$$) &mdash; the weights of positions $$$3$$$ to $$$n$$$.</P><P>It is guaranteed that the sum of $$$n$$$ over all test cases does not exceed $$$10^5$$$. </P></DIV><P></P><P></P><DIV class="output-specification"><DIV class="section-title">Output</DIV><P></P><P>For each test case, output a single integer &mdash; the final value of $$$d$$$.</P></DIV><P></P><P></P><DIV class="sample-tests"><DIV class="section-title">Examples</DIV><P></P><P></P><DIV class="sample-test"><DIV class="input"><DIV class="title">Input</DIV><PRE class="content" data-content="6
+6
+1 6 3 4
+10
+1 1 1 1 1 1 1 1
+10
+1 1 1 1 1 1 1 10
+9
+1 1 1 1 1 1 10
+8
+10 1 1 1 1 100
+10
+1000000000 1 1000000000 1 1000000000 1 1000000000 1
+">
+<DIV class="test-example-line test-example-line-even test-example-line-0">6</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">6</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">1 6 3 4</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">10</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">1 1 1 1 1 1 1 1</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">10</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">1 1 1 1 1 1 1 10</DIV><DIV class="test-example-line test-example-line-even test-example-line-4">9</DIV><DIV class="test-example-line test-example-line-even test-example-line-4">1 1 1 1 1 1 10</DIV><DIV class="test-example-line test-example-line-odd test-example-line-5">8</DIV><DIV class="test-example-line test-example-line-odd test-example-line-5">10 1 1 1 1 100</DIV><DIV class="test-example-line test-example-line-even test-example-line-6">10</DIV><DIV class="test-example-line test-example-line-even test-example-line-6">1000000000 1 1000000000 1 1000000000 1 1000000000 1</DIV></PRE></DIV><DIV class="output"><DIV class="title">Output</DIV><PRE class="content" data-content="5
+0
+-7
+8
+90
+1000000000
+">
+<DIV class="test-example-line test-example-line-odd test-example-line-1">5</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">0</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">-7</DIV><DIV class="test-example-line test-example-line-even test-example-line-4">8</DIV><DIV class="test-example-line test-example-line-odd test-example-line-5">90</DIV><DIV class="test-example-line test-example-line-even test-example-line-6">1000000000</DIV></PRE></DIV><DIV class="input"><DIV class="title">Input</DIV><PRE class="content" data-content="6
+9
+7 6 2 2 5 8 7
+10
+8 26 18 1 11 9 15 9
+11
+8 3 9 2 3 4 8 8 7
+12
+5 6 5 3 1 2 1 1 5 4
+15
+6 6 7 2 2 2 5 2 2 4 7 7 7
+18
+7 4 5 1 2 6 7 5 7 3 7 3 6 5 6 6
+">
+<DIV class="test-example-line test-example-line-even test-example-line-0">6</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">9</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">7 6 2 2 5 8 7</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">10</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">8 26 18 1 11 9 15 9</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">11</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">8 3 9 2 3 4 8 8 7</DIV><DIV class="test-example-line test-example-line-even test-example-line-4">12</DIV><DIV class="test-example-line test-example-line-even test-example-line-4">5 6 5 3 1 2 1 1 5 4</DIV><DIV class="test-example-line test-example-line-odd test-example-line-5">15</DIV><DIV class="test-example-line test-example-line-odd test-example-line-5">6 6 7 2 2 2 5 2 2 4 7 7 7</DIV><DIV class="test-example-line test-example-line-even test-example-line-6">18</DIV><DIV class="test-example-line test-example-line-even test-example-line-6">7 4 5 1 2 6 7 5 7 3 7 3 6 5 6 6</DIV></PRE></DIV><DIV class="output"><DIV class="title">Output</DIV><PRE class="content" data-content="5
+13
+8
+3
+9
+9
+">
+<DIV class="test-example-line test-example-line-odd test-example-line-1">5</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">13</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">8</DIV><DIV class="test-example-line test-example-line-even test-example-line-4">3</DIV><DIV class="test-example-line test-example-line-odd test-example-line-5">9</DIV><DIV class="test-example-line test-example-line-even test-example-line-6">9</DIV></PRE></DIV></DIV></DIV><P></P><P></P><DIV class="note"><DIV class="section-title">Note</DIV><P></P><P>The following is the explanation for the first example test:</P><P>We use the character <SPAN class="tex-font-style-tt">O</SPAN> to denote a position that has not been visited by anyone, <SPAN class="tex-font-style-tt">S</SPAN> to denote a position visited by Shiro, and <SPAN class="tex-font-style-tt">W</SPAN> to denote a position visited by White. Then, the final configuration can be represented by a string of length $$$n-2$$$, and this string uniquely corresponds to the sequence of moves made by both players.</P><P>For the first test case, consider Shiro's first move as the starting player: </P><UL> <LI> She cannot move to position $$$2$$$, because it is already occupied by White; </LI><LI> If her first move is to position $$$3$$$, then the final state is <SPAN class="tex-font-style-tt">SWWS</SPAN> (score difference is $$$-6$$$); </LI><LI> If her first move is to position $$$4$$$, then the final state is <SPAN class="tex-font-style-tt">OSSW</SPAN> (score difference is $$$5$$$); </LI><LI> If her first move is to position $$$5$$$, then the final state is <SPAN class="tex-font-style-tt">OOSW</SPAN> (score difference is $$$-1$$$); </LI></UL><P></P><P>Therefore, the optimal final state is <SPAN class="tex-font-style-tt">OSSW</SPAN>, with a score difference of $$$5$$$.</P><P>For the second test case, one possible final state is <SPAN class="tex-font-style-tt">SWSWSWSW</SPAN>, with a score difference of $$$0$$$.</P><P>For the third test case, White can secure the farthest position $$$10$$$ in two moves, which Shiro cannot reach. Therefore, one possible strategy for Shiro is to make a large forward move to prevent White from delaying further. The corresponding final state is <SPAN class="tex-font-style-tt">OOSWSSSW</SPAN>, with a score difference of $$$-7$$$.</P><P>For the fourth test case, one possible final state is <SPAN class="tex-font-style-tt">OOSWWWS</SPAN>, with a score difference of $$$8$$$.</P><P>For the fifth test case, one possible final state is <SPAN class="tex-font-style-tt">WWSWSS</SPAN>, with a score difference of $$$90$$$.</P><P>For the sixth test case, one possible final state is <SPAN class="tex-font-style-tt">OOSWSOWS</SPAN>, with a score difference of $$$1\,000\,000\,000$$$.</P></DIV></DIV><P></P><P>  </P>
+
+</BODY></HTML>

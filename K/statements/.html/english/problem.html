@@ -1,0 +1,72 @@
+<HTML><HEAD><META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <META content="no-cache" http-equiv="pragma">
+    <META content="-1" http-equiv="expires">
+    <META content="text/html;charset=UTF-8" http-equiv="content-type">
+    <LINK href="problem-statement.css" rel="stylesheet" type="text/css">
+    <TITLE>Oriented Journey</TITLE>
+    <SCRIPT type="text/x-mathjax-config">
+        MathJax.Hub.Config({
+          tex2jax: {inlineMath: [['$$$','$$$']], displayMath: [['$$$$$$','$$$$$$']]}
+        });
+        </SCRIPT>
+        <SCRIPT async="" src="https://polygon.codeforces.com/lib/MathJax/MathJax.js?config=TeX-MML-AM_CHTML" type="text/javascript">
+    </SCRIPT>
+</HEAD><BODY>
+    <DIV class="problem-statement"><DIV class="header"><DIV class="title">Oriented Journey</DIV><DIV class="time-limit"><DIV class="property-title">time limit per test</DIV>3 seconds</DIV><DIV class="memory-limit"><DIV class="property-title">memory limit per test</DIV>256 megabytes</DIV><DIV class="input-file input-standard"><DIV class="property-title">input</DIV>standard input</DIV><DIV class="output-file output-standard"><DIV class="property-title">output</DIV>standard output</DIV></DIV><DIV class="legend"><P></P><P><SPAN class="tex-font-style-it">This is a run-twice (communication) interactive problem.</SPAN></P><P>There are two players: Player A (Neri) and Player B (Mashiro). The jury will first interact with Player A. After Player A ends their interaction, the jury will interact with Player B. Note that Player A and Player B may not directly pass information to each other; both players are only able to send information to or receive information from the jury, but they may agree on the strategy they will use to communicate.</P><P>Before the interaction, the jury determines an undirected tree $$$T$$$ of size $$$n$$$ and an integer $$$s$$$ ($$$1\le s\le 2^{n-1}$$$). These values are consistent across both players.</P><P>Player A (Neri) first receives the two integers $$$n$$$ and $$$s$$$ from the jury without acquiring extra information about the tree $$$T$$$. Then, the jury will interact with Neri for exactly $$$n-1$$$ rounds. In each round of interaction:</P><P></P><UL> <LI> The jury will reveal an undirected edge of $$$T$$$ to Neri, and then Neri needs to assign a direction to it <SPAN class="tex-font-style-bf">immediately</SPAN>. </LI></UL><P></P><P>Note that all $$$n-1$$$ edges of $$$T$$$ are directed after this interaction, forming a new directed tree $$$T'$$$.</P><P>Player B (Mashiro) receives the directed tree $$$T'$$$ created in the interaction between Neri and the jury. Her task is to determine the value of $$$s$$$ according to the information she receives.</P><P>Neri wants to ensure that Mashiro can determine the integer $$$s$$$. Your task is to act as both players and determine an optimal interaction strategy for both players so that Mashiro can determine the integer $$$s$$$ correctly.</P><P><SPAN class="tex-font-size-large-1"><SPAN class="tex-font-style-bf">First Run</SPAN></SPAN></P><P>Your code will be run exactly two times on each test. On the first run, you will be Player A (Neri).</P><P><SPAN class="tex-font-style-bf">Input</SPAN></P><P>The first line of the input contains two integers $$$t$$$ and $$$q$$$ ($$$1 \le t \le 10^4$$$, $$$q=1$$$) &mdash; the number of test cases and the run number. Here, the purpose of giving $$$q=1$$$ is so your program recognizes that this is its first run, and it should act as Player A (Neri).</P><P>For each test case, you should first read two integers $$$n$$$ and $$$s$$$ ($$$3\le n \le 30$$$, $$$1\le s \le 2^{n-1}$$$) &mdash; the size of $$$T$$$ and the integer to deliver.</P><P><SPAN class="tex-font-style-bf">Interaction</SPAN></P><P>For each test case, recall that you will first receive $$$n$$$ and $$$s$$$ in the input from the jury according to the input format above. Then, you need to interact with the jury exactly $$$n-1$$$ times:</P><P></P><UL> <LI> First, read two integers $$$u$$$ and $$$v$$$ ($$$1\le u  \lt  v\le n$$$) from the jury, denoting that there is an undirected edge $$$(u,v)$$$ in $$$T$$$; </LI><LI> Then, print two integers $$$a$$$ and $$$b$$$ on a new line to the jury, separated by a space, where $$$(a,b)$$$ is either $$$(u,v)$$$ or $$$(v,u)$$$. Printing $$$(a,b)=(u,v)$$$ means you assign the direction $$$u\rightarrow v$$$, and printing $$$(a,b)=(v,u)$$$ means you assign the direction $$$v\rightarrow u$$$. </LI></UL><P></P><P>Note that you must assign the direction for the current undirected edge <SPAN class="tex-font-style-bf">before</SPAN> acquiring the information of the next one.</P><P>After that, you will either proceed to the next test case, or your program must terminate if you have processed every test case.</P><P>The interactor is <SPAN class="tex-font-style-bf">not</SPAN> adaptive, which means that the tree $$$T$$$ in each test case is fixed before any interaction.</P><P>After each round of interaction do not forget to output the end of line and flush$$$^{\text{&lowast;}}$$$ the output. Otherwise, you will get <SPAN class="tex-font-style-tt">Idleness limit exceeded</SPAN> verdict.</P><P>If, at any interaction step, you read $$$-1$$$ instead of valid data, your solution must exit immediately. This means that your solution will receive <SPAN class="tex-font-style-tt">Wrong answer</SPAN> because of an invalid interaction or any other mistake. Failing to exit can result in an arbitrary verdict because your solution will continue to read from a closed stream. </P><P><SPAN class="tex-font-size-large-1"><SPAN class="tex-font-style-bf">Second Run</SPAN></SPAN></P><P>On the second run, you are Player B (Mashiro).</P><P><SPAN class="tex-font-style-bf">Input</SPAN></P><P>The first line of the input contains two integers $$$t$$$ and $$$q$$$ ($$$1\le t\le 10^4$$$, $$$q=2$$$) &mdash; the number of test cases and the run number. Here, the purpose of giving $$$q=2$$$ is so your program recognizes that this is its second run, and it should act as Player B (Mashiro).</P><P>The first line of each test case contains a single integer $$$n$$$ ($$$3\le n \le 30$$$) &mdash; the size of $$$T'$$$.</P><P>Then $$$n-1$$$ lines follow, each containing two integers $$$u$$$ and $$$v$$$ ($$$1\le u,v\le n$$$), denoting that there is a directed edge $$$u\rightarrow v$$$ in $$$T'$$$.</P><P>Note that the test cases in the second run may be <SPAN class="tex-font-style-bf">shuffled</SPAN>. Please see the example test case for further illustration.</P><P><SPAN class="tex-font-style-bf">Output</SPAN></P><P>For each test case, output a single integer $$$s$$$ &mdash; the integer you determined from $$$T'$$$.</P><P>After this, do not forget to output the end of line and flush the output. Otherwise, you will get <SPAN class="tex-font-style-tt">Idleness limit exceeded verdict</SPAN>. Then, proceed to the next test case, or terminate your program if it is the last test case.</P><P><SPAN class="tex-font-style-bf">Hacks</SPAN></P><P>Hacks are not allowed in this problem.</P><P></P><DIV class="statement-footnote"><P>$$$^{\text{&lowast;}}$$$To flush, use: </P><UL> <LI> <SPAN class="tex-font-style-tt">fflush(stdout)</SPAN> or <SPAN class="tex-font-style-tt">cout.flush()</SPAN> in C++; </LI><LI> <SPAN class="tex-font-style-tt">sys.stdout.flush()</SPAN> in Python; </LI><LI> see the documentation for other languages. </LI></UL><P></P></DIV></DIV><DIV class="sample-tests"><DIV class="section-title">Examples</DIV><P></P><P></P><DIV class="sample-test"><DIV class="input"><DIV class="title">Input</DIV><PRE class="content" data-content="2 1
+7 21
+1 6
+3 5
+2 4
+3 4
+1 2
+6 7
+9 59
+1 2
+1 4
+3 4
+3 5
+3 8
+5 6
+6 7
+8 9
+">
+<DIV class="test-example-line test-example-line-even test-example-line-0">2 1</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">7 21</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">1 6</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">3 5</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">2 4</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">3 4</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">1 2</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">6 7</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">9 59</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">1 2</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">1 4</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">3 4</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">3 5</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">3 8</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">5 6</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">6 7</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">8 9</DIV></PRE></DIV><DIV class="output"><DIV class="title">Output</DIV><PRE class="content">
+
+
+6 1
+3 5
+4 2
+3 4
+1 2
+7 6
+
+1 2
+1 4
+3 4
+3 5
+8 3
+5 6
+6 7
+9 8</PRE></DIV><DIV class="input"><DIV class="title">Input</DIV><PRE class="content">
+2 2
+9
+8 3
+9 8
+1 4
+3 4
+1 2
+5 6
+6 7
+3 5
+7
+3 4
+1 2
+7 6
+6 1
+3 5
+4 2</PRE></DIV><DIV class="output"><DIV class="title">Output</DIV><PRE class="content">
+59
+21
+</PRE></DIV></DIV></DIV><P></P><P></P><DIV class="note"><DIV class="section-title">Note</DIV><P></P><P><SPAN class="tex-font-style-bf">For the first run</SPAN>: The integers $$$s$$$ delivered to Neri are $$$s=21$$$ and $$$s=59$$$, respectively. Then, according to some strategy agreed upon by the players, Neri directed the trees.</P><P><SPAN class="tex-font-style-bf">For the second run</SPAN>: Note that the test cases are re-ordered between runs. Here are the illustrations of $$$T'$$$ for both test cases in the order of the second run:</P><P></P><CENTER> <IMG class="tex-graphics" src="c5d513f35bf6a48870311851aea0f320e0840cc8.png" width="454px"> <SPAN class="tex-font-style-it">Illustration for the first test case</SPAN> <IMG class="tex-graphics" src="1f8a442883ef715e66a25669d0a108a06c328ef1.png" width="454px"> <SPAN class="tex-font-style-it">Illustration for the second test case</SPAN> </CENTER><P></P><P><SPAN class="tex-font-style-bf">Testing tool</SPAN></P><P>You are provided with a command-line tool for local testing. You can download it from the materials.</P><P>To use the tool, you need to have Python installed. Run the command below in the terminal:</P><P></P><UL> <LI> On Windows: <SPAN class="tex-font-style-tt">python treedir_testing_tool.py [&ndash;quiet] &lt;data_file&gt; &lt;program&gt; &lt;arguments&gt;</SPAN> </LI><LI> On Linux: <SPAN class="tex-font-style-tt">python3 treedir_testing_tool.py [&ndash;quiet] &lt;data_file&gt; &lt;program&gt; &lt;arguments&gt;</SPAN> </LI></UL><P></P><P>Arguments explanation:</P><P></P><UL> <LI> <SPAN class="tex-font-style-tt">-q, &ndash;quiet</SPAN> is an optional argument. The tool will print the interaction logs between itself and your program, and enabling this will make the tool stop printing them. </LI><LI> <SPAN class="tex-font-style-tt">data_file</SPAN> is the input file you provide to the tool. It should follow the format below: <UL> <LI> The first line contains two integers $$$t$$$ and $$$\text{seed}$$$, the number of test cases and the seed for shuffling the order of test cases/edges. Assigning $$$\text{seed}=0$$$ will make the tool keep the order without shuffling. </LI><LI> For each test case, the first line contains two integers $$$n$$$ and $$$s$$$. For the next $$$n-1$$$ lines, each line contains two integers $$$u$$$ and $$$v$$$, representing an edge in $$$T$$$. </LI></UL> </LI><LI> <SPAN class="tex-font-style-tt">program</SPAN> is the name of your <SPAN class="tex-font-style-bf">compiled</SPAN> program. </LI><LI> <SPAN class="tex-font-style-tt">arguments</SPAN> are the arguments your program needs. </LI></UL><P></P><P>The top line comments contain detailed information about the tool itself.</P><P>Note that:</P><P></P><UL><P></P><P></P><LI> This tool is not exactly the same as the interactor of the problem. Judge verdicts may differ.<P></P><P></P></LI><LI> This tool will check whether your input file follows the format, but it will <SPAN class="tex-font-style-bf">not</SPAN> check whether your input satisfies the constraints.<P></P><P></P></LI><LI> This tool will <SPAN class="tex-font-style-bf">not</SPAN> check if your program fits within the time/memory limit. </LI></UL></DIV></DIV><P></P><P>  </P>
+
+</BODY></HTML>

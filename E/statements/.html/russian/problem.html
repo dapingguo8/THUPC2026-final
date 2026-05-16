@@ -1,0 +1,38 @@
+<HTML><HEAD><META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <META content="no-cache" http-equiv="pragma">
+    <META content="-1" http-equiv="expires">
+    <META content="text/html;charset=UTF-8" http-equiv="content-type">
+    <LINK href="problem-statement.css" rel="stylesheet" type="text/css">
+    <TITLE>Отрезки по модулю</TITLE>
+    <SCRIPT type="text/x-mathjax-config">
+        MathJax.Hub.Config({
+          tex2jax: {inlineMath: [['$$$','$$$']], displayMath: [['$$$$$$','$$$$$$']]}
+        });
+        </SCRIPT>
+        <SCRIPT async="" src="https://polygon.codeforces.com/lib/MathJax/MathJax.js?config=TeX-MML-AM_CHTML" type="text/javascript">
+    </SCRIPT>
+</HEAD><BODY>
+    <DIV class="problem-statement"><DIV class="header"><DIV class="title">Отрезки по модулю</DIV><DIV class="time-limit"><DIV class="property-title">ограничение по времени на тест</DIV>2 секунды</DIV><DIV class="memory-limit"><DIV class="property-title">ограничение по памяти на тест</DIV>256 мегабайт</DIV><DIV class="input-file input-standard"><DIV class="property-title">ввод</DIV>стандартный ввод</DIV><DIV class="output-file output-standard"><DIV class="property-title">вывод</DIV>стандартный вывод</DIV></DIV><DIV class="legend"><P> </P><P>Дан массив $$$a$$$, состоящий из $$$n$$$ целых чисел, а также параметр $$$k$$$ и множество целых чисел $$$M=\{p, q\}$$$.</P><P>Вы можете выполнять следующую операцию над $$$a$$$ произвольное число раз (возможно, ноль):</P><P></P><UL> <LI> Сначала выберите отрезок $$$[l,r]$$$ ($$$1 \le l \le r \le n$$$) длины <SPAN class="tex-font-style-bf">не менее</SPAN> $$$k$$$ (то есть $$$r-l+1\ge k$$$) и целое число $$$m \in M$$$; </LI><LI> Затем для каждого $$$l \le i \le r$$$ присвойте $$$a_i \gets a_i \bmod m$$$. </LI></UL><P></P><P>Требуется найти минимально возможное значение $$$\sum \limits_{i=1}^n a_i$$$ после выполнения всех операций.</P></DIV><P></P><P></P><DIV class="input-specification"><DIV class="section-title">Входные данные</DIV><P></P><P>Каждый тест состоит из нескольких наборов входных данных. В первой строке находится одно целое число $$$t$$$ ($$$1 \le t \le 10^4$$$)&nbsp;&mdash; количество наборов входных данных. Далее следует описание наборов входных данных. </P><P>Первая строка каждого набора входных данных содержит четыре целых числа $$$n$$$, $$$k$$$, $$$p$$$ и $$$q$$$ ($$$1\le k\le n\le 10^5$$$, $$$1\le p \lt q\le 10^9$$$)&nbsp;&mdash; длину массива $$$a$$$, параметр и элементы множества $$$M$$$.</P><P>Вторая строка содержит $$$n$$$ целых чисел $$$a_1, a_2, \ldots, a_n$$$ ($$$1\le a_i\le 10^9$$$)&nbsp;&mdash; элементы массива $$$a$$$.</P><P>Гарантируется, что сумма значений $$$n$$$ по всем наборам входных данных не превосходит $$$10^5$$$. </P></DIV><P></P><P></P><DIV class="output-specification"><DIV class="section-title">Выходные данные</DIV><P></P><P>Для каждого набора входных данных выведите одно целое число&nbsp;&mdash; минимально возможное значение $$$\sum \limits_{i=1}^n a_i$$$ после выполнения всех операций.</P></DIV><P></P><P></P><DIV class="sample-tests"><DIV class="section-title">Пример</DIV><P></P><P></P><DIV class="sample-test"><DIV class="input"><DIV class="title">Входные данные</DIV><PRE class="content" data-content="6
+1 1 3 4
+2026
+3 2 10 20
+31 41 59
+4 3 3 4
+1 2 3 4
+6 4 9 20
+18 27 180 9 45 99
+7 4 3 5
+6 7 14 12 100 78 4
+9 4 244 353
+9982 4435 3998 2443 5399 8244 3539 9824 4353
+">
+<DIV class="test-example-line test-example-line-even test-example-line-0">6</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">1 1 3 4</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">2026</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">3 2 10 20</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">31 41 59</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">4 3 3 4</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">1 2 3 4</DIV><DIV class="test-example-line test-example-line-even test-example-line-4">6 4 9 20</DIV><DIV class="test-example-line test-example-line-even test-example-line-4">18 27 180 9 45 99</DIV><DIV class="test-example-line test-example-line-odd test-example-line-5">7 4 3 5</DIV><DIV class="test-example-line test-example-line-odd test-example-line-5">6 7 14 12 100 78 4</DIV><DIV class="test-example-line test-example-line-even test-example-line-6">9 4 244 353</DIV><DIV class="test-example-line test-example-line-even test-example-line-6">9982 4435 3998 2443 5399 8244 3539 9824 4353</DIV></PRE></DIV><DIV class="output"><DIV class="title">Выходные данные</DIV><PRE class="content" data-content="1
+11
+3
+0
+4
+569
+">
+<DIV class="test-example-line test-example-line-odd test-example-line-1">1</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">11</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">3</DIV><DIV class="test-example-line test-example-line-even test-example-line-4">0</DIV><DIV class="test-example-line test-example-line-odd test-example-line-5">4</DIV><DIV class="test-example-line test-example-line-even test-example-line-6">569</DIV></PRE></DIV></DIV></DIV><P></P><P></P><DIV class="note"><DIV class="section-title">Примечание</DIV><P></P><P>Во втором наборе входных данных один из возможных способов получить $$$\sum \limits_{i=1}^n a_i=11$$$ состоит в применении следующей операции к $$$a$$$:</P><P></P><OL> <LI> Выберите $$$[l,r]=[1,3]$$$ и $$$m=10$$$, тогда $$$a$$$ станет $$$[1,1,9]$$$. </LI></OL><P></P><P>В третьем наборе входных данных один из возможных способов получить $$$\sum \limits_{i=1}^n a_i=3$$$ состоит в применении следующих операций к $$$a$$$:</P><P></P><OL> <LI> Выберите $$$[l,r]=[1,4]$$$ и $$$m=4$$$, тогда $$$a$$$ станет $$$[1,2,3,0]$$$; </LI><LI> Выберите $$$[l,r]=[2,4]$$$ и $$$m=3$$$, тогда $$$a$$$ станет $$$[1,2,0,0]$$$. </LI></OL></DIV></DIV><P></P><P>  </P>
+
+</BODY></HTML>

@@ -1,0 +1,25 @@
+Your code will be run exactly two times on each test. On the first run, you will be Player A (Neri).
+
+\textbf{Input}
+
+The first line of the input contains two integers $t$ and $q$ ($1 \le t \le 10^4$, $q=1$) --- the number of test cases and the run number. Here, the purpose of giving $q=1$ is so your program recognizes that this is its first run, and it should act as Player A (Neri).
+
+For each test case, you should first read two integers $n$ and $s$ ($3\le n \le 30$, $1\le s \le 2^{n-1}$) --- the size of $T$ and the integer to deliver.
+
+\textbf{Interaction}
+
+For each test case, recall that you will first receive $n$ and $s$ in the input from the jury according to the input format above. Then, you need to interact with the jury exactly $n-1$ times:
+
+\begin{itemize}
+\item First, read two integers $u$ and $v$ ($1\le u < v\le n$) from the jury, denoting that there is an undirected edge $(u,v)$ in $T$;
+\item Then, print two integers $a$ and $b$ on a new line to the jury, separated by a space, where $(a,b)$ is either $(u,v)$ or $(v,u)$. Printing $(a,b)=(u,v)$ means you assign the direction $u\rightarrow v$, and printing $(a,b)=(v,u)$ means you assign the direction $v\rightarrow u$.
+\end{itemize}
+
+Note that you must assign the direction for the current undirected edge \textbf{before} acquiring the information of the next one.
+
+After that, you will either proceed to the next test case, or your program must terminate if you have processed every test case.
+
+The interactor is \textbf{not} adaptive, which means that the tree $T$ in each test case is fixed before any interaction.
+
+\DefFlush
+

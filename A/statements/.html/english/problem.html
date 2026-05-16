@@ -1,0 +1,40 @@
+<HTML><HEAD><META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <META content="no-cache" http-equiv="pragma">
+    <META content="-1" http-equiv="expires">
+    <META content="text/html;charset=UTF-8" http-equiv="content-type">
+    <LINK href="problem-statement.css" rel="stylesheet" type="text/css">
+    <TITLE>RReeppeettiittiioonn</TITLE>
+    <SCRIPT type="text/x-mathjax-config">
+        MathJax.Hub.Config({
+          tex2jax: {inlineMath: [['$$$','$$$']], displayMath: [['$$$$$$','$$$$$$']]}
+        });
+        </SCRIPT>
+        <SCRIPT async="" src="https://polygon.codeforces.com/lib/MathJax/MathJax.js?config=TeX-MML-AM_CHTML" type="text/javascript">
+    </SCRIPT>
+</HEAD><BODY>
+    <DIV class="problem-statement"><DIV class="header"><DIV class="title">RReeppeettiittiioonn</DIV><DIV class="time-limit"><DIV class="property-title">time limit per test</DIV>2.5 seconds</DIV><DIV class="memory-limit"><DIV class="property-title">memory limit per test</DIV>512 megabytes</DIV><DIV class="input-file input-standard"><DIV class="property-title">input</DIV>standard input</DIV><DIV class="output-file output-standard"><DIV class="property-title">output</DIV>standard output</DIV></DIV><DIV class="legend"><P> </P><P><SPAN class="tex-font-style-it">As a girl born on November 11th (or 11/11), SS loves repetition. For example, her favorite English word is b<SPAN class="tex-font-style-bf">ookkee</SPAN>per, her favorite letter is W (double-u, double v&eacute;, or whatever you call it), her favorite animals are the cat (ki<SPAN class="tex-font-style-bf">tt</SPAN>en!) and the ra<SPAN class="tex-font-style-bf">bb</SPAN>it (bu<SPAN class="tex-font-style-bf">nn</SPAN>y!), her favorite programming language is C<SPAN class="tex-font-style-bf">++</SPAN>, her favorite parser is <SPAN class="tex-font-style-bf">LL</SPAN>(1), her favorite optimization algorithm is branch and bound (<SPAN class="tex-font-style-bf">BB</SPAN>), her favorite unit is millimeter (<SPAN class="tex-font-style-bf">mm</SPAN>), her favorite game is <SPAN class="tex-font-style-bf">LLLL</SPAN>, and her favorite winning hand in Mahjong is Seven Pairs. She plans to release her new songs "Silent-night Satellite" and "Siesta Stella" soon, so she wants to select a "pre<SPAN class="tex-font-style-bf">tt</SPAN>y" number to decorate the cover of her new songs.</SPAN></P><P>SS observes this world from a higher perspective, which means she considers an integer concurrently in all standard positional numeral systems, starting from the binary numeral system. SS then calls a positive integer $$$n$$$ $$$(b, p)$$$<SPAN class="tex-font-style-it">-tidy</SPAN> (with $$$b,p\ge 2$$$) if and only if:</P><P></P><UL> <LI> In base-$$$b$$$ representation, $$$n$$$ is represented as $$$\overline{d_{k\cdot p-1} d_{k\cdot p-2}\ldots d_1 d_0}$$$ for some positive integer $$$k$$$ and integers $$$0\le d_i  \lt  b$$$, such that for each $$$0\le i \lt k$$$, $$$d_{i\cdot p}=d_{i\cdot p+1}=\cdots=d_{(i+1)\cdot p-1}$$$. </LI></UL><P></P><P>For example, $$$2233$$$ and $$$3355$$$ are $$$(10,2)$$$<SPAN class="tex-font-style-it">-tidy</SPAN>, $$$1111$$$ is both $$$(10,2)$$$<SPAN class="tex-font-style-it">-tidy</SPAN> and $$$(10,4)$$$<SPAN class="tex-font-style-it">-tidy</SPAN>, and $$$6\,737\,151=(66\textrm{CCFF})_{16}$$$ is $$$(16,2)$$$<SPAN class="tex-font-style-it">-tidy</SPAN>. Furthermore, SS defines the <SPAN class="tex-font-style-it">tidiness</SPAN> of a positive integer $$$n$$$ as the number of ordered pairs $$$(b, p)$$$ such that $$$n$$$ is $$$(b, p)$$$<SPAN class="tex-font-style-it">-tidy</SPAN>.</P><P>SS has given you an integer $$$n$$$. Your task is to determine the <SPAN class="tex-font-style-it">tidiness</SPAN> of $$$n$$$.</P></DIV><P></P><P></P><DIV class="input-specification"><DIV class="section-title">Input</DIV><P></P><P>Each test contains multiple test cases. The first line contains the number of test cases $$$t$$$ ($$$1 \le t \le 1000$$$). The description of the test cases follows. </P><P>The only line of each test case contains a single integer $$$n$$$ ($$$1\le n\le 10^{12}$$$) &mdash; the integer SS has given you.</P><P>It is guaranteed that the sum of $$$n$$$ over all test cases does not exceed $$$10^{12}$$$. </P></DIV><P></P><P></P><DIV class="output-specification"><DIV class="section-title">Output</DIV><P></P><P>For each test case, output a single integer &mdash; the <SPAN class="tex-font-style-it">tidiness</SPAN> of $$$n$$$.</P></DIV><P></P><P></P><DIV class="sample-tests"><DIV class="section-title">Example</DIV><P></P><P></P><DIV class="sample-test"><DIV class="input"><DIV class="title">Input</DIV><PRE class="content" data-content="10
+1
+2
+115
+1111
+2233
+3355
+191970
+6737151
+102934760424
+618111100000
+">
+<DIV class="test-example-line test-example-line-even test-example-line-0">10</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">1</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">2</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">115</DIV><DIV class="test-example-line test-example-line-even test-example-line-4">1111</DIV><DIV class="test-example-line test-example-line-odd test-example-line-5">2233</DIV><DIV class="test-example-line test-example-line-even test-example-line-6">3355</DIV><DIV class="test-example-line test-example-line-odd test-example-line-7">191970</DIV><DIV class="test-example-line test-example-line-even test-example-line-8">6737151</DIV><DIV class="test-example-line test-example-line-odd test-example-line-9">102934760424</DIV><DIV class="test-example-line test-example-line-even test-example-line-10">618111100000</DIV></PRE></DIV><DIV class="output"><DIV class="title">Output</DIV><PRE class="content" data-content="0
+0
+2
+4
+5
+5
+24
+9
+17
+144
+">
+<DIV class="test-example-line test-example-line-odd test-example-line-1">0</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">0</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">2</DIV><DIV class="test-example-line test-example-line-even test-example-line-4">4</DIV><DIV class="test-example-line test-example-line-odd test-example-line-5">5</DIV><DIV class="test-example-line test-example-line-even test-example-line-6">5</DIV><DIV class="test-example-line test-example-line-odd test-example-line-7">24</DIV><DIV class="test-example-line test-example-line-even test-example-line-8">9</DIV><DIV class="test-example-line test-example-line-odd test-example-line-9">17</DIV><DIV class="test-example-line test-example-line-even test-example-line-10">144</DIV></PRE></DIV></DIV></DIV><P></P><P></P><DIV class="note"><DIV class="section-title">Note</DIV><P></P><P>In the third test case, $$$115={(55)}_{22}={(11)}_{114}$$$. Therefore, the tidiness of $$$115$$$ is $$$2$$$.</P><P>In the fourth test case, $$$1111$$$ is $$$(10, 2)$$$<SPAN class="tex-font-style-it">-tidy</SPAN>, $$$(10, 4)$$$<SPAN class="tex-font-style-it">-tidy</SPAN>, $$$(100, 2)$$$<SPAN class="tex-font-style-it">-tidy</SPAN>, and $$$(1110, 2)$$$<SPAN class="tex-font-style-it">-tidy</SPAN>.</P></DIV></DIV><P></P><P>  </P>
+
+</BODY></HTML>

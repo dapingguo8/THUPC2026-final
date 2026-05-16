@@ -1,0 +1,11 @@
+There is an $(n+2) \times (n+2)$ grid, where both coordinates range from $0$ to $n+1$ inclusive. The outermost cells of the grid are all obstacle cells.
+
+In addition, there are $m$ more obstacle cells in the grid. The $i$-th obstacle cell is located at $(x_i, y_i)$. \textbf{It is guaranteed that all obstacles (including the outer boundary cells) are 4-connected.} That is, you can move between any two obstacle cells by moving up, down, left, or right through other obstacle cells.
+
+Little L is walking in this maze. He cannot step into any obstacle cell at any time. If Little L is at position $(x, y)$, he can make the following moves:
+\begin{itemize}
+    \item Move orthogonally to an adjacent cell $(x+1,y)$, $(x-1,y)$, $(x,y+1)$, or $(x,y-1)$ with a cost of $2$.
+    \item Move diagonally to an adjacent cell $(x+1,y+1)$, $(x+1,y-1)$, $(x-1,y+1)$, or $(x-1,y-1)$ with a cost of $3$.
+\end{itemize}
+
+There are $q$ queries. For each query, you are given a starting point and an ending point. You need to find the minimum total cost for Little L to travel from the starting point to the ending point. If it is impossible to reach the ending point, output $-1$.

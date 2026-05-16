@@ -1,0 +1,19 @@
+\begin{tutorial}{Bubble Gum Sort}
+
+For \( n \le 4 \), a brute force approach is sufficient. In the worst case, a straightforward brute force method requires approximately \( 3^{12} \times 12 \approx 6 \times 10^6 \) iterations, but in practice, this number is far from being reached. (There is no solution if \( a \) is one of the forms \([x,x-1],[x,x],[x,x-1,x-1],[x,x-1,x-3],[x,x,x-1]\ (x\in \Z)\).)
+
+For \( n \ge 5 \):
+
+\begin{itemize}
+\item First, consider how to increase each number in an interval \([l,r]\ (l<r)\) by at least \( 2 \) while maintaining their relative order:
+\begin{itemize}
+\item If the interval length is \( 2 \), perform \( 4 \) consecutive operations on index \( l \).
+\item If the interval length is \( 3 \), perform operations on indices \( l+1, l, l+1, l, l+1, l \) in order.
+\item If the interval length is greater than \( 3 \), divide it into several sub-intervals of lengths \( 2 \) and \( 3 \) and operate on them separately.
+\end{itemize}
+\item Let \( p \) be the smallest index such that \( a_i + i \) is minimized for \( 1 \le i \le n \). Move \( a_p \) to the first position, and then use the aforementioned method to increase each number in \([p+1,n]\) by at least \( 2 \) (note the special cases for \( p=n-1 \) and \( p=n \)). It can be easily proven that this operation takes at most \( 2n-2 \) steps, and \([2,n]\) becomes a subproblem that is completely consistent with the original problem. We can then recursively operate on \([2,n]\).
+\end{itemize}
+
+The time complexity bottleneck lies in the brute force method for \( n \le 4 \).
+
+\end{tutorial}

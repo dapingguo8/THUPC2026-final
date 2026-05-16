@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<problem revision="11" short-name="maze" url="https://polygon.codeforces.com/p1WHGcL/crazy_sea/maze">
+    <names>
+        <name language="chinese" value="展览区寻宝"/>
+        <name language="english" value="Maze"/>
+        <name language="russian" value="Лабиринт"/>
+    </names>
+    <statements latex-pdf-mode="obsolete">
+        <statement charset="UTF-8" language="chinese" mathjax="true" path="statements/chinese/problem.tex" type="application/x-tex"/>
+        <statement charset="UTF-8" language="english" mathjax="true" path="statements/english/problem.tex" type="application/x-tex"/>
+        <statement charset="UTF-8" language="russian" mathjax="true" path="statements/russian/problem.tex" type="application/x-tex"/>
+        <statement charset="UTF-8" language="chinese" mathjax="true" path="statements/.html/chinese/problem.html" type="text/html"/>
+        <statement charset="UTF-8" language="english" mathjax="true" path="statements/.html/english/problem.html" type="text/html"/>
+        <statement charset="UTF-8" language="russian" mathjax="true" path="statements/.html/russian/problem.html" type="text/html"/>
+        <statement language="english" path="statements/.pdf/english/problem.pdf" type="application/pdf"/>
+        <statement language="russian" path="statements/.pdf/russian/problem.pdf" type="application/pdf"/>
+    </statements>
+    <tutorials latex-pdf-mode="obsolete">
+        <tutorial charset="UTF-8" language="chinese" mathjax="true" path="statements/chinese/tutorial.tex" type="application/x-tex"/>
+        <tutorial charset="UTF-8" language="chinese" mathjax="true" path="statements/.html/chinese/tutorial.html" type="text/html"/>
+    </tutorials>
+    <judging cpu-name="Intel(R) Core(TM) i3-8100 CPU @ 3.60GHz" cpu-speed="3600" input-file="" output-file="" run-count="1">
+        <testset name="tests">
+            <time-limit>4000</time-limit>
+            <memory-limit>1073741824</memory-limit>
+            <test-count>26</test-count>
+            <input-path-pattern>tests/%02d</input-path-pattern>
+            <answer-path-pattern>tests/%02d.a</answer-path-pattern>
+            <tests>
+                <test method="manual"/>
+                <test description="File &quot;maze1.in&quot;" method="manual"/>
+                <test description="File &quot;maze2.in&quot;" method="manual"/>
+                <test description="File &quot;maze3.in&quot;" method="manual"/>
+                <test description="File &quot;maze4.in&quot;" method="manual"/>
+                <test description="File &quot;maze5.in&quot;" method="manual"/>
+                <test description="File &quot;maze6.in&quot;" method="manual"/>
+                <test description="File &quot;maze7.in&quot;" method="manual"/>
+                <test description="File &quot;maze8.in&quot;" method="manual"/>
+                <test description="File &quot;maze9.in&quot;" method="manual"/>
+                <test description="File &quot;maze10.in&quot;" method="manual"/>
+                <test description="File &quot;maze11.in&quot;" method="manual"/>
+                <test description="File &quot;maze12.in&quot;" method="manual"/>
+                <test description="File &quot;maze13.in&quot;" method="manual"/>
+                <test description="File &quot;maze14.in&quot;" method="manual"/>
+                <test description="File &quot;maze15.in&quot;" method="manual"/>
+                <test description="File &quot;maze16.in&quot;" method="manual"/>
+                <test description="File &quot;maze17.in&quot;" method="manual"/>
+                <test description="File &quot;maze18.in&quot;" method="manual"/>
+                <test description="File &quot;maze19.in&quot;" method="manual"/>
+                <test description="File &quot;maze20.in&quot;" method="manual"/>
+                <test description="File &quot;maze21.in&quot;" method="manual"/>
+                <test description="File &quot;maze22.in&quot;" method="manual"/>
+                <test description="File &quot;maze23.in&quot;" method="manual"/>
+                <test description="File &quot;maze24.in&quot;" method="manual"/>
+                <test description="File &quot;maze25.in&quot;" method="manual"/>
+            </tests>
+        </testset>
+        <testset name="pretests">
+            <time-limit>4000</time-limit>
+            <memory-limit>1073741824</memory-limit>
+            <test-count>26</test-count>
+            <input-path-pattern>pretests/%02d</input-path-pattern>
+            <answer-path-pattern>pretests/%02d.a</answer-path-pattern>
+            <tests>
+                <test method="manual" sample="true"/>
+                <test description="File &quot;maze1.in&quot;" method="manual"/>
+                <test description="File &quot;maze2.in&quot;" method="manual"/>
+                <test description="File &quot;maze3.in&quot;" method="manual"/>
+                <test description="File &quot;maze4.in&quot;" method="manual"/>
+                <test description="File &quot;maze5.in&quot;" method="manual"/>
+                <test description="File &quot;maze6.in&quot;" method="manual"/>
+                <test description="File &quot;maze7.in&quot;" method="manual"/>
+                <test description="File &quot;maze8.in&quot;" method="manual"/>
+                <test description="File &quot;maze9.in&quot;" method="manual"/>
+                <test description="File &quot;maze10.in&quot;" method="manual"/>
+                <test description="File &quot;maze11.in&quot;" method="manual"/>
+                <test description="File &quot;maze12.in&quot;" method="manual"/>
+                <test description="File &quot;maze13.in&quot;" method="manual"/>
+                <test description="File &quot;maze14.in&quot;" method="manual"/>
+                <test description="File &quot;maze15.in&quot;" method="manual"/>
+                <test description="File &quot;maze16.in&quot;" method="manual"/>
+                <test description="File &quot;maze17.in&quot;" method="manual"/>
+                <test description="File &quot;maze18.in&quot;" method="manual"/>
+                <test description="File &quot;maze19.in&quot;" method="manual"/>
+                <test description="File &quot;maze20.in&quot;" method="manual"/>
+                <test description="File &quot;maze21.in&quot;" method="manual"/>
+                <test description="File &quot;maze22.in&quot;" method="manual"/>
+                <test description="File &quot;maze23.in&quot;" method="manual"/>
+                <test description="File &quot;maze24.in&quot;" method="manual"/>
+                <test description="File &quot;maze25.in&quot;" method="manual"/>
+            </tests>
+        </testset>
+    </judging>
+    <files>
+        <resources>
+            <file path="files/defs.toml"/>
+            <file path="files/olymp.sty"/>
+            <file path="files/problem.tex"/>
+            <file path="files/statements.ftl"/>
+            <file path="files/testlib.h" type="h.g++"/>
+            <file path="files/tutorial.tex"/>
+        </resources>
+        <executables>
+            <executable>
+                <source path="files/val.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/val.exe" type="exe.win32"/>
+            </executable>
+            <executable>
+                <source path="files/validator.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/validator.exe" type="exe.win32"/>
+            </executable>
+        </executables>
+    </files>
+    <assets>
+        <checker name="std::ncmp.cpp" type="testlib">
+            <source path="files/check.cpp" type="cpp.g++17"/>
+            <binary path="check.exe" type="exe.win32"/>
+            <copy path="check.cpp"/>
+            <testset>
+                <test-count>0</test-count>
+                <input-path-pattern>files/tests/checker-tests/%02d</input-path-pattern>
+                <output-path-pattern>files/tests/checker-tests/%02d.o</output-path-pattern>
+                <answer-path-pattern>files/tests/checker-tests/%02d.a</answer-path-pattern>
+                <tests/>
+            </testset>
+        </checker>
+        <validators>
+            <validator>
+                <source path="files/val.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/val.exe" type="exe.win32"/>
+                <testset>
+                    <test-count>1</test-count>
+                    <input-path-pattern>files/tests/validator-tests/%02d</input-path-pattern>
+                    <tests>
+                        <test verdict="valid"/>
+                    </tests>
+                </testset>
+            </validator>
+        </validators>
+        <solutions>
+            <solution tag="time-limit-exceeded-or-accepted">
+                <source path="solutions/brute.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/brute.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="main">
+                <source path="solutions/std.cpp" type="cpp.g++14"/>
+                <binary path="solutions/std.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="accepted">
+                <source path="solutions/std2.cpp" type="cpp.g++17"/>
+                <binary path="solutions/std2.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="wrong-answer">
+                <source path="solutions/vali.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/vali.exe" type="exe.win32"/>
+            </solution>
+        </solutions>
+    </assets>
+    <properties>
+        <property name="tests-wellformed" value="true"/>
+    </properties>
+    <stresses>
+        <stress-count>0</stress-count>
+        <stress-path-pattern>stresses/%03d</stress-path-pattern>
+        <list/>
+    </stresses>
+    <tags>
+        <tag value="trees"/>
+    </tags>
+</problem>

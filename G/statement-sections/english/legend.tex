@@ -1,0 +1,15 @@
+\textit{Research: Draw cards from 1 of the facedown Level Decks equal to your Research Amount. You may choose 1 to Build or File.}
+
+Alice and Bob will play a game with a deck of cards. This deck consists of $n-1$ white cards and one green card. Initially, the green card is located at the $s$-th place from the top of the deck, with the number $1$ written on it. Both Alice and Bob know the place of the green card.
+
+Alice goes first. In each turn, they should proceed as follows:
+
+\begin{itemize}
+    \item Take $k$ cards from the top of the deck. (If the deck has fewer than $k$ cards, take all of them.) After that, discard $0$ or $1$ card among those $k$ cards, and put the remaining cards at the bottom of the deck in any order they like.
+    \item If the green card is discarded by Bob, the game ends immediately with a score of $0$.
+    \item If the green card is discarded by Alice, the game ends immediately with a score equal to the number written on the green card.
+    \item If Alice takes the green card and returns it to the deck, she should tell Bob the new location of the green card and increase the number on the green card by $1$. 
+\end{itemize}
+
+Alice needs to maximize the score, while Bob needs to minimize it. You have to find the final score of the game if both of them play optimally.
+  

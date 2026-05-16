@@ -1,0 +1,16 @@
+Funni-chan loves watching stars.
+
+There are $n$ stars in the sky, which can be regarded as points on a plane with Cartesian coordinates. The coordinates of the $i$-th star are $(x_i, y_i)$. It is guaranteed that all $x_1, x_2, \ldots, x_n$ are pairwise distinct, and all $y_1, y_2, \ldots, y_n$ are pairwise distinct. The stars are numbered from $1$ to $n$ in the order they are given in the input.
+
+Funni-chan wants to connect some pairs of these stars to form a constellation.
+
+She defines the basic unit of a constellation as a triangle formed by three stars connected pairwise. A triangle is called \textit{harmonious} if there exists an axis-aligned rectangle such that all three vertices of the triangle lie on the boundary of the rectangle.
+
+Funni-chan imposes the following constraints on the constellation:
+\begin{itemize}
+    \item Every triangle in the constellation must be \textit{harmonious}.
+    \item The interiors of any two triangles in the constellation must be disjoint. Note that the boundary of a triangle is not considered part of its interior.
+\end{itemize}
+
+Under these constraints, Funni-chan wants her constellation to contain the maximum possible number of triangles. Your task is to find this maximum number and construct a valid constellation that achieves it.
+

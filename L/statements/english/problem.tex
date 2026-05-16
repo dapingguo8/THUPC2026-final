@@ -1,0 +1,60 @@
+\begin{problem}{Star Map}{standard input}{standard output}{2 seconds}{256 megabytes}
+
+\NewDocumentCommand{\DefTestcases}{O{t}O{10^4}}{Each test contains multiple test cases.
+The first line contains the number of test cases $#1$ ($1 \le #1 \le #2$).
+The description of the test cases follows.
+}
+\NewDocumentCommand{\DefLimitSum}{O{n}O{10^5}}{It is guaranteed that the sum of $#1$ over all test cases does not exceed $#2$.
+}
+
+Funni-chan loves watching stars.
+
+There are $n$ stars in the sky, which can be regarded as points on a plane with Cartesian coordinates. The coordinates of the $i$-th star are $(x_i, y_i)$. It is guaranteed that all $x_1, x_2, \ldots, x_n$ are pairwise distinct, and all $y_1, y_2, \ldots, y_n$ are pairwise distinct. The stars are numbered from $1$ to $n$ in the order they are given in the input.
+
+Funni-chan wants to connect some pairs of these stars to form a constellation.
+
+She defines the basic unit of a constellation as a triangle formed by three stars connected pairwise. A triangle is called \textit{harmonious} if there exists an axis-aligned rectangle such that all three vertices of the triangle lie on the boundary of the rectangle.
+
+Funni-chan imposes the following constraints on the constellation:
+\begin{itemize}
+    \item Every triangle in the constellation must be \textit{harmonious}.
+    \item The interiors of any two triangles in the constellation must be disjoint. Note that the boundary of a triangle is not considered part of its interior.
+\end{itemize}
+
+Under these constraints, Funni-chan wants her constellation to contain the maximum possible number of triangles. Your task is to find this maximum number and construct a valid constellation that achieves it.
+
+
+
+\InputFile
+\DefTestcases[t][2\cdot 10^4]
+
+The first line of each test case contains a single integer $n$ ($3 \le n \le 2 \cdot 10^5$) --- the number of stars.
+
+Each of the next $n$ lines contains two integers $x_i$ and $y_i$ ($-10^9\le x_i, y_i \le 10^9$) --- the coordinates of the $i$-th star. It is guaranteed that all $x_i$-s are pairwise distinct, and all $y_i$-s are pairwise distinct.
+
+\DefLimitSum[n][2\cdot 10^5]
+
+\OutputFile
+In the first line of each test case, you should print a single integer $m$ ($0\le m\le 2\cdot n$) --- the maximum possible number of triangles in the constellation.
+
+Then $m$ lines follow, each line containing three distinct positive integers $a_i$, $b_i$,  and $c_i$ ($1 \le a_i, b_i, c_i \le n$), denoting the indices of the three stars forming the $i$-th triangle.
+
+\Example
+
+\begin{example}
+\exmpfile{example.01}{example.01.a}%
+\end{example}
+
+\Note
+The first test case of the example is illustrated below：
+\begin{center}
+\includegraphics[width=13cm]{sample1.png}
+\end{center}
+
+The second test case of the example is illustrated below:
+\begin{center}
+\includegraphics[width=16cm]{sample2.png}
+\end{center}
+
+\end{problem}
+

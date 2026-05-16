@@ -1,0 +1,46 @@
+\begin{problem}{Bubble Gum Sort}{standard input}{standard output}{1 second}{512 megabytes}
+
+Ecrade_ has an integer sequence of length $n$, denoted as $a_1, a_2, \ldots, a_n$.
+
+You can perform several operations on this sequence. In each operation, you can choose an index $p\ (1\le p<n)$, increment $a_{p+1}$ by $1$, and then swap $a_p$ and $a_{p+1}$.
+
+Ecrade_ wants you to transform the sequence into a strictly increasing sequence within $n^2-n$ operations, or report that it is impossible to achieve this goal.
+
+\InputFile
+The first line contains an integer $T\ (1\le T\le 10)$, representing the number of test cases.
+
+For each test case:
+
+\begin{itemize}
+\item The first line contains an integer $n\ (2\le n,\sum n\le 500)$.
+\item The second line contains $n$ integers $a_1, a_2, \ldots, a_n\ (1\le a_i\le 10^9)$.
+\end{itemize}
+
+\OutputFile
+For each test case:
+
+\begin{itemize}
+\item If it is possible to transform the sequence $a$ into a strictly increasing sequence within $n^2-n$ operations:
+\begin{itemize}
+\item First, output a line with an integer $k\ (0\le k\le n^2-n)$, indicating the number of operations.
+\item Then, output a line with $k$ integers $p_1, p_2, \ldots, p_k\ (1\le p_i<n)$, indicating the indices chosen in each operation.
+\item If there are multiple valid sequences of operations, output any one of them.
+\end{itemize}
+\item Otherwise, output a line with \texttt{-1}.
+\end{itemize}
+
+\Example
+
+\begin{example}
+\exmpfile{example.01}{example.01.a}%
+\end{example}
+
+\Note
+\begin{itemize}
+\item For the first test case, the sequence $[1,2]$ is already a strictly increasing sequence.
+\item For the second test case, it is impossible to transform the sequence $[2,1]$ into a strictly increasing sequence within the allowed number of operations.
+\item For the third test case, first choose index $2$, transforming the sequence to $[4,2,5]$; then choose index $1$, transforming the sequence to $[3,4,5]$.
+\end{itemize}
+
+\end{problem}
+

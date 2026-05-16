@@ -1,0 +1,23 @@
+The following is the explanation for the first example test:
+
+We use the character \texttt{O} to denote a position that has not been visited by anyone, \texttt{S} to denote a position visited by Shiro, and \texttt{W} to denote a position visited by White. Then, the final configuration can be represented by a string of length $n-2$, and this string uniquely corresponds to the sequence of moves made by both players.
+
+For the first test case, consider Shiro's first move as the starting player:
+\begin{itemize}
+\item She cannot move to position $2$, because it is already occupied by White;
+\item If her first move is to position $3$, then the final state is \texttt{SWWS} (score difference is $-6$);
+\item If her first move is to position $4$, then the final state is \texttt{OSSW} (score difference is $5$);
+\item If her first move is to position $5$, then the final state is \texttt{OOSW} (score difference is $-1$);
+\end{itemize}
+
+Therefore, the optimal final state is \texttt{OSSW}, with a score difference of $5$.
+
+For the second test case, one possible final state is \texttt{SWSWSWSW}, with a score difference of $0$.
+
+For the third test case, White can secure the farthest position $10$ in two moves, which Shiro cannot reach. Therefore, one possible strategy for Shiro is to make a large forward move to prevent White from delaying further. The corresponding final state is \texttt{OOSWSSSW}, with a score difference of $-7$.
+
+For the fourth test case, one possible final state is \texttt{OOSWWWS}, with a score difference of $8$.
+
+For the fifth test case, one possible final state is \texttt{WWSWSS}, with a score difference of $90$.
+
+For the sixth test case, one possible final state is \texttt{OOSWSOWS}, with a score difference of $1\,000\,000\,000$.

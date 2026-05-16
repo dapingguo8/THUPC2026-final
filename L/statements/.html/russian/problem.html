@@ -1,0 +1,50 @@
+<HTML><HEAD><META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <META content="no-cache" http-equiv="pragma">
+    <META content="-1" http-equiv="expires">
+    <META content="text/html;charset=UTF-8" http-equiv="content-type">
+    <LINK href="problem-statement.css" rel="stylesheet" type="text/css">
+    <TITLE>Звёздная карта</TITLE>
+    <SCRIPT type="text/x-mathjax-config">
+        MathJax.Hub.Config({
+          tex2jax: {inlineMath: [['$$$','$$$']], displayMath: [['$$$$$$','$$$$$$']]}
+        });
+        </SCRIPT>
+        <SCRIPT async="" src="https://polygon.codeforces.com/lib/MathJax/MathJax.js?config=TeX-MML-AM_CHTML" type="text/javascript">
+    </SCRIPT>
+</HEAD><BODY>
+    <DIV class="problem-statement"><DIV class="header"><DIV class="title">Звёздная карта</DIV><DIV class="time-limit"><DIV class="property-title">ограничение по времени на тест</DIV>2 секунды</DIV><DIV class="memory-limit"><DIV class="property-title">ограничение по памяти на тест</DIV>256 мегабайт</DIV><DIV class="input-file input-standard"><DIV class="property-title">ввод</DIV>стандартный ввод</DIV><DIV class="output-file output-standard"><DIV class="property-title">вывод</DIV>стандартный вывод</DIV></DIV><DIV class="legend"><P> </P><P>Хуадзи любит наблюдать за звёздами.</P><P>В небе есть $$$n$$$ звёзд, которые можно рассматривать как точки на плоскости с декартовыми координатами. Координаты $$$i$$$-й звезды&nbsp;&mdash; $$$(x_i, y_i)$$$. Гарантируется, что все $$$x_1, x_2, \ldots, x_n$$$ попарно различны, и все $$$y_1, y_2, \ldots, y_n$$$ попарно различны. Звёзды пронумерованы от $$$1$$$ до $$$n$$$ в порядке, в котором они даны во входных данных.</P><P>Хуадзи хочет соединить некоторые пары этих звёзд, чтобы они образовали созвездие.</P><P>Она определяет базовую единицу созвездия как треугольник, образованный тремя звёздами, соединёнными попарно. Треугольник называется <SPAN class="tex-font-style-it">гармоничным</SPAN>, если существует осевая прямоугольная рамка, такая что все три вершины треугольника лежат на границе этой рамки.</P><P>Хуадзи накладывает на созвездие следующие ограничения: </P><UL> <LI> Каждый треугольник в созвездии должен быть <SPAN class="tex-font-style-it">гармоничным</SPAN>. </LI><LI> Внутренности любых двух треугольников в созвездии не должны пересекаться. Заметьте, что граница треугольника не считается частью его внутренности. </LI></UL><P></P><P>При этих ограничениях Хуадзи хочет, чтобы её созвездие содержало максимально возможное число треугольников. Ваша задача&nbsp;&mdash; найти это максимальное число и построить корректное созвездие, которое его достигает.</P></DIV><P></P><P></P><DIV class="input-specification"><DIV class="section-title">Входные данные</DIV><P></P><P>Каждый тест состоит из нескольких наборов входных данных. В первой строке находится одно целое число $$$t$$$ ($$$1 \le t \le 2\cdot 10^4$$$)&nbsp;&mdash; количество наборов входных данных. Далее следует описание наборов входных данных. </P><P>В первой строке каждого набора входных данных дано одно целое число $$$n$$$ ($$$3 \le n \le 2 \cdot 10^5$$$)&nbsp;&mdash; количество звёзд.</P><P>В следующих $$$n$$$ строках даны по два целых числа $$$x_i$$$ и $$$y_i$$$ ($$$-10^9\le x_i, y_i \le 10^9$$$)&nbsp;&mdash; координаты $$$i$$$-й звезды. Гарантируется, что все $$$x_i$$$ попарно различны, и все $$$y_i$$$ попарно различны.</P><P>Гарантируется, что сумма значений $$$n$$$ по всем наборам входных данных не превосходит $$$2\cdot 10^5$$$. </P></DIV><P></P><P></P><DIV class="output-specification"><DIV class="section-title">Выходные данные</DIV><P></P><P>В первой строке каждого набора входных данных выведите одно целое число $$$m$$$ ($$$0\le m\le 2\cdot n$$$)&nbsp;&mdash; максимальное возможное число треугольников в созвездии.</P><P>Затем следуют $$$m$$$ строк, каждая из которых содержит три различных целых положительных числа $$$a_i$$$, $$$b_i$$$ и $$$c_i$$$ ($$$1 \le a_i, b_i, c_i \le n$$$), обозначающие индексы трёх звёзд, образующих $$$i$$$-й треугольник.</P></DIV><P></P><P></P><DIV class="sample-tests"><DIV class="section-title">Пример</DIV><P></P><P></P><DIV class="sample-test"><DIV class="input"><DIV class="title">Входные данные</DIV><PRE class="content" data-content="2
+8
+-10 1
+-2 6
+5 10
+8 -9
+-1 -2
+3 0
+0 3
+1 -8
+8
+8 8
+-5 3
+-4 1
+5 7
+10 10
+-3 5
+-8 -10
+-7 -1
+">
+<DIV class="test-example-line test-example-line-even test-example-line-0">2</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">8</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">-10 1</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">-2 6</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">5 10</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">8 -9</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">-1 -2</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">3 0</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">0 3</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">1 -8</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">8</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">8 8</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">-5 3</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">-4 1</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">5 7</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">10 10</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">-3 5</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">-8 -10</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">-7 -1</DIV></PRE></DIV><DIV class="output"><DIV class="title">Выходные данные</DIV><PRE class="content" data-content="8
+6 5 8
+6 8 4
+1 6 5
+7 1 6
+2 7 1
+3 2 7
+3 7 6
+3 6 4
+2
+2 3 8
+6 2 3
+">
+<DIV class="test-example-line test-example-line-odd test-example-line-1">8</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">6 5 8</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">6 8 4</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">1 6 5</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">7 1 6</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">2 7 1</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">3 2 7</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">3 7 6</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">3 6 4</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">2</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">2 3 8</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">6 2 3</DIV></PRE></DIV></DIV></DIV><P></P><P></P><DIV class="note"><DIV class="section-title">Примечание</DIV><P></P><P>Первый набор входных данных из примера изображён ниже: </P><CENTER> <IMG class="tex-graphics" src="2a282cf28a8d7bdde967b6c0fe3c7a41e1a9c54e.png" width="491px"> </CENTER><P></P><P>Второй набор входных данных из примера изображён ниже: </P><CENTER> <IMG class="tex-graphics" src="d30fb51999e2ff8b434a24d2c4c98452631d49f3.png" width="605px"> </CENTER></DIV></DIV><P></P><P>  </P>
+
+</BODY></HTML>

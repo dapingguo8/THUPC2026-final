@@ -1,0 +1,325 @@
+
+#include <bits/stdc++.h>
+using namespace std;
+//#define int long long
+template<int32_t MOD>
+struct ModInt {
+    int32_t value;
+
+    ModInt() : value(0) {}
+
+    ModInt(long long v) : value(v % MOD) { if (value < 0) value += MOD; }
+
+    ModInt(int32_t v): value(v % MOD) { if (value < 0) value += MOD; }
+
+    ModInt operator+=(ModInt m) {
+        value += m.value;
+        if (value >= MOD) value -= MOD;
+        return value;
+    }
+
+    ModInt operator-=(ModInt m) {
+        value -= m.value;
+        if (value < 0) value += MOD;
+        return value;
+    }
+
+    ModInt operator*=(ModInt m) {
+        value = (value * 1LL * m.value) % MOD;
+        return value;
+    }
+
+    ModInt power(long long exp) const {
+        if (exp == 0) return 1;
+        ModInt res = (exp & 1 ? value : 1);
+        ModInt half = power(exp >> 1);
+        return res * half * half;
+    }
+
+    ModInt operator/=(ModInt m) { return *this *= m.power(MOD - 2); }
+
+    friend std::istream &operator>>(std::istream &is, ModInt &m) {
+        is >> m.value;
+        return is;
+    }
+
+    friend std::ostream &operator<<(std::ostream &os, const ModInt &m) {
+        os << m.value;
+        return os;
+    }
+
+    explicit operator int32_t() const { return value; }
+
+    explicit operator long long() const { return value; }
+
+    static int32_t mod() { return MOD; }
+};
+
+template<int32_t MOD>ModInt<MOD> operator+(ModInt<MOD> a, ModInt<MOD> b) { return a += b; }
+template<int32_t MOD, typename L>ModInt<MOD> operator+(L a, ModInt<MOD> b) { return ModInt<MOD>(a) += b; }
+template<int32_t MOD, typename R>ModInt<MOD> operator+(ModInt<MOD> a, R b) { return a += b; }
+
+template<int32_t MOD>ModInt<MOD> operator-(ModInt<MOD> a, ModInt<MOD> b) { return a -= b; }
+template<int32_t MOD, typename L>ModInt<MOD> operator-(L a, ModInt<MOD> b) { return ModInt<MOD>(a) -= b; }
+template<int32_t MOD, typename R>ModInt<MOD> operator-(ModInt<MOD> a, R b) { return a -= b; }
+
+template<int32_t MOD>ModInt<MOD> operator*(ModInt<MOD> a, ModInt<MOD> b) { return a *= b; }
+template<int32_t MOD, typename L>ModInt<MOD> operator*(L a, ModInt<MOD> b) { return ModInt<MOD>(a) *= b; }
+template<int32_t MOD, typename R>ModInt<MOD> operator*(ModInt<MOD> a, R b) { return a *= b; }
+
+template<int32_t MOD>ModInt<MOD> operator/(ModInt<MOD> a, ModInt<MOD> b) { return a /= b; }
+template<int32_t MOD, typename L>ModInt<MOD> operator/(L a, ModInt<MOD> b) { return ModInt<MOD>(a) /= b; }
+template<int32_t MOD, typename R>ModInt<MOD> operator/(ModInt<MOD> a, R b) { return a /= b; }
+
+template<int32_t MOD>bool operator==(ModInt<MOD> a, ModInt<MOD> b) { return a.value == b.value; }
+template<int32_t MOD, typename L>bool operator==(L a, ModInt<MOD> b) { return a == b.value; }
+template<int32_t MOD, typename R>bool operator==(ModInt<MOD> a, R b) { return a.value == b; }
+
+template<int32_t MOD>bool operator!=(ModInt<MOD> a, ModInt<MOD> b) { return a.value != b.value; }
+template<int32_t MOD, typename L>bool operator!=(L a, ModInt<MOD> b) { return a != b.value; }
+template<int32_t MOD, typename R>bool operator!=(ModInt<MOD> a, R b) { return a.value != b; }
+
+using mint = ModInt<998244353>;
+//using mint = ModInt<(int32_t)(1e9 + 7)>;
+//237c16
+const long long maxn=4e5;
+const long long maxw=2e9;
+mt19937 rnd;
+#define app push_back
+#define all(x) (x).begin(),(x).end()
+#ifdef LOCAL
+#define debug(...) [](auto...a){ ((cout << a << ' '), ...) << endl;}(#__VA_ARGS__, ":", __VA_ARGS__)
+#define debugv(v) do {cout<< #v <<" : {"; for(int izxc=0;izxc<v.size();++izxc) {cout << v[izxc];if(izxc+1!=v.size()) cout << ","; }cout <<"}"<< endl;} while(0)
+#else
+#define debug(...)
+#define debugv(v)
+#endif
+#define lob(a,x) lower_bound(all(a),x)
+#define upb(a,x) upper_bound(all(a),x)
+#define print(x) cout<<(x)<<'\n'
+#define suma(a) accumulate(all(a),0LL)
+#define maxpos(a) max_element(all(a))-a.begin()
+#define minpos(a) min_element(all(a))-a.begin()
+#define maxa(a) *max_element(all(a))
+#define mina(a) *min_element(all(a))
+const long long inf=1e18;
+pair<int,vector<int> > read()
+{
+    int n;cin>>n;vector<int> a(n);for(int &x:a) {cin>>x;} return {n,a};
+}
+const int mx=1e9;
+long long my_solve(int n,vector<int> a) {
+    vector<long long> pr(n+1);for(int i=0;i<n;++i) pr[i+1]=pr[i]+a[i];
+        vector<vector<long long> > ev(2*n);
+        //vector<map<long long,int> > ids(2*n);
+        vector<vector<vector<long long> > > links(2*n);
+        vector<vector<long long> > score(2*n);
+        for(int i=0;i<2*n;++i) {
+            ev[i].reserve(68);links[i].reserve(68);score[i].reserve(68);
+        }
+        auto has=[&](array<int,3>& a)->long long {
+            return a[0]+a[1]*1LL*maxn+a[2]*1LL*maxn*maxn;
+        };
+        auto has1=[&](array<int,3>& a)->long long {
+            return a[0]+a[1]*1LL*maxw+a[2]*1LL*maxw*maxn;
+        };
+        auto rev=[&](long long x)->array<int,3> {
+            array<int,3> u={x%maxn,(x/maxn)%maxn,x/(maxn*1LL*maxn)};return u;
+        };
+        auto rev1=[&](long long x)->array<int,3> {
+            array<int,3> u={x%maxw,(x/maxw)%maxn,x/(maxw*1LL*maxn)};return u;
+        };
+        array<int,3> ini={0,1,0};
+        ev[1].app(has(ini));
+        links[1].app({});
+        array<int,3> newstate;
+        score[1].app(-inf);
+        int sus=0;
+        auto getscore=[&](array<int,3>& h)->long long {
+            if(h[0]>h[1]+5 || h[0]==n-1) {
+            int mask=h[2];
+            long long sc=pr[n]-pr[h[0]+1];
+            for(int i=h[1]+1;i<h[0];++i) {
+                if(!(mask & (1LL<<(i-h[1])))) {
+                    sc-=a[i];
+                }
+            }
+            return sc;
+            }
+            else if(h[0]<h[1]-9) {
+                int mask=h[2];
+                long long sc=-(pr[n]-pr[h[1]+1]);
+                for(int i=h[0]+1;i<h[1];++i) {
+                    if(!(mask & (1LL<<(i-h[0])))) {
+                        sc+=a[i];
+                    }
+                }
+                return sc;
+            }
+            else {
+                assert(false);
+            }
+        };
+        for(int s=1;s<2*n;++s) {
+            sus+=ev[s].size();
+            assert(links[s].size()==ev[s].size());
+            for(int j=0;j<ev[s].size();++j) {
+                array<int,3> h=rev(ev[s][j]);
+                if(h[0]>h[1]+5 || h[0]==n-1) {
+                    score[s][j]=getscore(h);
+                    continue;
+                }
+                if(h[0]<h[1]-9) {
+                    score[s][j]=getscore(h);
+                    continue;
+                }
+                if(h[0]<h[1]) {
+                    score[s][j]=max(score[s][j],-(pr[n]-pr[h[1]+1]));
+                    for(int mv=1;mv<=4;++mv) {
+                        int ne=h[0]+mv;
+                        if(ne<n) {
+                            if(ne>h[1] || (ne!=h[1] && (!(h[2] & (1LL<<(ne-h[0])))))) {
+                                int mask;
+                                if(ne>h[1]) {
+                                    mask=0;
+                                }
+                                else {
+                                    mask=0;
+                                    for(int i=ne+1;i<h[1];++i) {
+                                        if(h[2] & (1LL<<(i-h[0]))) {
+                                            mask+=(1LL<<(i-ne));
+                                        }
+                                    }
+                                }
+                                newstate={h[1],ne,mask};
+                                if(newstate[0]>newstate[1]+5 || newstate[0]<newstate[1]-9) {
+                                    long long sc=getscore(newstate);
+                                    score[s][j]=max(score[s][j],a[ne]-sc);
+                                    continue;
+                                }
+                                long long ha=has(newstate);
+                                int id=find(all(ev[ne+h[1]]),ha)-ev[ne+h[1]].begin();
+                                if(id==ev[ne+h[1]].size()) {
+                                    ev[ne+h[1]].app(has(newstate));
+                                    links[ne+h[1]].app({});
+                                    score[ne+h[1]].app(-inf);
+                                    id=ev[ne+h[1]].size()-1;
+                                }
+                                else {
+                                }
+                                int we=a[ne];
+                                array<int,3> toad={we,s+mv,id};
+                                //assert(rev1(has1(toad))==toad);
+                                links[s][j].app(has1(toad));
+                            }
+                        }
+                    }
+                }
+                else {
+                    for(int mv=1;mv<=4;++mv) {
+                        int ne=h[0]+mv;int mask=h[2];mask+=(1LL<<(h[0]-h[1]));
+                        if(ne<n) {
+                                newstate={h[1],ne,mask};
+                                long long ha=has(newstate);
+                                if(newstate[0]>newstate[1]+5 || newstate[0]<newstate[1]-9) {
+                                    long long sc=getscore(newstate);
+                                    score[s][j]=max(score[s][j],a[ne]-sc);
+                                    continue;
+                                }
+                                int id=find(all(ev[ne+h[1]]),ha)-ev[ne+h[1]].begin();
+                                if(id==ev[ne+h[1]].size()) {
+                                    ev[ne+h[1]].app(has(newstate));
+                                    links[ne+h[1]].app({});
+                                    score[ne+h[1]].app(-inf);
+                                    id=ev[ne+h[1]].size()-1;
+                                }
+                                else {
+                                }
+                                int we=a[ne];
+                                array<int,3> toad={we,s+mv,id};
+                                links[s][j].app(has1(toad));
+                        }
+                    }
+                }
+            }
+        }
+        //debug(sus);
+        for(int s=2*n-1;s>=1;--s) {
+            assert(score[s].size()==ev[s].size());
+            for(int j=0;j<ev[s].size();++j) {
+                for(auto h1:links[s][j]) {
+                    auto h=rev1(h1);
+                    score[s][j]=max(score[s][j],h[0]-score[h[1]][h[2]]);
+                }
+                //debugv(ev[s][j]);
+                //debug(score[s][j]);
+            }
+        }
+        return score[1][0];
+}
+using ll = long long;
+#define IL inline
+IL void _(ll &x, ll y) { if (x < y) x = y; }
+IL bool in(int s, int i) { return s >> i & 1; }
+const int N = 1e5 + 5, M = 12;
+const ll INF = 4e18;
+long long his_solve(int n,vector<ll> a)
+{
+    a.insert(a.begin(),0);
+ll f[32][M][1 << M][2];
+  for (int i = 0; i < 15; ++i)
+    for (int j = 0; j < M; ++j)
+      for (int k = 0; k < (1 << M); ++k)
+        for (int l = 0; l < 2; ++l)
+          f[i][j][k][l] = 0;
+  for (int i = n; i >= 1; --i) {
+    for (int j = M - 1; j >= 1; --j) {
+      if (i + j > n) continue;
+      int all = (1 << j - 1) - 1;
+      for (int s = 0; s <= all; ++s) {
+        ll &h = f[i % 32][j][s][0], &x = f[i % 32][j][s][1]; h = x = -INF;
+        for (int d = 1; d <= 4; ++d) {
+          if (!(d == j || i + d > n || (d < j && in(s, d - 1))))
+            if (d < j) _(h, a[i + d] - f[(i + d) % 32][j - d][s >> d][1]);
+            else _(h, a[i + d] - f[(i + j) % 32][d - j][0][0]);
+          if (!(i + d + j > n || d + j >= M))
+            _(x, a[i + j + d] - f[i % 32][j + d][s | (1 << (j - 1))][0]);
+        }
+        if (h == -INF && x == -INF) h = x = 0;
+        else if (h == -INF) h = -x;
+        else if (x == -INF) x = -h;
+      }
+    }
+  }
+  return f[1][1][0][0] ;
+}
+const int maxw1=1e9;
+int32_t main()
+{
+    ios_base::sync_with_stdio(false);cin.tie(0);cout.tie(0);
+    while(true) {
+        //debug("test");
+        int n=100;
+        vector<int> a(n);vector<ll> a2(n);
+        for(int i=2;i<30;++i) {
+            a[i]=rnd()%maxw1;
+            a2[i]=a[i];
+        }
+        for(int i=30;i<100;++i) {
+            a[i]=(rnd()%maxw1)/100;
+            a2[i]=a[i];
+        }
+        ll my=my_solve(n,a);
+        ll his=his_solve(n,a2);
+        if(my!=his) {
+            //debug(my,his);
+            cout<<1<<endl;
+            cout<<n<<endl;
+            for(int i=2;i<n;++i) {cout<<a[i];if(i!=(n-1)) cout<<' ';}
+            cout<<endl;
+            //debugv(a);
+            exit(0);
+        }
+    }
+    return 0;
+}

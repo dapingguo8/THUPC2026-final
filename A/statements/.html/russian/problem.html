@@ -1,0 +1,40 @@
+<HTML><HEAD><META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <META content="no-cache" http-equiv="pragma">
+    <META content="-1" http-equiv="expires">
+    <META content="text/html;charset=UTF-8" http-equiv="content-type">
+    <LINK href="problem-statement.css" rel="stylesheet" type="text/css">
+    <TITLE>ППооввттооррееннииее</TITLE>
+    <SCRIPT type="text/x-mathjax-config">
+        MathJax.Hub.Config({
+          tex2jax: {inlineMath: [['$$$','$$$']], displayMath: [['$$$$$$','$$$$$$']]}
+        });
+        </SCRIPT>
+        <SCRIPT async="" src="https://polygon.codeforces.com/lib/MathJax/MathJax.js?config=TeX-MML-AM_CHTML" type="text/javascript">
+    </SCRIPT>
+</HEAD><BODY>
+    <DIV class="problem-statement"><DIV class="header"><DIV class="title">ППооввттооррееннииее</DIV><DIV class="time-limit"><DIV class="property-title">ограничение по времени на тест</DIV>2.5 секунд</DIV><DIV class="memory-limit"><DIV class="property-title">ограничение по памяти на тест</DIV>512 мегабайт</DIV><DIV class="input-file input-standard"><DIV class="property-title">ввод</DIV>стандартный ввод</DIV><DIV class="output-file output-standard"><DIV class="property-title">вывод</DIV>стандартный вывод</DIV></DIV><DIV class="legend"><P> </P><P><SPAN class="tex-font-style-it">Будучи девочкой, родившейся 11 ноября (или 11/11), SS любит повторения. Например, её любимое английское слово&nbsp;&mdash; b<SPAN class="tex-font-style-bf">ookkee</SPAN>per, её любимая буква&nbsp;&mdash; W (double-u, double v&eacute; или как вам больше нравится), её любимые животные&nbsp;&mdash; котёнок (ki<SPAN class="tex-font-style-bf">tt</SPAN>en!) и кролик (ra<SPAN class="tex-font-style-bf">bb</SPAN>it, bu<SPAN class="tex-font-style-bf">nn</SPAN>y!), её любимый язык программирования&nbsp;&mdash; C<SPAN class="tex-font-style-bf">++</SPAN>, её любимый парсер&nbsp;&mdash; <SPAN class="tex-font-style-bf">LL</SPAN>(1), её любимый алгоритм оптимизации&nbsp;&mdash; branch and bound (<SPAN class="tex-font-style-bf">BB</SPAN>), её любимая единица измерения&nbsp;&mdash; миллиметр (<SPAN class="tex-font-style-bf">mm</SPAN>), её любимая игра&nbsp;&mdash; <SPAN class="tex-font-style-bf">LLLL</SPAN>, а её любимая выигрышная комбинация в маджонге&nbsp;&mdash; Seven Pairs. Она планирует скоро выпустить свои новые песни &laquo;Silent-night Satellite&raquo; и &laquo;Siesta Stella&raquo;, поэтому хочет выбрать &laquo;pre<SPAN class="tex-font-style-bf">tt</SPAN>y&raquo; число для украшения обложки своих новых песен.</SPAN></P><P>SS наблюдает этот мир с более высокой точки зрения, что означает, что она рассматривает целое число одновременно во всех стандартных позиционных системах счисления, начиная с двоичной. Тогда SS называет целое положительное число $$$n$$$ <SPAN class="tex-font-style-it">чистым</SPAN> в системе $$$(b, p)$$$ (где $$$b,p\ge 2$$$) тогда и только тогда, когда:</P><P></P><UL> <LI> В записи числа $$$n$$$ в системе счисления по основанию $$$b$$$ оно представляется как $$$\overline{d_{k\cdot p-1} d_{k\cdot p-2}\ldots d_1 d_0}$$$ для некоторого положительного целого $$$k$$$ и целых чисел $$$0\le d_i  \lt  b$$$, таких что для каждого $$$0\le i \lt k$$$ выполняется $$$d_{i\cdot p}=d_{i\cdot p+1}=\cdots=d_{(i+1)\cdot p-1}$$$. </LI></UL><P></P><P>Например, числа $$$2233$$$ и $$$3355$$$ являются <SPAN class="tex-font-style-it">чистыми</SPAN> в системе $$$(10,2)$$$, число $$$1111$$$ является <SPAN class="tex-font-style-it">чистым</SPAN> как в системе $$$(10,2)$$$, так и в системе $$$(10,4)$$$, а $$$6\,737\,151=(66\textrm{CCFF})_{16}$$$ является <SPAN class="tex-font-style-it">чистым</SPAN> в системе $$$(16,2)$$$. Кроме того, SS определяет <SPAN class="tex-font-style-it">чистоту</SPAN> числа $$$n$$$ как количество упорядоченных пар $$$(b, p)$$$, таких что $$$n$$$ является <SPAN class="tex-font-style-it">чистой</SPAN> в системе $$$(b, p)$$$.</P><P>SS дала вам целое число $$$n$$$. Ваша задача&nbsp;&mdash; определить <SPAN class="tex-font-style-it">чистоту</SPAN> числа $$$n$$$.</P></DIV><P></P><P></P><DIV class="input-specification"><DIV class="section-title">Входные данные</DIV><P></P><P>Каждый тест состоит из нескольких наборов входных данных. В первой строке находится одно целое число $$$t$$$ ($$$1 \le t \le 1000$$$)&nbsp;&mdash; количество наборов входных данных. Далее следует описание наборов входных данных. </P><P>В единственной строке каждого набора входных данных дано одно целое число $$$n$$$ ($$$1\le n\le 10^{12}$$$)&nbsp;&mdash; целое число, которое дала SS.</P><P>Гарантируется, что сумма значений $$$n$$$ по всем наборам входных данных не превосходит $$$10^{12}$$$. </P></DIV><P></P><P></P><DIV class="output-specification"><DIV class="section-title">Выходные данные</DIV><P></P><P>Для каждого набора входных данных выведите одно целое число&nbsp;&mdash; <SPAN class="tex-font-style-it">чистоту</SPAN> числа $$$n$$$.</P></DIV><P></P><P></P><DIV class="sample-tests"><DIV class="section-title">Пример</DIV><P></P><P></P><DIV class="sample-test"><DIV class="input"><DIV class="title">Входные данные</DIV><PRE class="content" data-content="10
+1
+2
+115
+1111
+2233
+3355
+191970
+6737151
+102934760424
+618111100000
+">
+<DIV class="test-example-line test-example-line-even test-example-line-0">10</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">1</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">2</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">115</DIV><DIV class="test-example-line test-example-line-even test-example-line-4">1111</DIV><DIV class="test-example-line test-example-line-odd test-example-line-5">2233</DIV><DIV class="test-example-line test-example-line-even test-example-line-6">3355</DIV><DIV class="test-example-line test-example-line-odd test-example-line-7">191970</DIV><DIV class="test-example-line test-example-line-even test-example-line-8">6737151</DIV><DIV class="test-example-line test-example-line-odd test-example-line-9">102934760424</DIV><DIV class="test-example-line test-example-line-even test-example-line-10">618111100000</DIV></PRE></DIV><DIV class="output"><DIV class="title">Выходные данные</DIV><PRE class="content" data-content="0
+0
+2
+4
+5
+5
+24
+9
+17
+144
+">
+<DIV class="test-example-line test-example-line-odd test-example-line-1">0</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">0</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">2</DIV><DIV class="test-example-line test-example-line-even test-example-line-4">4</DIV><DIV class="test-example-line test-example-line-odd test-example-line-5">5</DIV><DIV class="test-example-line test-example-line-even test-example-line-6">5</DIV><DIV class="test-example-line test-example-line-odd test-example-line-7">24</DIV><DIV class="test-example-line test-example-line-even test-example-line-8">9</DIV><DIV class="test-example-line test-example-line-odd test-example-line-9">17</DIV><DIV class="test-example-line test-example-line-even test-example-line-10">144</DIV></PRE></DIV></DIV></DIV><P></P><P></P><DIV class="note"><DIV class="section-title">Примечание</DIV><P></P><P>В третьем наборе входных данных $$$115={(55)}_{22}={(11)}_{114}$$$. Поэтому <SPAN class="tex-font-style-it">чистота</SPAN> числа $$$115$$$ равна $$$2$$$.</P><P>В четвёртом наборе входных данных $$$1111$$$ является <SPAN class="tex-font-style-it">чистым</SPAN> в системах $$$(10, 2)$$$, $$$(10, 4)$$$, $$$(100, 2)$$$ и $$$(1110, 2)$$$.</P></DIV></DIV><P></P><P>  </P>
+
+</BODY></HTML>

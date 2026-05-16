@@ -1,0 +1,59 @@
+<HTML><HEAD><META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <META content="no-cache" http-equiv="pragma">
+    <META content="-1" http-equiv="expires">
+    <META content="text/html;charset=UTF-8" http-equiv="content-type">
+    <LINK href="problem-statement.css" rel="stylesheet" type="text/css">
+    <TITLE>棋盘对弈游戏</TITLE>
+    <SCRIPT type="text/x-mathjax-config">
+        MathJax.Hub.Config({
+          tex2jax: {inlineMath: [['$$$','$$$']], displayMath: [['$$$$$$','$$$$$$']]}
+        });
+        </SCRIPT>
+        <SCRIPT async="" src="https://polygon.codeforces.com/lib/MathJax/MathJax.js?config=TeX-MML-AM_CHTML" type="text/javascript">
+    </SCRIPT>
+</HEAD><BODY>
+    <DIV class="problem-statement"><DIV class="header"><DIV class="title">棋盘对弈游戏</DIV><DIV class="time-limit"><DIV class="property-title">time limit per test</DIV>5 seconds</DIV><DIV class="memory-limit"><DIV class="property-title">memory limit per test</DIV>1024 megabytes</DIV><DIV class="input-file input-standard"><DIV class="property-title">input</DIV>standard input</DIV><DIV class="output-file output-standard"><DIV class="property-title">output</DIV>standard output</DIV></DIV><DIV class="legend"><P>&gt; 在单人操作的积木消除小游戏后，小 T 和小 S 还准备了一项双人互动的棋盘对弈小游戏。 &gt; &gt; 游戏在一套特制的十周年纪念棋盘上进行。棋盘上面分布着带有分值的格子，参与的双方需要轮流控制棋子向前跳跃，抢占格子上的分数，以最大化自己和对手分数的差值。</P><P>这套特制的棋盘由 $$$n$$$ 个格子组成，其中格子 $$$i \ (3 \le i \le n)$$$ 的分值为<SPAN class="tex-font-style-bf">正整数</SPAN> $$$a_k$$$。</P><P>你决定与你的队友进行一场对弈。游戏开始时，你占据了格子 $$$1$$$ 并放上了自己的棋子，而你的队友占据了格子 $$$2$$$ 并放上了他的棋子，且此时仅有这两个格子被占据。双方的初始得分均为零。</P><P>游戏由你率先行动，之后双方轮流进行。在每个回合中，设当前行动玩家的棋子位于格子 $$$x$$$，则该玩家必须选择一个步数 $$$d \in \{1, 2, 3, 4\}$$$，满足 $$$x + d \le n$$$，且格子 $$$x + d$$$ <SPAN class="tex-font-style-bf">尚未被占据</SPAN>，然后将自己的得分加上该格子对应的分值 $$$a_{x + d}$$$，并将其棋子向前跳跃至格子 $$$x + d$$$。跳跃完成后，该玩家将占据这一新格子（请注意，该玩家之前占据的格子会一直被这一玩家占据）。特别地，若不存在任何合法的跳跃步数，该玩家本回合将无法行动并直接跳过。当双方均无法行动时，游戏结束，可以证明游戏一定会在有限步内结束。</P><P>显然，擅长博弈的你和你的队友都足够聪明，均会在对弈中采取最优策略。为了提前推演对局结果，你需要计算出在游戏结束时，你的总得分减去你的队友的总得分的值。</P></DIV><P></P><P></P><DIV class="input-specification"><DIV class="section-title">Input</DIV><P></P><P>每个测试点中包含多组测试数据。输入的第一行包含一个正整数 $$$T \ (1 \le T \le 10 ^ 3)$$$，表示数据组数。对于每组测试数据：</P><P></P><UL> <LI> 第一行包含一个正整数 $$$n \ (6 \le n \le 10 ^ 5)$$$，表示棋盘的格子数量。 </LI><LI> 第二行包含 $$$n - 2$$$ 个正整数 $$$a_3, a_4, \dots, a_n \ (1 \le a_k \le 10 ^ 9)$$$，分别表示每个格子的分值。 </LI></UL><P></P><P>保证所有测试数据中 $$$n$$$ 的和不超过 $$$10 ^ 5$$$。</P></DIV><P></P><P></P><DIV class="output-specification"><DIV class="section-title">Output</DIV><P></P><P>对于每组测试数据，输出一行一个整数，表示你的总得分减去你的队友的总得分的值。</P></DIV><P></P><P></P><DIV class="sample-tests"><DIV class="section-title">Examples</DIV><P></P><P></P><DIV class="sample-test"><DIV class="input"><DIV class="title">Input</DIV><PRE class="content" data-content="6
+6
+1 6 3 4
+10
+1 1 1 1 1 1 1 1
+10
+1 1 1 1 1 1 1 10
+9
+1 1 1 1 1 1 10
+8
+10 1 1 1 1 100
+10
+1000000000 1 1000000000 1 1000000000 1 1000000000 1
+">
+<DIV class="test-example-line test-example-line-even test-example-line-0">6</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">6</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">1 6 3 4</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">10</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">1 1 1 1 1 1 1 1</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">10</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">1 1 1 1 1 1 1 10</DIV><DIV class="test-example-line test-example-line-even test-example-line-4">9</DIV><DIV class="test-example-line test-example-line-even test-example-line-4">1 1 1 1 1 1 10</DIV><DIV class="test-example-line test-example-line-odd test-example-line-5">8</DIV><DIV class="test-example-line test-example-line-odd test-example-line-5">10 1 1 1 1 100</DIV><DIV class="test-example-line test-example-line-even test-example-line-6">10</DIV><DIV class="test-example-line test-example-line-even test-example-line-6">1000000000 1 1000000000 1 1000000000 1 1000000000 1</DIV></PRE></DIV><DIV class="output"><DIV class="title">Output</DIV><PRE class="content" data-content="5
+0
+-7
+8
+90
+1000000000
+">
+<DIV class="test-example-line test-example-line-odd test-example-line-1">5</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">0</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">-7</DIV><DIV class="test-example-line test-example-line-even test-example-line-4">8</DIV><DIV class="test-example-line test-example-line-odd test-example-line-5">90</DIV><DIV class="test-example-line test-example-line-even test-example-line-6">1000000000</DIV></PRE></DIV><DIV class="input"><DIV class="title">Input</DIV><PRE class="content" data-content="6
+9
+7 6 2 2 5 8 7
+10
+8 26 18 1 11 9 15 9
+11
+8 3 9 2 3 4 8 8 7
+12
+5 6 5 3 1 2 1 1 5 4
+15
+6 6 7 2 2 2 5 2 2 4 7 7 7
+18
+7 4 5 1 2 6 7 5 7 3 7 3 6 5 6 6
+">
+<DIV class="test-example-line test-example-line-even test-example-line-0">6</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">9</DIV><DIV class="test-example-line test-example-line-odd test-example-line-1">7 6 2 2 5 8 7</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">10</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">8 26 18 1 11 9 15 9</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">11</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">8 3 9 2 3 4 8 8 7</DIV><DIV class="test-example-line test-example-line-even test-example-line-4">12</DIV><DIV class="test-example-line test-example-line-even test-example-line-4">5 6 5 3 1 2 1 1 5 4</DIV><DIV class="test-example-line test-example-line-odd test-example-line-5">15</DIV><DIV class="test-example-line test-example-line-odd test-example-line-5">6 6 7 2 2 2 5 2 2 4 7 7 7</DIV><DIV class="test-example-line test-example-line-even test-example-line-6">18</DIV><DIV class="test-example-line test-example-line-even test-example-line-6">7 4 5 1 2 6 7 5 7 3 7 3 6 5 6 6</DIV></PRE></DIV><DIV class="output"><DIV class="title">Output</DIV><PRE class="content" data-content="5
+13
+8
+3
+9
+9
+">
+<DIV class="test-example-line test-example-line-odd test-example-line-1">5</DIV><DIV class="test-example-line test-example-line-even test-example-line-2">13</DIV><DIV class="test-example-line test-example-line-odd test-example-line-3">8</DIV><DIV class="test-example-line test-example-line-even test-example-line-4">3</DIV><DIV class="test-example-line test-example-line-odd test-example-line-5">9</DIV><DIV class="test-example-line test-example-line-even test-example-line-6">9</DIV></PRE></DIV></DIV></DIV></DIV><P></P><P>  </P>
+
+</BODY></HTML>

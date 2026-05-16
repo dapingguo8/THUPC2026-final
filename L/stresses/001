@@ -1,0 +1,1 @@
+{"id":"0d48549e9dcf09816316feeffaabe869","index":1,"scriptPattern":"gen 5 25 10000 [1..8]","inputFile":"stdin","outputFile":"stdout","memoryLimit":256,"timeLimit":3000,"totalTimeLimit":120000,"solutionNames":["bf.cpp","reviewer.cpp","std.cpp"],"description":"","solutionNamesUid":"","ignoreValidators":false}

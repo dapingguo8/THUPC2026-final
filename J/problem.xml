@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<problem revision="8" short-name="seminar" url="https://polygon.codeforces.com/p0Qw4Wc/zhouhuanyi/seminar">
+    <names>
+        <name language="chinese" value="供电网络"/>
+    </names>
+    <statements latex-pdf-mode="obsolete">
+        <statement charset="UTF-8" language="chinese" mathjax="true" path="statements/chinese/problem.tex" type="application/x-tex"/>
+        <statement charset="UTF-8" language="chinese" mathjax="true" path="statements/.html/chinese/problem.html" type="text/html"/>
+    </statements>
+    <tutorials latex-pdf-mode="obsolete">
+        <tutorial charset="UTF-8" language="chinese" mathjax="true" path="statements/chinese/tutorial.tex" type="application/x-tex"/>
+        <tutorial charset="UTF-8" language="chinese" mathjax="true" path="statements/.html/chinese/tutorial.html" type="text/html"/>
+    </tutorials>
+    <judging cpu-name="Intel(R) Core(TM) i3-8100 CPU @ 3.60GHz" cpu-speed="3600" input-file="" output-file="" run-count="1">
+        <testset name="tests">
+            <time-limit>6000</time-limit>
+            <memory-limit>536870912</memory-limit>
+            <test-count>27</test-count>
+            <input-path-pattern>tests/%02d</input-path-pattern>
+            <answer-path-pattern>tests/%02d.a</answer-path-pattern>
+            <tests>
+                <test method="manual" sample="true"/>
+                <test method="manual" sample="true"/>
+                <test description="File &quot;seminar23.in&quot;" method="manual"/>
+                <test description="File &quot;seminar24.in&quot;" method="manual"/>
+                <test description="File &quot;seminar25.in&quot;" method="manual"/>
+                <test description="Archive &quot;seminar.zip&quot;; file &quot;seminar1.in&quot;" method="manual"/>
+                <test description="Archive &quot;seminar.zip&quot;; file &quot;seminar2.in&quot;" method="manual"/>
+                <test description="Archive &quot;seminar.zip&quot;; file &quot;seminar3.in&quot;" method="manual"/>
+                <test description="Archive &quot;seminar.zip&quot;; file &quot;seminar4.in&quot;" method="manual"/>
+                <test description="Archive &quot;seminar.zip&quot;; file &quot;seminar5.in&quot;" method="manual"/>
+                <test description="Archive &quot;seminar.zip&quot;; file &quot;seminar6.in&quot;" method="manual"/>
+                <test description="Archive &quot;seminar.zip&quot;; file &quot;seminar7.in&quot;" method="manual"/>
+                <test description="Archive &quot;seminar.zip&quot;; file &quot;seminar8.in&quot;" method="manual"/>
+                <test description="Archive &quot;seminar.zip&quot;; file &quot;seminar9.in&quot;" method="manual"/>
+                <test description="Archive &quot;seminar.zip&quot;; file &quot;seminar10.in&quot;" method="manual"/>
+                <test description="Archive &quot;seminar.zip&quot;; file &quot;seminar11.in&quot;" method="manual"/>
+                <test description="Archive &quot;seminar.zip&quot;; file &quot;seminar12.in&quot;" method="manual"/>
+                <test description="Archive &quot;seminar.zip&quot;; file &quot;seminar13.in&quot;" method="manual"/>
+                <test description="Archive &quot;seminar.zip&quot;; file &quot;seminar14.in&quot;" method="manual"/>
+                <test description="Archive &quot;seminar.zip&quot;; file &quot;seminar15.in&quot;" method="manual"/>
+                <test description="Archive &quot;seminar.zip&quot;; file &quot;seminar16.in&quot;" method="manual"/>
+                <test description="Archive &quot;seminar.zip&quot;; file &quot;seminar17.in&quot;" method="manual"/>
+                <test description="Archive &quot;seminar.zip&quot;; file &quot;seminar18.in&quot;" method="manual"/>
+                <test description="Archive &quot;seminar.zip&quot;; file &quot;seminar19.in&quot;" method="manual"/>
+                <test description="Archive &quot;seminar.zip&quot;; file &quot;seminar20.in&quot;" method="manual"/>
+                <test description="Archive &quot;seminar.zip&quot;; file &quot;seminar21.in&quot;" method="manual"/>
+                <test description="Archive &quot;seminar.zip&quot;; file &quot;seminar22.in&quot;" method="manual"/>
+            </tests>
+        </testset>
+    </judging>
+    <files>
+        <resources>
+            <file path="files/olymp.sty"/>
+            <file path="files/problem.tex"/>
+            <file path="files/statements.ftl"/>
+            <file path="files/testlib.h" type="h.g++"/>
+            <file path="files/tutorial.tex"/>
+        </resources>
+        <executables>
+            <executable>
+                <source path="files/validator.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/validator.exe" type="exe.win32"/>
+            </executable>
+        </executables>
+    </files>
+    <assets>
+        <checker name="std::lcmp.cpp" type="testlib">
+            <source path="files/check.cpp" type="cpp.g++17"/>
+            <binary path="check.exe" type="exe.win32"/>
+            <copy path="check.cpp"/>
+            <testset>
+                <test-count>0</test-count>
+                <input-path-pattern>files/tests/checker-tests/%02d</input-path-pattern>
+                <output-path-pattern>files/tests/checker-tests/%02d.o</output-path-pattern>
+                <answer-path-pattern>files/tests/checker-tests/%02d.a</answer-path-pattern>
+                <tests/>
+            </testset>
+        </checker>
+        <validators>
+            <validator>
+                <source path="files/validator.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="files/validator.exe" type="exe.win32"/>
+                <testset>
+                    <test-count>1</test-count>
+                    <input-path-pattern>files/tests/validator-tests/%02d</input-path-pattern>
+                    <tests>
+                        <test verdict="invalid"/>
+                    </tests>
+                </testset>
+            </validator>
+        </validators>
+        <solutions>
+            <solution tag="main">
+                <source path="solutions/seminar.cpp" type="cpp.g++17"/>
+                <binary path="solutions/seminar.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="wrong-answer">
+                <source path="solutions/test.cpp" type="cpp.g++17"/>
+                <binary path="solutions/test.exe" type="exe.win32"/>
+            </solution>
+            <solution tag="time-limit-exceeded-or-accepted">
+                <source path="solutions/test2.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <binary path="solutions/test2.exe" type="exe.win32"/>
+            </solution>
+        </solutions>
+    </assets>
+    <properties>
+        <property name="tests-wellformed" value="true"/>
+    </properties>
+    <stresses>
+        <stress-count>0</stress-count>
+        <stress-path-pattern>stresses/%03d</stress-path-pattern>
+        <list/>
+    </stresses>
+    <tags>
+        <tag value="divide and conquer"/>
+        <tag value="graph theory"/>
+        <tag value="linear algebra"/>
+        <tag value="math"/>
+    </tags>
+</problem>
